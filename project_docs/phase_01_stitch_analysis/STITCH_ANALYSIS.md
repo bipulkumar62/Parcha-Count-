@@ -133,6 +133,6 @@ The Stitch prototypes contain embedded sample data that must be identified as pr
 | **Clinic 2** | `"Crescent Memorial Hospital"`, Dr. Fatima Zahra, MBBS, FCPS, Pediatrician, Today's Parchi: 28, Available | Dynamic Firestore document / API response |
 | **Clinic 3** | `"St. Jude Community Medicare"`, Dr. Tariq Mahmood, FRCS, Orthopedic, Today's Parchi: Closed, Unavailable | Clinic status enum (`available`, `delayed`, `unavailable`, `closed`) |
 | **Admin Clinic** | `"Apex Care Polyclinic"`, Clinic ID: `CLN-84920`, Dr. Rajesh Sharma, MD | Admin authenticated clinic profile |
-| **Admin Staff** | `"Reception Apex"`, `reception.apex@easycheck.med`, Lead Tier | `AdminUser` model with permissions & role |
+| **Admin Staff** | `"Reception Apex"`, `reception.apex@parchacount.med`, Lead Tier | `AdminUser` model with permissions & role |
 | **Waitlist Patients**| Meera Patel (BP Check, #10), Harshavardhan Rao (Viral Consult, #11) | Real-time intake queue collection |
 | **AdMob Banner** | Hardcoded 320x50 placeholder | Native Google Mobile Ads SDK AdWidget slot |

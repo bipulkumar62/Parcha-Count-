@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
@@ -700,13 +701,13 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     if (photo.isEmpty) {
       image = _clinicPhotoPlaceholder();
     } else if (photo.startsWith('http')) {
-      image = Image.network(
-        photo,
+      image = CachedNetworkImage(
+        imageUrl: photo,
         width: double.infinity,
         height: 108,
         fit: BoxFit.cover,
-        cacheWidth: 1000,
-        errorBuilder: (_, _, _) => _clinicPhotoPlaceholder(),
+        memCacheWidth: 1000,
+        errorWidget: (_, _, _) => _clinicPhotoPlaceholder(),
       );
     } else {
       image = Image.asset(
@@ -796,13 +797,13 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     if (photo.isEmpty) {
       image = _doctorPhotoPlaceholder();
     } else if (photo.startsWith('http')) {
-      image = Image.network(
-        photo,
+      image = CachedNetworkImage(
+        imageUrl: photo,
         width: 72,
         height: 72,
         fit: BoxFit.cover,
-        cacheWidth: 216,
-        errorBuilder: (_, _, _) => _doctorPhotoPlaceholder(),
+        memCacheWidth: 216,
+        errorWidget: (_, _, _) => _doctorPhotoPlaceholder(),
       );
     } else {
       image = Image.asset(
@@ -1191,7 +1192,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
                         shape: BoxShape.circle,
                         image: photoUrl != null && photoUrl.isNotEmpty
                             ? DecorationImage(
-                                image: NetworkImage(photoUrl),
+                                image: CachedNetworkImageProvider(photoUrl),
                                 fit: BoxFit.cover,
                               )
                             : null,

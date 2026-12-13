@@ -97,7 +97,7 @@ The following interactions are simulated locally in Flutter and require real bac
 | Real-time counter increment | Local `_parchiCount++` | Firestore `FieldValue.increment(1)` |
 | Audit ledger on reset | Local reset with toast | Firestore batch write to `audit_logs/` |
 | Doctor availability stream | Local status with 1200ms simulated saving | Firestore document update |
-| Staff profile identity | Static `reception.apex@easycheck.med` | Firebase Auth user profile claims |
+| Staff profile identity | Static `reception.apex@parchacount.med` | Firebase Auth user profile claims |
 | Google OAuth handshake | Simulated 1200ms delay | `FirebaseAuth.signInWithCredential()` |
 | RBAC role resolution | Simulated verified/denied states | Firestore admin roster query |
 

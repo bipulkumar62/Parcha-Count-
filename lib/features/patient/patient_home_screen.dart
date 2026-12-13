@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
@@ -850,7 +851,7 @@ class _PatientHomeScreenState extends State<PatientHomeScreen> {
             shape: BoxShape.circle,
             image: photoUrl != null && photoUrl.isNotEmpty
                 ? DecorationImage(
-                    image: NetworkImage(photoUrl),
+                    image: CachedNetworkImageProvider(photoUrl),
                     fit: BoxFit.cover,
                   )
                 : null,
@@ -2016,11 +2017,13 @@ class _ClinicCard extends StatelessWidget {
   Widget _buildCoverImage(String photo) {
     if (photo.isEmpty) return const _ClinicCoverPlaceholder();
     if (photo.startsWith('http')) {
-      return Image.network(
-        photo,
+      return CachedNetworkImage(
+        imageUrl: photo,
+        width: double.infinity,
+        height: double.infinity,
         fit: BoxFit.cover,
-        cacheWidth: 900,
-        errorBuilder: (_, _, _) => const _ClinicCoverPlaceholder(),
+        memCacheWidth: 900,
+        errorWidget: (_, _, _) => const _ClinicCoverPlaceholder(),
       );
     }
     return Image.asset(

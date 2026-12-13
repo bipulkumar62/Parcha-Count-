@@ -12,7 +12,6 @@ import '../../core/constants/asset_constants.dart';
 
 /// Reset Confirmation & Account State Studio — "Clinical Precision" design system.
 /// Shell: mobile_tab (fixed top app bar + fixed bottom 4-tab nav).
-/// Source: stitch_easycheck_clinic_admin/reset_confirmation_account_state/
 class AdminResetStudioScreen extends StatefulWidget {
   const AdminResetStudioScreen({super.key});
 

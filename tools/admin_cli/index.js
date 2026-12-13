@@ -113,7 +113,7 @@ async function requireActiveClinic(clinicId) {
 
 function printHelp() {
   console.log(`
-EasyCheck trusted operations CLI
+Parcha Count trusted operations CLI
 
 Required environment:
   GOOGLE_APPLICATION_CREDENTIALS   Path to the service account JSON

@@ -41,7 +41,7 @@
    - Deferred to Firebase backend milestone per Task restrictions
 
 2. **Dynamic Staff Identity:**
-   - Staff email `reception.apex@easycheck.med` is hardcoded static data
+   - Staff email `reception.apex@parchacount.med` is hardcoded static data
    - Deferred to Firebase Auth integration milestone
 
 3. **Real-time Counter Sync:**

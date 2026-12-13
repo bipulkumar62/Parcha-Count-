@@ -17,12 +17,12 @@ external console steps that still need account access.
 | In-app logo (`BrandMark`) | `easycheck_logo_mark_square.png` | `parcha_count_logo_mark.png` |
 | Privacy Policy / Terms / Delete account | EasyCheck Online | Parcha Count |
 
-New source images live in `assets/images/`:
+New brand images:
 
-- `parcha_count_logo_mark.png` - canonical square mark used in the app.
+- `assets/images/parcha_count_logo_mark.png` - canonical square mark used in the app.
 - `store_assets/parcha_count_logo_full.png` - full lock-up with the wordmark, for future store artwork (not bundled in the app).
 
-The master image is `assets/images/WhatsApp Image 2026-12-10 at 7.23.34 PM.jpeg`.
+The master image is `store_assets/brand_source/master_logo_whatsapp.jpeg`.
 Regenerate icons with:
 
 ```powershell
@@ -57,9 +57,8 @@ trust the new package until it is registered.
 3. Package name: `com.parchacount.online`
 4. App nickname: `Parcha Count`.
 5. Add the debug and release **SHA-1** and **SHA-256** fingerprints.
-6. Download the new `google-services.json` and replace both:
-   - `android/app/google-services.json`
-   - `android/app/google-services (1).json`
+6. Download the new config and replace
+   `android/app/google-services.json`.
 7. Rebuild the app.
 
 Without this step, Google Sign-In fails on Android (often `ApiException: 10`),
@@ -90,8 +89,8 @@ package is a **new app**:
 
 - Create a new Play Console app for `com.parchacount.online`.
 - Upload the new AAB (the existing signing key can be reused).
-- Copy the listing copy from the old app and re-capture screenshots. The current
-  `store_assets/screenshots/` images still show the old EasyCheck UI.
+- Copy the listing copy from the old app and use the refreshed real-app
+  screenshots in `store_assets/screenshots/` (captured after the rebrand).
 - Update the privacy policy, terms and account-deletion URLs if hosting moves.
 
 ### 5. Hosting / public URLs (optional)
@@ -110,6 +109,8 @@ To replace `easycheck-online.web.app` with a Parcha Count domain:
 - `flutter test` - 74 tests passed.
 - `flutter build apk --debug` - built successfully.
 - `flutter build web --release` - built successfully.
+- Store screenshots captured from the Flutter Web build at 1080 × 1920
+  (`store_assets/screenshots/`).
 - `aapt dump badging` confirms:
   - package `com.parchacount.online`
   - application label `Parcha Count`

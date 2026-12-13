@@ -127,19 +127,13 @@ xychart-beta
 
 ## 📱 Screenshots
 
-Screenshots below are the Stitch design references included in this repository. They show the intended interface direction and should not be interpreted as proof that every screen is currently deployed.
+Captured from the real Flutter Web build with current Parcha Count branding. These are the source images for the Play Store listing.
 
-### Patient App
-
-| Patient Home | Clinic Details | Google Login |
+| Role Selection | Patient Sign-In | Clinic Admin Sign-In |
 |---|---|---|
-| ![Patient home design](stitch_easycheck_clinic_mobile_ui/stitch_easycheck_clinic_mobile_ui/home_easycheck_online/screen.png) | ![Clinic details design](stitch_easycheck_clinic_mobile_ui/stitch_easycheck_clinic_mobile_ui/clinic_details_easycheck_online/screen.png) | ![Patient login design](stitch_easycheck_clinic_mobile_ui/stitch_easycheck_clinic_mobile_ui/google_login_easycheck_online/screen.png) |
+| <img src="store_assets/screenshots/phone_01_role_selection.png" width="260" alt="Parcha Count role selection" /> | <img src="store_assets/screenshots/phone_02_patient_login.png" width="260" alt="Parcha Count patient sign-in" /> | <img src="store_assets/screenshots/phone_03_admin_login.png" width="260" alt="Parcha Count clinic admin sign-in" /> |
 
-### Clinic Admin App
-
-| Admin Dashboard | Google Authentication | Reset Confirmation |
-|---|---|---|
-| ![Admin dashboard design](stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/clinic_admin_dashboard/screen.png) | ![Admin authentication design](stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/google_authentication/screen.png) | ![Reset confirmation design](stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/reset_confirmation_account_state/screen.png) |
+The original Stitch design references are preserved under `stitch_easycheck_*` for historical comparison only; they still show the pre-rebrand interface. Capture instructions live in [`store_assets/README.md`](store_assets/README.md).
 
 ### Branding Assets
 
@@ -178,7 +172,6 @@ The stack below is based on the source files and dependency manifest in this rep
 | `image_picker` | Select doctor image from device |
 | `http` | Multipart request to the Supabase Edge Function |
 | `cached_network_image` | Network image loading and caching |
-| `flutter_svg` | SVG asset rendering |
 | `intl` | Date/time and formatting support |
 
 Versions are maintained in [`pubspec.yaml`](pubspec.yaml).
@@ -405,6 +398,12 @@ flowchart LR
     Stream --> Patient["Patient UI refreshes"]
 ```
 
+### Offline and Caching Behavior
+
+- Firestore persistence is enabled at startup with a bounded 100 MiB cache. Clinic, membership and queue data therefore survive app restarts and remain readable when connectivity drops; pending writes sync automatically when the device reconnects.
+- Doctor, clinic and profile photos use `cached_network_image`, so they are cached on disk instead of being downloaded again on every screen.
+- Queue counter writes still require a confirmed Firestore transaction; the cache never fakes a successful increment while offline.
+
 ## 📂 Repository Structure
 
 ```text
@@ -412,7 +411,6 @@ flowchart LR
 ├── android/                         # Android application and Gradle configuration
 ├── assets/
 │   ├── fonts/                       # Inter and Plus Jakarta Sans
-│   ├── icons/                       # SVG assets
 │   └── images/                      # Branding, doctor and UI images
 ├── firebase.json                    # Firebase Hosting and header configuration
 ├── firestore.rules                  # Firestore authorization rules
@@ -426,7 +424,6 @@ flowchart LR
 │   │   ├── config/                   # Service configuration
 │   │   ├── constants/                # App constants and asset paths
 │   │   ├── errors/                   # Error and failure types
-│   │   ├── utils/                    # Shared utilities
 │   │   └── widgets/                  # Shared UI components
 │   ├── features/
 │   │   ├── admin/                    # Clinic staff dashboard and controls
@@ -435,7 +432,7 @@ flowchart LR
 │   │   ├── clinics/                  # Models, repositories, queue and photos
 │   │   ├── legal/                    # Legal and account pages
 │   │   └── patient/                  # Patient home
-│   ├── shared/                       # Shared models and widgets
+│   ├── shared/                       # Shared display models
 │   ├── firebase_options.dart         # Generated Firebase client options
 │   └── main.dart                     # Application entry point
 ├── project_docs/                     # Phase, architecture, audit and test reports
@@ -686,6 +683,28 @@ Before publishing:
 Follow `project_docs/phase_24_production_hardening/PRODUCTION_HARDENING.md` for operator steps. Never commit signing keys or service-account credentials.
 
 ## 🤝 Contributing
+
+### Git Workflow
+
+```mermaid
+gitGraph
+    commit id: "Initial import"
+    branch feature-rebrand
+    checkout feature-rebrand
+    commit id: "Rebrand to Parcha Count"
+    commit id: "Offline caching"
+    commit id: "Cleanup and screenshots"
+    checkout main
+    merge feature-rebrand id: "Reviewed merge" tag: "v1.0.1"
+    branch fix-follow-up
+    checkout fix-follow-up
+    commit id: "Follow-up fix"
+    checkout main
+    merge fix-follow-up id: "Second review"
+    commit id: "Next release"
+```
+
+`main` is the release branch. Create a short-lived branch per change, open a pull request, and merge only after `flutter analyze` and `flutter test` pass.
 
 1. Create a feature branch.
 2. Read the repository change-safety and architecture documents before editing:

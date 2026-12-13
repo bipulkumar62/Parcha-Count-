@@ -106,6 +106,7 @@ The selected role is UX only. After sign-in, `AuthGateScreen` always re-resolves
 | `store_assets/feature_graphic_1024x500.png` | Play Store feature graphic |
 | `store_assets/screenshots/phone_01_role_selection.png` | Play Store phone screenshot (1080 × 1920) |
 | `store_assets/screenshots/phone_02_patient_login.png` | Play Store phone screenshot (1080 × 1920) |
+| `store_assets/screenshots/phone_03_admin_login.png` | Play Store phone screenshot (1080 × 1920) |
 
 ### Rewritten or materially changed files
 

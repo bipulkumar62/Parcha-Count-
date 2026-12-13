@@ -86,7 +86,7 @@
    - Left: Clinic Title `"Apex Care Polyclinic"` in `headline-md` bold + `"Desk Registration & Doctor Status"` in `body-sm` (`#535f59`).
    - Right (Staff Menu Trigger `#account-menu-trigger`): 36x36 rounded-full avatar with green online badge pip on bottom-right.
    - Interactive Popover (`#account-popover`): Hidden floating card (`w-64 p-4 bg-surface-container-lowest rounded-xl shadow-xl`):
-     - Staff photo + `"Reception Apex"` + `reception.apex@easycheck.med`.
+     - Staff photo + `"Reception Apex"` + `reception.apex@parchacount.med`.
      - Clinic ID Box: `"CLINIC ID"` + `CLN-84920` in monospace font.
      - Logout Action Button (`#btn-open-logout`): Red tinted button (`bg-error-container text-on-error-container`) with `logout` icon.
 
@@ -181,7 +181,7 @@
 4. **Account & Audit Bottom Drawer (`#account-drawer-backdrop`):**
    - Slide-up bottom sheet container (`rounded-t-3xl bg-surface-container-lowest p-6 shadow-2xl`):
      - Drawer drag handle (`w-12 h-1.5 rounded-full bg-surface-variant mx-auto`).
-     - Staff Identity Header: Shield person icon (`shield_person`, 32px), title `"Front Desk Lead"`, status pill `"Active"`, email `reception.apex@easycheck.med`, assigned clinic `"Apex Care Polyclinic"`.
+     - Staff Identity Header: Shield person icon (`shield_person`, 32px), title `"Front Desk Lead"`, status pill `"Active"`, email `reception.apex@parchacount.med`, assigned clinic `"Apex Care Polyclinic"`.
      - Audit Metadata Section:
        - Session Auth Protocol: `"Google OAuth 2.0"` with verified badge.
        - Daily Reset Permissions: `"Granted (Lead Tier)"` in emerald bold.

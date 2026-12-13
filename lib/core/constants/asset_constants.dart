@@ -16,9 +16,6 @@ class AssetConstants {
   static const String avatarReceptionApex =
       'assets/images/avatar_reception_apex.jpg';
 
-  // Icons
-  static const String googleLogoSvg = 'assets/icons/google_logo.svg';
-
   // Fonts
   static const String fontInter = 'Inter';
   static const String fontPlusJakartaSans = 'Plus Jakarta Sans';

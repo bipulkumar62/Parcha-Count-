@@ -29,7 +29,7 @@
    - Left: Clinic Title `"Apex Care Polyclinic"` in `headline-md` bold + `"Desk Registration & Doctor Status"` in `body-sm` (`#535f59`).
    - Right (Staff Menu Trigger): 36x36 rounded-full avatar with green online badge pip on bottom-right.
    - Interactive Popover (`#account-popover`): Floating card (`w-64 p-4 bg-surface-container-lowest rounded-xl shadow-xl`):
-     - Staff photo + `"Reception Apex"` + `reception.apex@easycheck.med`.
+     - Staff photo + `"Reception Apex"` + `reception.apex@parchacount.med`.
      - Clinic ID Box: `"CLINIC ID"` + `CLN-84920` in monospace font.
      - Logout Action Button: Red tinted button (`bg-error-container text-on-error-container`) with `logout` icon.
 

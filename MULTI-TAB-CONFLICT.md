@@ -147,7 +147,7 @@ This section analyzes the 12 specific concurrency vectors mandated by the audit 
   - `lib/features/admin/admin_dashboard_screen.dart:245-265` (`_increment()`)
 - **Status:** **CONFIRMED**
 - **Exact Reproduction Scenario:**
-  1. In Tab A, Dr. Sharma logs in with `dr.sharma@easycheck.com` to manage Clinic CLN-10001.
+  1. In Tab A, Dr. Sharma logs in with `dr.sharma@parchacount.com` to manage Clinic CLN-10001.
   2. In Tab B, another user (or Dr. Sharma using a personal account `patient.sharma@gmail.com`) signs in as a Patient.
   3. The underlying Firebase Web SDK switches the active user in `IndexedDB` to `patient.sharma@gmail.com`.
   4. User switches back to Tab A and clicks "Increment Parchi" (or updates Doctor Status).

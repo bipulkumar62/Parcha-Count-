@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 
 import '../../app/localization/app_localizations.dart';
@@ -7,8 +8,8 @@ import '../../app/theme/app_colors.dart';
 import '../../app/theme/app_typography.dart';
 import '../../app/theme/app_spacing.dart';
 import '../../core/widgets/brand_mark.dart';
+import '../../core/widgets/live_dot.dart';
 import '../../shared/models/clinic_model.dart';
-import '../../shared/widgets/shared_widgets.dart';
 import '../clinics/clinic_model.dart' as firestore_clinic;
 import '../clinics/clinic_repository.dart';
 import '../clinics/queue_repository.dart';
@@ -16,7 +17,6 @@ import '../clinics/queue_session_model.dart';
 
 /// Clinic Details & Live Parchi Screen — "Clinical Clarity" design system.
 /// Shell: mobile_stack (fixed top app bar with back nav, no bottom tab bar).
-/// Reference: stitch_easycheck_clinic_mobile_ui/clinic_details_easycheck_online/
 class ClinicDetailsScreen extends StatefulWidget {
   final ClinicModel clinic;
 
@@ -589,13 +589,13 @@ class _ClinicDetailsScreenState extends State<ClinicDetailsScreen> {
     if (photo == null || photo.isEmpty) return _doctorPlaceholder(size: size);
 
     if (photo.startsWith('http')) {
-      return Image.network(
-        photo,
+      return CachedNetworkImage(
+        imageUrl: photo,
         width: size,
         height: size,
         fit: BoxFit.cover,
-        cacheWidth: (size * 3).round(),
-        errorBuilder: (_, _, _) => _doctorPlaceholder(size: size),
+        memCacheWidth: (size * 3).round(),
+        errorWidget: (_, _, _) => _doctorPlaceholder(size: size),
       );
     }
 

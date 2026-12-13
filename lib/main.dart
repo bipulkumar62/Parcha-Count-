@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_app_check/firebase_app_check.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
@@ -35,6 +36,18 @@ void main() async {
   }
 
   if (firebaseReady) {
+    // Keep clinics, memberships and queue data on disk so the last known state
+    // is still readable when the network drops. Firestore serves the cache
+    // immediately and syncs pending changes once connectivity returns.
+    try {
+      FirebaseFirestore.instance.settings = const Settings(
+        persistenceEnabled: true,
+        cacheSizeBytes: 100 * 1024 * 1024,
+      );
+    } catch (_) {
+      // Caching is a performance layer; startup must not depend on it.
+    }
+
     // App Check protects the backend from requests made outside the real app.
     // Debug builds use the debug provider; release builds use Play Integrity.
     // Enforcement is enabled from the Firebase Console only after the debug

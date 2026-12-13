@@ -84,7 +84,6 @@ All 41 issues are lint-level naming convention suggestions:
 |-------|------|---------------|--------|
 | Inter font | `assets/fonts/Inter-Variable.ttf` | `pubspec.yaml`, `app_typography.dart` | ✅ Exists |
 | Plus Jakarta Sans font | `assets/fonts/PlusJakartaSans-Variable.ttf` | `pubspec.yaml`, `app_typography.dart` | ✅ Exists |
-| Google logo SVG | `assets/icons/google_logo.svg` | `shared_widgets.dart` | ✅ Exists |
 | Patient logo | `assets/images/parcha_count_logo_mark.png` | `asset_constants.dart` | ✅ Exists |
 | Admin logo | `assets/images/parcha_count_logo_mark.png` | `asset_constants.dart` | ✅ Exists |
 | Login background | `assets/images/login_bg_consultation.jpg` | `asset_constants.dart` | ✅ Exists |
@@ -93,7 +92,7 @@ All 41 issues are lint-level naming convention suggestions:
 | Dr. Tariq Mahmood photo | `assets/images/dr_tariq_mahmood.jpg` | `asset_constants.dart` | ✅ Exists |
 | Reception Apex avatar | `assets/images/avatar_reception_apex.jpg` | `asset_constants.dart` | ✅ Exists |
 
-All 10 local assets exist and are referenced correctly.
+All 9 local assets exist and are referenced correctly. The Google mark is drawn with a `CustomPainter`, so no SVG asset is required.
 
 ---
 

@@ -17,7 +17,6 @@ import 'auth_session_store.dart';
 import 'google_auth_service.dart';
 
 /// Patient Google Login Screen — "Clinical Clarity" design system.
-/// Source: stitch_easycheck_clinic_mobile_ui/google_login_easycheck_online/code.html
 /// Shell: mobile_blank (full viewport, no app bar, no bottom nav).
 class PatientLoginScreen extends StatefulWidget {
   const PatientLoginScreen({super.key});

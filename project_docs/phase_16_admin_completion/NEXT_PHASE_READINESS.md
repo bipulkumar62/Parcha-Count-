@@ -42,7 +42,7 @@ The following items are clearly documented and ready for implementation when Fir
 | Atomic parchi counter increment | Local `_parchiCount++` | `FieldValue.increment(1)` |
 | Audit ledger on reset | Local reset with toast | Firestore batch write to `audit_logs/` |
 | Real-time doctor status stream | Local status with 1200ms simulated saving | Firestore document update listener |
-| Staff identity from auth claims | Static `reception.apex@easycheck.med` | Firebase Auth user profile |
+| Staff identity from auth claims | Static `reception.apex@parchacount.med` | Firebase Auth user profile |
 
 ---
 

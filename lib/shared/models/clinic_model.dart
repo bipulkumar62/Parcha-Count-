@@ -51,21 +51,3 @@ class ClinicModel {
     this.isActive = true,
   });
 }
-
-class AdminUserModel {
-  final String displayName;
-  final String email;
-  final String role;
-  final String clinicId;
-  final String clinicName;
-  final String? photoAssetPath;
-
-  const AdminUserModel({
-    required this.displayName,
-    required this.email,
-    required this.role,
-    required this.clinicId,
-    required this.clinicName,
-    this.photoAssetPath,
-  });
-}

@@ -167,3 +167,22 @@ class LiveStatusPill extends StatelessWidget {
     );
   }
 }
+
+/// Animated live dot used beside queue counts and availability labels.
+class LivePulseDot extends StatelessWidget {
+  final Color color;
+  final double size;
+  final bool animate;
+
+  const LivePulseDot({
+    super.key,
+    required this.color,
+    this.size = 8.0,
+    this.animate = true,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return LiveDot(size: size, color: color, pulse: animate);
+  }
+}

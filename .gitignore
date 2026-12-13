@@ -60,8 +60,12 @@ android/key.properties
 android/app/*.jks
 android/app/*.keystore
 
-# Kotlin build cache
+# Kotlin / Gradle / native build caches
 android/.kotlin/
+android/.gradle/
+android/app/.cxx/
+android/local.properties
+*.hprof
 
 # Local Firebase exports / CLI cache
 auth_users.json

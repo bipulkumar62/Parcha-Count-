@@ -129,7 +129,7 @@ All 4 original admin screens from the Stitch design were visually audited agains
 | Staff Header Icon | shield_person 32px secondary-fixed rounded-2xl | Fixed: shield_rounded 32px radius 24 | **MATCH** |
 | Staff Title | "Front Desk Lead", headline-sm | headlineSm w600 onSurface | **MATCH** |
 | Active Pill | primary-fixed text-on-primary-fixed | Container primaryFixed text onPrimaryFixed | **MATCH** |
-| Email | "reception.apex@easycheck.med", body-sm font-mono | bodySm secondary font-mono | **MATCH** |
+| Email | "reception.apex@parchacount.med", body-sm font-mono | bodySm secondary font-mono | **MATCH** |
 | Assigned Clinic | "Assigned to: Apex Care Polyclinic", label-sm | labelSm onSurfaceVariant | **MATCH** |
 | Audit Metadata | label-md label + value pairs | Exact implementation | **MATCH** |
 | Quick Action Cards | surface-container-high rounded-xl p-3 | Container surfaceContainerHigh radius 12 padding 12 | **MATCH** |

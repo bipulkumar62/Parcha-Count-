@@ -8,7 +8,7 @@ Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference = 'Stop'
 
 $root = Split-Path -Parent $PSScriptRoot
-$source = Join-Path $root 'assets\images\WhatsApp Image 2026-12-10 at 7.23.34 PM.jpeg'
+$source = Join-Path $root 'store_assets\brand_source\master_logo_whatsapp.jpeg'
 
 if (-not (Test-Path $source)) {
     throw "Master logo not found: $source"

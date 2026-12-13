@@ -1,4 +1,4 @@
-# Seeds the EasyCheck Online Firestore database with the clinics from the
+# Seeds the Parcha Count Firestore database with the clinics from the
 # Stitch design prototype and today's live queue sessions.
 #
 # Uses the refresh token already stored by the Firebase CLI. Run from the

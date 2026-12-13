@@ -256,14 +256,14 @@ Cold paths represent source code, routes, branches, exception handlers, and fall
 
 ## 9. Legacy, Orphaned, and Potentially Dead Code
 
-The following components exist in the repository but have zero incoming references from production execution flows:
+> **Cleanup update (14 Dec 2026):** The zero-caller items that were safe to delete have been removed: `AppUtils` (`app_utils.dart`), `AppException`/`AuthException`/`NetworkException` (`app_exception.dart`), `AdminUserModel`, the duplicate `LiveStatusPill`, `StatusButton`, the unused `shared_widgets.dart` wrappers, the unused Google SVG icon, and the one-off `tools/cleanup_qa.ps1`. The remaining table entries are the original audit record for retained extension points.
 
 | Component / Function | File Location | Intended Purpose | Current Reference Status | Risk / Recommendation |
 | :--- | :--- | :--- | :--- | :--- |
-| `AppUtils.formatTokenSequence` | [`lib/core/utils/app_utils.dart:6-8`](file:///d:/Easycheck%20ONLINE/lib/core/utils/app_utils.dart#L6-L8) | Formats token int to `"Seq: P-012"` | **0 callers** in `lib/` and `test/` | Safe utility; retain for future token printing / receipt features. |
-| `AdminUserModel` | [`lib/shared/models/clinic_model.dart:47-63`](file:///d:/Easycheck%20ONLINE/lib/shared/models/clinic_model.dart#L47-L63) | Mock admin profile model from Stitch prototype | **0 callers**; superseded by `UserProfile` | Retain; do not remove without deprecation notice. |
-| `StatusButton` | [`lib/shared/widgets/shared_widgets.dart:82-134`](file:///d:/Easycheck%20ONLINE/lib/shared/widgets/shared_widgets.dart#L82-L134) | Status toggle button widget | **0 callers** in `lib/` and `test/` | Dead UI component; retain or consolidate into design system. |
-| `LiveStatusPill` | [`lib/shared/widgets/shared_widgets.dart:6-51`](file:///d:/Easycheck%20ONLINE/lib/shared/widgets/shared_widgets.dart#L6-L51) | Alternative status pill widget | **0 callers**; screens use `StatusPill` from `core/` | Superseded by `lib/core/widgets/status_pill.dart`. |
+| ~~`AppUtils.formatTokenSequence`~~ | `lib/core/utils/app_utils.dart` (removed) | Formats token int to `"Seq: P-012"` | **Removed** in cleanup | No callers; recreate only if token receipts are added. |
+| ~~`AdminUserModel`~~ | `lib/shared/models/clinic_model.dart` (removed) | Mock admin profile model from Stitch prototype | **Removed** in cleanup; superseded by `UserProfile` | Use `UserProfile` for admin identity. |
+| ~~`StatusButton`~~ | `lib/shared/widgets/shared_widgets.dart` (removed) | Status toggle button widget | **Removed** in cleanup | Dashboard uses its own `_buildStatusButton`. |
+| ~~`LiveStatusPill` (duplicate)~~ | `lib/shared/widgets/shared_widgets.dart` (removed) | Alternative status pill widget | **Removed** in cleanup; `lib/core/widgets/live_dot.dart` keeps the active version | Import the core widget instead. |
 | `AdminResetStudioScreen` | [`lib/features/admin/admin_reset_studio_screen.dart`](file:///d:/Easycheck%20ONLINE/lib/features/admin/admin_reset_studio_screen.dart) | Prototype scenario testing studio | Route `/admin/reset-studio` registered in `app.dart:76` & tested in `widget_test.dart:300`, but **0 screens navigate to it** | **Orphaned Route**. Keep as internal debug/QA harness; do not delete. |
 | `ClinicRepository.createClinic` | [`lib/features/clinics/clinic_repository.dart:39`](file:///d:/Easycheck%20ONLINE/lib/features/clinics/clinic_repository.dart#L39) | Creates clinic document in Firestore | **0 callers** in UI (clinics created via Console) | Retain for Super Admin portal. |
 | `ClinicRepository.clinicStream` | [`lib/features/clinics/clinic_repository.dart:60`](file:///d:/Easycheck%20ONLINE/lib/features/clinics/clinic_repository.dart#L60) | Stream single clinic document | **0 callers** in UI (screens use active stream or getClinic) | Retain for individual clinic listeners. |

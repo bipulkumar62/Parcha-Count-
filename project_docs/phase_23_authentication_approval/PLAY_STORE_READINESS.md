@@ -138,12 +138,13 @@ Do not add “HIPAA compliant”, “trusted by 140+ clinics”, “verified by 
 
 | Asset | Requirement | File | Status |
 |-------|-------------|------|--------|
-| App icon | 512 × 512, 32-bit PNG | `store_assets/app_icon_512.png` | ✅ 89.5 KB |
-| Feature graphic | 1024 × 500, no transparency | `store_assets/feature_graphic_1024x500.png` | ✅ 105.8 KB |
-| Phone screenshot 1 | 1080 × 1920 | `store_assets/screenshots/phone_01_role_selection.png` | ✅ 286.6 KB |
-| Phone screenshot 2 | 1080 × 1920 | `store_assets/screenshots/phone_02_patient_login.png` | ✅ 898.8 KB |
+| App icon | 512 × 512, 32-bit PNG | `store_assets/app_icon_512.png` | ✅ 89.1 KB |
+| Feature graphic | 1024 × 500, no transparency | `store_assets/feature_graphic_1024x500.png` | ✅ 104.3 KB |
+| Phone screenshot 1 | 1080 × 1920 | `store_assets/screenshots/phone_01_role_selection.png` | ✅ 163.3 KB |
+| Phone screenshot 2 | 1080 × 1920 | `store_assets/screenshots/phone_02_patient_login.png` | ✅ 1.1 MB |
+| Phone screenshot 3 | 1080 × 1920 | `store_assets/screenshots/phone_03_admin_login.png` | ✅ 602.1 KB |
 
-Play Store requires at least 2 phone screenshots. These two are real app captures from the Pixel_7 emulator, padded to a valid 9:16 canvas. Recapture after the final phone test if you want the screenshots to show your own device status bar.
+Play Store requires at least 2 phone screenshots. These three are real captures of the Flutter Web build with current Parcha Count branding, padded to a 9:16 canvas. See `store_assets/README.md` for the capture command.
 
 Optional but recommended:
 

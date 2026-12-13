@@ -119,7 +119,7 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 #### Mandatory Visual Components Checklist:
 - [ ] **Fixed Top App Bar:** 64px height with Parcha Count Admin logo, title column `"Clinic Admin • Parcha Count Admin"` and `"Apex Care Polyclinic"`, and staff avatar circle.
 - [ ] **Operational Context Card:** Clinic name in Plus Jakarta Sans bold, subtitle `"Desk Registration & Doctor Status"`, and staff avatar button with green online badge.
-- [ ] **Staff Account Popover:** Floating menu with staff photo, email `reception.apex@easycheck.med`, Clinic ID `CLN-84920`, and red `"Log out session"` button.
+- [ ] **Staff Account Popover:** Floating menu with staff photo, email `reception.apex@parchacount.med`, Clinic ID `CLN-84920`, and red `"Log out session"` button.
 - [ ] **Doctor Availability Card:**
   - [ ] Doctor info: Stethoscope icon, `"Dr. Rajesh Sharma, MD"`, `"Internal Medicine • Room 104 Consultation"`, and `"Online"` status pill.
   - [ ] 3 Status Selector Buttons:

@@ -18,14 +18,14 @@
 | Interaction | Trigger | Action | Toast Feedback |
 |-------------|---------|--------|----------------|
 | Open Reset Dialog | Tap "Reset Dialog" tab or "Reset Tally" button | Shows centered modal with warning icon and confirmation text | None |
-| Confirm Reset | Tap "Confirm Reset to 0" (52px error button) | Resets `_parchiCount` to 0; switches scenario to feedback; closes modal | `"Parchi tally reset to 0"` + `"Audit logged: reception.apex@easycheck.med"` |
+| Confirm Reset | Tap "Confirm Reset to 0" (52px error button) | Resets `_parchiCount` to 0; switches scenario to feedback; closes modal | `"Parchi tally reset to 0"` + `"Audit logged: reception.apex@parchacount.med"` |
 | Cancel Reset | Tap "Cancel" (48px secondary button) | Dismisses modal; switches scenario to feedback | None |
 
 ### 1.3 Feedback Toast Overlay
 | Interaction | Trigger | Content |
 |-------------|---------|---------|
 | Feedback Toast | Tap "Feedback" tab | Title: `"Parchi counter incremented to X"`, Subtitle: `"Sync confirmed with Apex Cloud Ledger"` |
-| Reset Confirmation Toast | Confirm Reset action | Title: `"Parchi tally reset to 0"`, Subtitle: `"Audit logged: reception.apex@easycheck.med"` |
+| Reset Confirmation Toast | Confirm Reset action | Title: `"Parchi tally reset to 0"`, Subtitle: `"Audit logged: reception.apex@parchacount.med"` |
 | Quick Increment | Tap "Issue Next (13)" button | Increments count by 1; updates button label; shows increment toast |
 
 ### 1.4 Staff Audit Drawer
@@ -50,7 +50,7 @@
 | **Parchi Count Reset** | Local state reset to 0 with two-step confirmation | Cloud Firestore batch write to `audit_logs/` subcollection |
 | **Daily Reset Permissions** | Static `"Granted (Lead Tier)"` display | Firestore role-based access control |
 | **Audit Activity** | Static `"View 18 shift actions"` display | Real-time audit ledger collection |
-| **Staff Identity** | Static `reception.apex@easycheck.med` | Firebase Auth user profile claims |
+| **Staff Identity** | Static `reception.apex@parchacount.med` | Firebase Auth user profile claims |
 
 ---
 

@@ -323,7 +323,7 @@ This document provides a verified architectural and operational impact map for *
 - **Runtime impact:** Image rendering via `Image.asset`.
 - **Frontend impact:** Logos, reception avatars, and brand visuals.
 - **Tests to review:** `test/widget_test.dart`.
-- **Infrastructure impact:** Assets must exist under `assets/images/` and `assets/icons/` and be declared in `pubspec.yaml:33-34`.
+- **Infrastructure impact:** Assets must exist under `assets/images/` and be declared in `pubspec.yaml`.
 - **Confidence:** Verified
 - **Evidence:** `lib/core/constants/asset_constants.dart:1-20`, `pubspec.yaml:32-35`.
 

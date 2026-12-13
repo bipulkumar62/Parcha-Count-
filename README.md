@@ -143,9 +143,9 @@ Screenshots below are the Stitch design references included in this repository. 
 
 ### Branding Assets
 
-| Patient Brand | Admin Brand | App Icon |
+| Brand Mark | Full Lock-up | App Icon |
 |---|---|---|
-| ![Patient brand](assets/images/parcha_count_logo_patient.png) | ![Admin brand](assets/images/parcha_count_logo_admin.png) | ![App icon](store_assets/app_icon_512.png) |
+| ![Brand mark](assets/images/parcha_count_logo_mark.png) | ![Full lock-up](store_assets/parcha_count_logo_full.png) | ![App icon](store_assets/app_icon_512.png) |
 
 ## 🧰 Technology Stack
 

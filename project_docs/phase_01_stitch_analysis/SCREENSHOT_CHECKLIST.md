@@ -97,7 +97,7 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 - [ ] **Ambient Background:** Off-white canvas with radial blurred orbs (top emerald orb, right blue orb).
 - [ ] **Brand Center Stack:**
   - [ ] 64x64 rounded-xl white container with Parcha Count Admin square logo and green verified checkmark badge.
-  - [ ] Subtitle `"PARCHA COUNT ONLINE"` in uppercase navy tracking-widest.
+  - [ ] Subtitle `"PARCHA COUNT"` in uppercase navy tracking-widest.
   - [ ] Headline H1: `"Clinic Admin"` in 28px Plus Jakarta Sans bold.
   - [ ] Subtext: `"Sign in to manage your clinic."`
 - [ ] **Authentication Card:**

@@ -85,8 +85,8 @@ All 41 issues are lint-level naming convention suggestions:
 | Inter font | `assets/fonts/Inter-Variable.ttf` | `pubspec.yaml`, `app_typography.dart` | ✅ Exists |
 | Plus Jakarta Sans font | `assets/fonts/PlusJakartaSans-Variable.ttf` | `pubspec.yaml`, `app_typography.dart` | ✅ Exists |
 | Google logo SVG | `assets/icons/google_logo.svg` | `shared_widgets.dart` | ✅ Exists |
-| Patient logo | `assets/images/parcha_count_logo_patient.png` | `asset_constants.dart` | ✅ Exists |
-| Admin logo | `assets/images/parcha_count_logo_admin.png` | `asset_constants.dart` | ✅ Exists |
+| Patient logo | `assets/images/parcha_count_logo_mark.png` | `asset_constants.dart` | ✅ Exists |
+| Admin logo | `assets/images/parcha_count_logo_mark.png` | `asset_constants.dart` | ✅ Exists |
 | Login background | `assets/images/login_bg_consultation.jpg` | `asset_constants.dart` | ✅ Exists |
 | Dr. Rajesh Kumar photo | `assets/images/dr_rajesh_kumar.jpg` | `asset_constants.dart` | ✅ Exists |
 | Dr. Fatima Zahra photo | `assets/images/dr_fatima_zahra.jpg` | `asset_constants.dart` | ✅ Exists |

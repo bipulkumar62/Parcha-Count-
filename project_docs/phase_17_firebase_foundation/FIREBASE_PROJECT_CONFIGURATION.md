@@ -10,7 +10,7 @@
 
 | Field | Value |
 |-------|-------|
-| Project Name | Parcha Count ONLINE |
+| Project Name | Parcha Count |
 | Project ID | `easycheck-online` |
 | Project Number | `1085858861836` |
 | Firebase Console URL | `https://console.firebase.google.com/project/easycheck-online` |
@@ -109,7 +109,7 @@ If the Firebase project needs to be recreated or verified:
 1. **Create Project:**
    - Go to https://console.firebase.google.com/
    - Click "Add Project"
-   - Project name: "Parcha Count ONLINE"
+   - Project name: "Parcha Count"
    - Disable Google Analytics (not required for MVP)
 
 2. **Register Android App:**

@@ -32,7 +32,7 @@ All 4 original admin screens from the Stitch design were visually audited agains
 | Ambient Orb 2 | Top-right 192x192, secondary/10, blur-2xl | Container 192x192, secondary alpha 0.10 | **MATCH** |
 | Logo Container | 64x64, surface-container-lowest, rounded-xl (16px), p-2, shadow-md | 64x64, white, radius 16, padding 8, shadow | **MATCH** |
 | Verified Badge Pip | Bottom-right, green circle, verified icon 14px | Positioned 20x20, primary color, verified_rounded size 12 | **MATCH** |
-| Wordmark | "PARCHA COUNT ONLINE", label-sm bold, #375e9d, tracking-widest | Text 11px, w700, #375E9D, letterSpacing 1.5 | **MATCH** |
+| Wordmark | "PARCHA COUNT", label-sm bold, #375e9d, tracking-widest | Text 11px, w700, #375E9D, letterSpacing 1.5 | **MATCH** |
 | Headline H1 | "Clinic Admin", headline-xl-mobile 28px, Plus Jakarta Sans w700, #0d1c2e | Text 28px, w700, #0D1C2E | **MATCH** |
 | Subtitle | "Sign in to manage your clinic.", body-md 14px, #3d4a41 | Text 14px, #3D4A41 | **MATCH** |
 | Auth Card | max-w-sm, rounded-2xl (16px), surface-container-lowest, shadow-sm, p-4 | maxWidth 384, radius 16, white, shadow, padding 16 | **MATCH** |

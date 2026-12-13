@@ -25,7 +25,7 @@
    - 64x64 px container in `AdminColors.surfaceContainerLowest` with soft elevation shadow.
    - Admin square logo asset (`AssetConstants.logoAdmin`).
    - Verified checkmark badge pip in `AdminColors.primary` at bottom-right corner.
-   - Brand Wordmark: `"PARCHA COUNT ONLINE"` in uppercase `label-sm` bold (`#375E9D`, tracking 2.5).
+   - Brand Wordmark: `"PARCHA COUNT"` in uppercase `label-sm` bold (`#375E9D`, tracking 2.5).
    - Headline H1: `"Clinic Admin"` in 28px Plus Jakarta Sans bold (`#0D1C2E`).
    - Subtitle: `"Sign in to manage your clinic."` in `body-md` (`#3D4A41`).
 

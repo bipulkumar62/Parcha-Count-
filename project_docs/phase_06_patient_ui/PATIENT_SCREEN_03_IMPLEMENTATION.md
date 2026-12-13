@@ -25,7 +25,7 @@
 ## 2. Assets Integrated
 
 - **Doctor Portrait (Dr. Rajesh Kumar):** `assets/images/dr_rajesh_kumar.jpg` (96x96 px rounded-2xl with 14px verified badge).
-- **Brand Logo:** `assets/images/parcha_count_logo_patient.png` (32px height in fixed app bar).
+- **Brand Logo:** `assets/images/parcha_count_logo_mark.png` (32px height in fixed app bar).
 - **Icons:** Material Icons matching Stitch reference:
   - `Icons.arrow_back_rounded` (24px `#002553` back button)
   - `Icons.person_rounded` (18px white in 32x32 navy circular avatar)

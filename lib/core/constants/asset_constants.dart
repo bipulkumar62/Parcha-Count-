@@ -6,8 +6,8 @@ class AssetConstants {
   // The square mark is the canonical in-app logo. It is already padded on a
   // white plate, so it stays crisp inside square tiles on every screen.
   static const String logoMark = 'assets/images/parcha_count_logo_mark.png';
-  static const String logoPatient = 'assets/images/parcha_count_logo_patient.png';
-  static const String logoAdmin = 'assets/images/parcha_count_logo_admin.png';
+  static const String logoPatient = logoMark;
+  static const String logoAdmin = logoMark;
   static const String loginBgConsultation =
       'assets/images/login_bg_consultation.jpg';
   static const String drRajeshKumar = 'assets/images/dr_rajesh_kumar.jpg';

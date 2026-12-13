@@ -25,7 +25,7 @@
    - Logo Container: `w-16 h-16 rounded-xl bg-surface-container-lowest p-2 shadow-md flex items-center justify-center relative`.
      - Parcha Count Admin square logo mark (48x48 / `w-12 h-12`).
      - Verified badge pip: Bottom-right corner green circle (`bg-primary text-on-primary rounded-full p-0.5 shadow-sm`) with `verified` icon (14px).
-   - Brand Wordmark: Upper title `"PARCHA COUNT ONLINE"` in uppercase `label-sm` bold (`#375e9d`, tracking-widest).
+   - Brand Wordmark: Upper title `"PARCHA COUNT"` in uppercase `label-sm` bold (`#375e9d`, tracking-widest).
    - Headline (H1): `"Clinic Admin"` in `headline-xl-mobile` (`28px`, font-weight 700, Plus Jakarta Sans, `#0d1c2e`).
    - Subtitle: `"Sign in to manage your clinic."` in `body-md` (`14px`, `#3d4a41`).
 

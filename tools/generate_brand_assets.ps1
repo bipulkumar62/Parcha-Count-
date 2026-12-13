@@ -104,12 +104,11 @@ $g.DrawImage($markCrop, (New-Object System.Drawing.Rectangle([int]((1024 - $targ
 $g.Dispose()
 
 $mark1024.Save((Join-Path $imagesDir 'parcha_count_logo_mark.png'), [System.Drawing.Imaging.ImageFormat]::Png)
-$mark1024.Save((Join-Path $imagesDir 'parcha_count_logo_patient.png'), [System.Drawing.Imaging.ImageFormat]::Png)
-$mark1024.Save((Join-Path $imagesDir 'parcha_count_logo_admin.png'), [System.Drawing.Imaging.ImageFormat]::Png)
 $mark1024.Dispose()
 
-# Full lock-up (mark + wordmark) kept as a master PNG for store/listing work.
-$master.Save((Join-Path $imagesDir 'parcha_count_logo_full.png'), [System.Drawing.Imaging.ImageFormat]::Png)
+# Full lock-up (mark + wordmark) is a store/listing master, not an app asset.
+$storeDir = Join-Path $root 'store_assets'
+$master.Save((Join-Path $storeDir 'parcha_count_logo_full.png'), [System.Drawing.Imaging.ImageFormat]::Png)
 $master.Dispose()
 
 # ---------- Android launcher icons ----------
@@ -143,7 +142,6 @@ Save-MarkIcon -Mark $markCrop -Size 512 -HeightRatio 0.60 -RadiusRatio 0.0 -Tran
 Save-MarkIcon -Mark $markCrop -Size 48 -HeightRatio 0.82 -RadiusRatio 0.22 -TransparentOutside $true -Destination (Join-Path $root 'web\favicon.png')
 
 # ---------- Store icon ----------
-$storeDir = Join-Path $root 'store_assets'
 Save-MarkIcon -Mark $markCrop -Size 512 -HeightRatio 0.78 -RadiusRatio 0.0 -TransparentOutside $false -Destination (Join-Path $storeDir 'app_icon_512.png')
 
 $markCrop.Dispose()

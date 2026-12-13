@@ -470,8 +470,8 @@ flutter doctor
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/bipulkumar62/Easycheck-ONLINE.git
-cd Easycheck-ONLINE
+git clone https://github.com/bipulkumar62/Parcha-Count-.git parcha-count
+cd parcha-count
 ```
 
 ### Install Flutter Dependencies

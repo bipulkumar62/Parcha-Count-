@@ -1,7 +1,7 @@
 # Clinic Authorization
 
 **Phase:** Task 20 — Clinic Authorization  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Access Rules
 

@@ -1,7 +1,7 @@
 # Firebase Project Configuration
 
 **Phase:** Task 17 — Firebase Project Setup & Backend Architecture  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
@@ -10,7 +10,7 @@
 
 | Field | Value |
 |-------|-------|
-| Project Name | EasyCheck ONLINE |
+| Project Name | Parcha Count ONLINE |
 | Project ID | `easycheck-online` |
 | Project Number | `1085858861836` |
 | Firebase Console URL | `https://console.firebase.google.com/project/easycheck-online` |
@@ -23,7 +23,7 @@
 
 | Field | Value |
 |-------|-------|
-| Package Name | `com.easycheck.online.easycheck_online` |
+| Package Name | `com.parchacount.online` |
 | SHA-1 Certificate Fingerprint | `65:B4:62:EA:69:9E:65:F7:20:FF:75:B0:6A:E5:9B:EE:DD:D5:1A:57` |
 | SHA-256 Certificate Fingerprint | `79:93:39:19:16:EF:EE:D0:40:9F:1C:8A:D6:B6:1C:AA:54:D8:6D:90:6E:B1:C5:B9:27:69:06:D3:1C:3A:68:70` |
 | google-services.json | `android/app/google-services.json` |
@@ -37,7 +37,7 @@
 | Setting | Value |
 |---------|-------|
 | Providers enabled | Anonymous, Google Sign-In |
-| OAuth brand display name | EasyCheck Online |
+| OAuth brand display name | Parcha Count |
 | Support email | `bipulkumarsiwan6262@gmail.com` |
 | Auto-delete anonymous accounts | Not configured (default) |
 
@@ -109,12 +109,12 @@ If the Firebase project needs to be recreated or verified:
 1. **Create Project:**
    - Go to https://console.firebase.google.com/
    - Click "Add Project"
-   - Project name: "EasyCheck ONLINE"
+   - Project name: "Parcha Count ONLINE"
    - Disable Google Analytics (not required for MVP)
 
 2. **Register Android App:**
    - Project Settings > General > Your apps > Add app > Android
-   - Package name: `com.easycheck.online.easycheck_online`
+   - Package name: `com.parchacount.online`
    - Register app and download `google-services.json`
    - Place at `android/app/google-services.json`
 

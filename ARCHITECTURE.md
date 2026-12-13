@@ -1,6 +1,6 @@
-# ARCHITECTURE.md — EasyCheck Online System Architecture
+# ARCHITECTURE.md — Parcha Count System Architecture
 
-> **Application:** EasyCheck Online (`easycheck-online`)  
+> **Application:** Parcha Count (`easycheck-online`)  
 > **Type:** Real-Time Outpatient & Clinic Queue Tracking System  
 > **Platform:** Flutter Cross-Platform (Android & Web) + Firebase Cloud Services  
 > **Status:** Production-Ready Architectural Specification  
@@ -10,7 +10,7 @@
 
 ## 1. High-Level System Architecture
 
-EasyCheck Online operates on a **Direct-to-Firestore Reactive Client Architecture**. The Flutter application connects directly to Google Cloud Firestore using real-time document snapshot listeners over gRPC / WebSockets, eliminating the need for a traditional custom backend server layer for standard client CRUD operations.
+Parcha Count operates on a **Direct-to-Firestore Reactive Client Architecture**. The Flutter application connects directly to Google Cloud Firestore using real-time document snapshot listeners over gRPC / WebSockets, eliminating the need for a traditional custom backend server layer for standard client CRUD operations.
 
 Privileged administrative actions and platform-level lifecycle changes are handled by a dedicated, trusted Node.js CLI tool powered by the Firebase Admin SDK.
 
@@ -77,7 +77,7 @@ lib/
 ```
 
 ### 2.1 Dual Design System Implementation
-To maintain clear psychological and operational boundaries between roles, EasyCheck Online uses two distinct design systems:
+To maintain clear psychological and operational boundaries between roles, Parcha Count uses two distinct design systems:
 1. **Clinical Clarity (Patient Experience):**
    - **Primary Surface:** `#F8F9FF` (Calm clinical canvas)
    - **Primary Accent:** `#002553` (Deep Navy) & `#006D44` (Emerald Green)
@@ -92,7 +92,7 @@ To maintain clear psychological and operational boundaries between roles, EasyCh
 ## 3. Communication & Data Synchronization Protocols
 
 ### 3.1 Real-Time Snapshot Sync (Firestore Streams)
-EasyCheck does not poll for queue changes. Both patient discovery and clinic dashboards subscribe to reactive Firestore streams:
+Parcha Count does not poll for queue changes. Both patient discovery and clinic dashboards subscribe to reactive Firestore streams:
 - `QueueRepository.sessionStream(clinicId, date)`: Emits real-time updates for today's active ticket counter.
 - `ClinicRepository.clinicStream(clinicId)`: Emits changes to doctor availability (`available`, `delayed`, `offDuty`), clinic online state, and OPD timings.
 - `ClinicRepository.clinicsStream()`: Emits active and offline clinics for patient discovery.

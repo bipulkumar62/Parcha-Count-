@@ -1,7 +1,7 @@
 # End-to-End Test Report
 
 **Phase:** Task 22 — Full Integration  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** November 1, 2026
 
 ## Test Results Summary
@@ -34,7 +34,7 @@
 
 | Test Name | Status |
 |-----------|--------|
-| EasyCheckApp bootstraps and renders patient login | ✅ PASS |
+| ParchaCountApp bootstraps and renders patient login | ✅ PASS |
 | PatientHomeScreen renders discovery header and registered clinics | ✅ PASS |
 | ClinicDetailsScreen renders Today Parchi Count card | ✅ PASS |
 | AdminLoginScreen renders clinic admin title and Google button | ✅ PASS |

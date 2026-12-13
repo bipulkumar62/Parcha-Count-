@@ -1,6 +1,6 @@
 # STALE-SESSION.md — Session Invalidation & Logout Security Audit
 
-> **Target Project:** EasyCheck Online (`easycheck-online`)  
+> **Target Project:** Parcha Count (`easycheck-online`)  
 > **Auditor Role:** Senior Application Security Engineer & Cloud Security Architect  
 > **Audit Status:** Complete — Read-Only Forensic Assessment  
 > **Document Version:** 1.0.0  
@@ -10,9 +10,9 @@
 
 ## 1. Executive Summary & Audit Scope
 
-This document provides a comprehensive security audit of session lifecycle management, token revocation mechanisms, client-side logout implementations, and administrative deactivation workflows across **EasyCheck Online**.
+This document provides a comprehensive security audit of session lifecycle management, token revocation mechanisms, client-side logout implementations, and administrative deactivation workflows across **Parcha Count**.
 
-EasyCheck Online is a dual-persona clinic queue and real-time tally tracking system built with **Flutter (Mobile/Web)**, **Google Identity Services (OAuth 2.0)**, **Firebase Authentication**, **Cloud Firestore (Security Rules v2)**, **Firebase App Check**, and a **Supabase Edge Function** (`clinic-photo-upload`).
+Parcha Count is a dual-persona clinic queue and real-time tally tracking system built with **Flutter (Mobile/Web)**, **Google Identity Services (OAuth 2.0)**, **Firebase Authentication**, **Cloud Firestore (Security Rules v2)**, **Firebase App Check**, and a **Supabase Edge Function** (`clinic-photo-upload`).
 
 ### High-Level Audit Findings
 
@@ -31,7 +31,7 @@ EasyCheck Online is a dual-persona clinic queue and real-time tally tracking sys
 
 ### 2.1 Identity & Session Mechanics
 
-EasyCheck Online does not employ traditional stateful server sessions, HTTP session cookies, or Redis session stores. The application runs on a federated, token-based hybrid architecture:
+Parcha Count does not employ traditional stateful server sessions, HTTP session cookies, or Redis session stores. The application runs on a federated, token-based hybrid architecture:
 
 ```
 +---------------------------------------------------------------------------------------+
@@ -489,5 +489,5 @@ Execute these test scenarios to verify stale session protections:
 2. **Explicit User Approval Required:** Before applying Layer 1, 2, or 3 remediations to the codebase, explicit approval from the project owner is required.
 
 ---
-*Report compiled by Senior Application Security Engineer & Cloud Security Auditor for EasyCheck Online.*
+*Report compiled by Senior Application Security Engineer & Cloud Security Auditor for Parcha Count.*
 

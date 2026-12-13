@@ -1001,7 +1001,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     if (_loading) {
       return _buildShell(
         title: l10n.t('clinicAdminTitle'),
-        subtitle: l10n.t('easycheckAdmin'),
+        subtitle: l10n.t('parchaCountAdmin'),
         child: const Padding(
           padding: EdgeInsets.symmetric(vertical: 80),
           child: Center(child: CircularProgressIndicator()),
@@ -1012,7 +1012,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     if (_error != null) {
       return _buildShell(
         title: l10n.t('clinicAdminTitle'),
-        subtitle: l10n.t('easycheckAdmin'),
+        subtitle: l10n.t('parchaCountAdmin'),
         child: _buildErrorState(),
       );
     }
@@ -1020,7 +1020,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     if (_clinic == null) {
       return _buildShell(
         title: l10n.t('clinicAdminTitle'),
-        subtitle: l10n.t('easycheckAdmin'),
+        subtitle: l10n.t('parchaCountAdmin'),
         child: _buildUnassignedState(),
       );
     }
@@ -1292,7 +1292,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     final l10n = AppLocalizations.of(context);
     return _buildPage(
       title: clinic.name,
-      subtitle: '${l10n.t('doctorConsole')} • EASYCHECK',
+      subtitle: '${l10n.t('doctorConsole')} • PARCHA COUNT',
       children: [
         _buildClinicHeaderCard(clinic),
         const SizedBox(height: AppSpacing.spaceMd),
@@ -1993,7 +1993,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     final l10n = AppLocalizations.of(context);
     return _buildPage(
       title: l10n.t('intakeHistoryTitle'),
-      subtitle: '${l10n.t('doctorConsole')} • EASYCHECK',
+      subtitle: '${l10n.t('doctorConsole')} • PARCHA COUNT',
       children: [
         StreamBuilder<List<QueueHistoryEntry>>(
           stream: _queueRepository.historyStream(clinic.clinicId, _dateKey),
@@ -2118,7 +2118,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     final l10n = AppLocalizations.of(context);
     return _buildPage(
       title: l10n.t('staffManagementTitle'),
-      subtitle: '${l10n.t('doctorConsole')} • EASYCHECK',
+      subtitle: '${l10n.t('doctorConsole')} • PARCHA COUNT',
       children: [
         FutureBuilder<List<ClinicMembershipModel>>(
           future: _membersFuture,
@@ -2261,7 +2261,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
     final l10n = AppLocalizations.of(context);
     return _buildPage(
       title: l10n.t('clinicProfileTitle'),
-      subtitle: '${l10n.t('doctorConsole')} • EASYCHECK',
+      subtitle: '${l10n.t('doctorConsole')} • PARCHA COUNT',
       children: [
         _buildClinicPhotoCard(clinic),
         const SizedBox(height: AppSpacing.spaceMd),

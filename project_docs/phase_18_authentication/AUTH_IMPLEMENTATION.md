@@ -1,14 +1,14 @@
 # Auth Implementation
 
 **Phase:** Task 18 — Firebase Authentication Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
 
 ## 1. Executive Summary
 
-Firebase Authentication has been integrated into the EasyCheck Online Flutter application using **Google Sign-In (OAuth 2.0)** as the primary authentication method, with **Firebase Anonymous Authentication** available as a fallback. The existing Stitch UI designs have been preserved exactly — no visual redesign was performed.
+Firebase Authentication has been integrated into the Parcha Count Flutter application using **Google Sign-In (OAuth 2.0)** as the primary authentication method, with **Firebase Anonymous Authentication** available as a fallback. The existing Stitch UI designs have been preserved exactly — no visual redesign was performed.
 
 The implementation connects the patient and clinic-admin login flows to real Firebase Authentication, replacing the previously simulated OAuth handshake.
 
@@ -65,11 +65,11 @@ The implementation connects the patient and clinic-admin login flows to real Fir
 
 | Aspect | Implementation |
 |--------|---------------|
-| Auth state listener | `FirebaseAuth.instance.authStateChanges()` in `EasyCheckApp` |
+| Auth state listener | `FirebaseAuth.instance.authStateChanges()` in `ParchaCountApp` |
 | Token persistence | Handled automatically by Firebase Auth SDK |
 | Id token expiry | 1 hour (auto-refreshed by SDK) |
 | Sign-out on app close | Not implemented (session persists) |
-| Duplicate listeners | Avoided — single `StreamBuilder` in `EasyCheckApp` |
+| Duplicate listeners | Avoided — single `StreamBuilder` in `ParchaCountApp` |
 
 ---
 
@@ -131,7 +131,7 @@ The implementation connects the patient and clinic-admin login flows to real Fir
 
 | # | Test Name | Result |
 |---|-----------|--------|
-| 1 | EasyCheckApp bootstraps and renders patient login | PASS |
+| 1 | ParchaCountApp bootstraps and renders patient login | PASS |
 | 2 | PatientHomeScreen renders discovery header and registered clinics | PASS |
 | 3 | ClinicDetailsScreen renders Today Parchi Count card | PASS |
 | 4 | AdminLoginScreen renders clinic admin title and Google button | PASS |

@@ -67,7 +67,7 @@ class AboutScreen extends StatelessWidget {
           const SizedBox(width: 10),
           const Expanded(
             child: Text(
-              'About EasyCheck',
+              'About Parcha Count',
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: TextStyle(
@@ -113,7 +113,7 @@ class AboutScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text(
-                      'EASYCHECK',
+                      'PARCHA COUNT',
                       maxLines: 1,
                       style: TextStyle(
                         fontFamily: 'Inter',
@@ -125,7 +125,7 @@ class AboutScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      'EasyCheck Online',
+                      'Parcha Count',
                       maxLines: 2,
                       style: const TextStyle(
                         fontFamily: 'Plus Jakarta Sans',
@@ -336,7 +336,7 @@ class AboutScreen extends StatelessWidget {
           ),
           const SizedBox(height: 4),
           const Text(
-            'EasyCheck Online is an outpatient queue and clinic-discovery '
+            'Parcha Count is an outpatient queue and clinic-discovery '
             'service. It does not provide medical advice, diagnosis or '
             'treatment. In a medical emergency in India, call 112 or go to the '
             'nearest emergency department.',
@@ -370,9 +370,9 @@ class _AboutSection {
 const List<_AboutSection> _sections = [
   _AboutSection(
     icon: Icons.medical_services_outlined,
-    title: 'What EasyCheck does',
+    title: 'What Parcha Count does',
     paragraphs: [
-      'EasyCheck Online connects patients with registered clinics through a '
+      'Parcha Count connects patients with registered clinics through a '
           'live outpatient (OPD) and parchi queue. It is designed for everyday '
           'clinic visits, not for emergency care.',
       'Patients can check a clinic before travelling. Clinic teams can keep '
@@ -424,7 +424,7 @@ const List<_AboutSection> _sections = [
     icon: Icons.lock_outline_rounded,
     title: 'Privacy and your data',
     paragraphs: [
-      'EasyCheck collects only the information needed to run the service: '
+      'Parcha Count collects only the information needed to run the service: '
           'account details from sign-in, clinic access-request details, and '
           'clinic and queue information. We do not sell patient or clinic '
           'data.',
@@ -438,7 +438,7 @@ const List<_AboutSection> _sections = [
     icon: Icons.health_and_safety_outlined,
     title: 'Safety',
     paragraphs: [
-      'EasyCheck helps you find a clinic and follow its queue. It does not '
+      'Parcha Count helps you find a clinic and follow its queue. It does not '
           'provide medical advice, diagnosis or treatment, and a live queue '
           'count is not a promise of a consultation time.',
       'If you have a medical emergency in India, call 112 or go to the '

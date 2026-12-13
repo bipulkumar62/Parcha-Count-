@@ -1,7 +1,7 @@
 # Queue Test Report
 
 **Phase:** Task 21 — Queue Test Report  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Test Scenarios
 

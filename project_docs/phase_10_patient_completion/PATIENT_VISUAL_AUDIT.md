@@ -1,4 +1,4 @@
-# Patient Visual Audit: EasyCheck Online
+# Patient Visual Audit: Parcha Count
 
 **Phase:** Phase 10 — Patient UI Completion & Verification  
 **Date:** October 31, 2026

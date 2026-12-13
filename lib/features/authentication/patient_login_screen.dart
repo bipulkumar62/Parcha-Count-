@@ -280,14 +280,14 @@ class _PatientLoginScreenState extends State<PatientLoginScreen> {
 
                             const SizedBox(height: 10),
 
-                            // Brand Wordmark: "EasyCheck Online"
+                            // Brand Wordmark: "Parcha Count"
                             FittedBox(
                               fit: BoxFit.scaleDown,
                               child: Row(
                                 mainAxisAlignment: MainAxisAlignment.center,
                                 children: [
                                   const Text(
-                                    'EasyCheck',
+                                    'Parcha',
                                     style: TextStyle(
                                       fontFamily: 'Inter',
                                       fontSize: 18,
@@ -298,7 +298,7 @@ class _PatientLoginScreenState extends State<PatientLoginScreen> {
                                   ),
                                   const SizedBox(width: 5),
                                   const Text(
-                                    'Online',
+                                    'Count',
                                     style: TextStyle(
                                       fontFamily: 'Inter',
                                       fontSize: 18,

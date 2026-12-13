@@ -1,7 +1,7 @@
 # Queue Data Schema
 
 **Phase:** Task 21 — Queue Backend  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Collection: queue_sessions
 

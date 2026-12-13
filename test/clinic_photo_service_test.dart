@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:easycheck_online/core/errors/app_failure.dart';
-import 'package:easycheck_online/features/clinics/clinic_photo_service.dart';
+import 'package:parcha_count/core/errors/app_failure.dart';
+import 'package:parcha_count/features/clinics/clinic_photo_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';

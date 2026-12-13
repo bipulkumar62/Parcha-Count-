@@ -1,7 +1,7 @@
 # Patient Realtime Integration
 
 **Phase:** Task 21 — Patient Realtime Integration  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Integration Points
 

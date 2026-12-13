@@ -1,6 +1,6 @@
 # SOFT-DELETE-CONSISTENCY.md — Comprehensive Soft-Delete & Deactivation Audit
 
-> **Target Application:** EasyCheck Online (`easycheck-online`)  
+> **Target Application:** Parcha Count (`easycheck-online`)  
 > **Auditor Role:** Senior Software Engineer — Data Integrity, Distributed Systems & Database Architecture  
 > **Audit Status:** Complete — Read-Only Forensic Assessment  
 > **Document Version:** 1.0.0  
@@ -11,9 +11,9 @@
 
 ## 1. Executive Summary & Audit Scope
 
-This document provides a comprehensive audit of **soft-delete consistency**, **logical deactivation patterns**, **cascading visibility**, and **data retention boundaries** across **EasyCheck Online**.
+This document provides a comprehensive audit of **soft-delete consistency**, **logical deactivation patterns**, **cascading visibility**, and **data retention boundaries** across **Parcha Count**.
 
-In distributed architectures and multi-tenant applications like EasyCheck, records are rarely physically purged (`hard deleted`) immediately upon termination or removal due to audit compliance, historical integrity (e.g., healthcare parchi audit logs), and legal constraints. Instead, the application relies on logical flags (`isActive: bool`) and lifecycle statuses (`status: 'active' | 'paused' | 'closed'`).
+In distributed architectures and multi-tenant applications like Parcha Count, records are rarely physically purged (`hard deleted`) immediately upon termination or removal due to audit compliance, historical integrity (e.g., healthcare parchi audit logs), and legal constraints. Instead, the application relies on logical flags (`isActive: bool`) and lifecycle statuses (`status: 'active' | 'paused' | 'closed'`).
 
 If soft-deleted or deactivated parent entities (such as a disabled clinic or offboarded clinic member) continue to allow child mutations or surface in public queries, the system exhibits **soft-delete inconsistency**.
 
@@ -34,7 +34,7 @@ If soft-deleted or deactivated parent entities (such as a disabled clinic or off
 
 ### 2.1 Entity Deletion & Deactivation Strategy
 
-EasyCheck Online employs a hybrid deletion model:
+Parcha Count employs a hybrid deletion model:
 
 | Entity / Collection | Deletion Strategy | Soft-Delete Key / Flag | Hard Delete Allowed? | Deletion Trigger / Actor |
 | :--- | :---: | :---: | :---: | :--- |

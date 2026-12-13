@@ -1,4 +1,4 @@
-/// Base exception class for EasyCheck Online.
+/// Base exception class for Parcha Count.
 class AppException implements Exception {
   final String message;
   final String? code;

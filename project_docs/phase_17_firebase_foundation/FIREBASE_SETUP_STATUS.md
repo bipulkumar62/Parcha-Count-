@@ -1,7 +1,7 @@
 # Firebase Setup Status
 
 **Phase:** Task 17 — Firebase Project Setup & Backend Architecture  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
@@ -29,7 +29,7 @@
 | Storage Bucket | `easycheck-online.firebasestorage.app` | `firebase.json`, `google-services.json` |
 | Firestore Location | `asia-south1` | `firebase.json` |
 | Default Database | `(default)` | `firebase.json` |
-| Android Package | `com.easycheck.online.easycheck_online` | `google-services.json`, `.env` |
+| Android Package | `com.parchacount.online` | `google-services.json`, `.env` |
 | Firebase Auth Providers | anonymous, googleSignIn | `firebase.json` |
 | `google-services.json` | ✅ Present | `android/app/google-services.json` |
 | `firebase.json` | ✅ Present | Project root |

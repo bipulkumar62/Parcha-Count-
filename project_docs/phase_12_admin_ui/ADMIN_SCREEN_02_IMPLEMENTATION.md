@@ -2,7 +2,7 @@
 
 **Screen Name:** Clinic Admin Dashboard  
 **Phase:** Phase 12 — Admin UI Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Design System:** Clinical Precision  
 **Stitch Source:** `stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/clinic_admin_dashboard/`  
 **HTML/CSS Source:** `clinic_admin_dashboard/code.html`  
@@ -18,8 +18,8 @@
 1. **Fixed Top App Bar (Header):**
    - Height 64px (`h-16`), fixed at top with safe-area padding (`pt-safe`), background `surface/90` with `backdrop-blur-xl`, subtle shadow `0 1px 8px rgba(7,59,120,0.04)`.
    - Left Cluster:
-     - EasyCheck Admin Logo (height 32px / `h-8`).
-     - Subtitle Row: `"CLINIC ADMIN"` in `label-sm` (`#006a42`) + dot separator + `"EASYCHECK ADMIN"` in `label-sm` (`#375e9d`).
+     - Parcha Count Admin Logo (height 32px / `h-8`).
+     - Subtitle Row: `"CLINIC ADMIN"` in `label-sm` (`#006a42`) + dot separator + `"PARCHA COUNT ADMIN"` in `label-sm` (`#375e9d`).
      - Clinic Title: `"Apex Care Polyclinic"` in `headline-sm` (`16px`, Plus Jakarta Sans, `#0d1c2e`).
    - Right Cluster:
      - Profile Avatar Button: 32x32 rounded-full staff avatar photo (`Reception Apex`) with shadow `0 1px 4px rgba(7,59,120,0.12)`.

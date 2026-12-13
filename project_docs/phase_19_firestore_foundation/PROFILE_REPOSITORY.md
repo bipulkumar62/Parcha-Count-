@@ -1,7 +1,7 @@
 # Profile Repository
 
 **Phase:** Task 19 — Firestore Foundation  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Class: UserProfileRepository
 

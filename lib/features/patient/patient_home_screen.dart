@@ -745,7 +745,7 @@ class _PatientHomeScreenState extends State<PatientHomeScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           const Text(
-                            'EASYCHECK',
+                            'PARCHA COUNT',
                             maxLines: 1,
                             style: TextStyle(
                               fontFamily: 'Inter',
@@ -1300,8 +1300,8 @@ class _PatientHomeScreenState extends State<PatientHomeScreen> {
                         ),
                         _buildSettingsTile(
                           icon: Icons.info_outline_rounded,
-                          title: l10n.t('aboutEasyCheck'),
-                          subtitle: l10n.t('aboutEasyCheckSubtitle'),
+                          title: l10n.t('aboutParchaCount'),
+                          subtitle: l10n.t('aboutParchaCountSubtitle'),
                           onTap: _openAbout,
                         ),
                         _buildSettingsTile(

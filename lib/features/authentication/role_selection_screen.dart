@@ -173,7 +173,7 @@ class _RoleSelectionScreenState extends State<RoleSelectionScreen> {
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                'EasyCheck',
+                'Parcha',
                 style: TextStyle(
                   fontFamily: 'Inter',
                   fontSize: 22,
@@ -184,7 +184,7 @@ class _RoleSelectionScreenState extends State<RoleSelectionScreen> {
               ),
               SizedBox(width: 5),
               Text(
-                'Online',
+                'Count',
                 style: TextStyle(
                   fontFamily: 'Inter',
                   fontSize: 22,

@@ -1,9 +1,9 @@
 {
-  "name": "easycheck-admin-cli",
+  "name": "parcha-count-admin-cli",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Trusted local operations CLI for EasyCheck Online. Uses the Admin SDK and never ships inside the app.",
+  "description": "Trusted local operations CLI for Parcha Count. Uses the Admin SDK and never ships inside the app.",
   "scripts": {
     "start": "node index.js"
   },

@@ -1,5 +1,5 @@
-name: easycheck_online
-description: "EasyCheck Online - Real-Time Outpatient & Parchi Clinic Tracking System"
+name: parcha_count
+description: "Parcha Count - Real-Time Outpatient & Parchi Clinic Tracking System"
 publish_to: 'none'
 
 version: 1.0.1+3

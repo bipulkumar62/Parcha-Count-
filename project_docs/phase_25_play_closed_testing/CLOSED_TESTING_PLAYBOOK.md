@@ -1,6 +1,6 @@
 # Closed Testing Playbook — Play Console Requirements
 
-**App:** EasyCheck Online (`com.easycheck.online.easycheck_online`)
+**App:** Parcha Count (`com.parchacount.online`)
 **Rejected:** 11 November 2026
 **Rejection reason:** Play Console Requirements — new personal developer account closed-testing gate
 **Requirement:** at least **12 testers opted in for 14 continuous days** before applying for production access
@@ -155,7 +155,7 @@ SDK" claim from the earlier readiness document.
 5. Confirm each tester:
    - opens the opt-in URL while signed in to the Google account you added
    - accepts the invitation
-   - installs EasyCheck from the Play Store link
+   - installs Parcha Count from the Play Store link
    - signs in with Google successfully
 6. Keep the track, tester list and app installed for **14 continuous days**.
 

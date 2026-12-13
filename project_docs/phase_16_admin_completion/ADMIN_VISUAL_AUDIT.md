@@ -1,7 +1,7 @@
 # Admin Visual Audit
 
 **Phase:** Task 16 — Complete Admin UI Audit & Phase Completion  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026  
 **Design System:** Clinical Precision (Admin)
 
@@ -32,7 +32,7 @@ All 4 original admin screens from the Stitch design were visually audited agains
 | Ambient Orb 2 | Top-right 192x192, secondary/10, blur-2xl | Container 192x192, secondary alpha 0.10 | **MATCH** |
 | Logo Container | 64x64, surface-container-lowest, rounded-xl (16px), p-2, shadow-md | 64x64, white, radius 16, padding 8, shadow | **MATCH** |
 | Verified Badge Pip | Bottom-right, green circle, verified icon 14px | Positioned 20x20, primary color, verified_rounded size 12 | **MATCH** |
-| Wordmark | "EASYCHECK ONLINE", label-sm bold, #375e9d, tracking-widest | Text 11px, w700, #375E9D, letterSpacing 1.5 | **MATCH** |
+| Wordmark | "PARCHA COUNT ONLINE", label-sm bold, #375e9d, tracking-widest | Text 11px, w700, #375E9D, letterSpacing 1.5 | **MATCH** |
 | Headline H1 | "Clinic Admin", headline-xl-mobile 28px, Plus Jakarta Sans w700, #0d1c2e | Text 28px, w700, #0D1C2E | **MATCH** |
 | Subtitle | "Sign in to manage your clinic.", body-md 14px, #3d4a41 | Text 14px, #3D4A41 | **MATCH** |
 | Auth Card | max-w-sm, rounded-2xl (16px), surface-container-lowest, shadow-sm, p-4 | maxWidth 384, radius 16, white, shadow, padding 16 | **MATCH** |
@@ -56,7 +56,7 @@ All 4 original admin screens from the Stitch design were visually audited agains
 | Shell Type | `mobile_tab` (fixed top bar + fixed bottom nav) | Scaffold with Positioned fixed bars | **MATCH** |
 | Top App Bar | 64px, surface/90, backdrop-blur-xl, shadow 0 1px 8px | 64px Container, surface alpha 0.90, shadow | **MATCH** (blur added via theme) |
 | Logo | h-8 (32px) | Image.asset 32px height | **MATCH** |
-| Subtitle Row | "CLINIC ADMIN" + dot + "EASYCHECK ADMIN", label-sm | Text labelSm with dot separator | **MATCH** |
+| Subtitle Row | "CLINIC ADMIN" + dot + "PARCHA COUNT ADMIN", label-sm | Text labelSm with dot separator | **MATCH** |
 | Clinic Title | "Apex Care Polyclinic", headline-sm 16px Plus Jakarta Sans | Text headlineSm #0D1C2E | **MATCH** |
 | Profile Avatar | 32x32 rounded-full, staff photo with shadow | 32x32 ClipOval avatar with shadow | **MATCH** |
 | Operational Context Card | rounded-xl (16px), p-4, shadow-sm, flex justify-between | Container radius 24 (rounded2xl), padding 12, elevationLevel1 | **MATCH** |
@@ -152,8 +152,8 @@ All 4 original admin screens from the Stitch design were visually audited agains
 | Title | "Patient Triage Detail", headline-sm #0d1c2e | Text headlineSm onSurface | **MATCH** |
 | Profile Avatar | 32x32 rounded-full | ClipOval avatar 32x32 | **MATCH** |
 | Portal Badge Pill | surface-container-high, red dot, "CLINIC ADMIN PORTAL" | Fixed: surfaceContainerHigh, text onSurface | **MATCH** (colors fixed in Task 14) |
-| EasyCheck Logo Right | 24px height | Image.asset 24px height | **MATCH** |
-| "EasyCheck" Brand | headline-sm bold #375e9d | headlineSm w700 secondary | **MATCH** |
+| Parcha Count Logo Right | 24px height | Image.asset 24px height | **MATCH** |
+| "Parcha Count" Brand | headline-sm bold #375e9d | headlineSm w700 secondary | **MATCH** |
 | Access Denied Card | rounded-2xl p-6 shadow-md overflow-hidden text-center | Container radius 24 padding 24 shadow clipBehavior | **MATCH** |
 | Ambient Glow | w-36 h-36 surface-container-low opacity-60 | Container 144x144 surfaceContainerLow opacity 0.60 | **MATCH** |
 | Shield Lock Icon | 64x64 rounded-2xl surface-container-low, inner 48x48 rounded-xl surface-container-highest, shield_lock 30px #375e9d | Fixed: outer radius 24, inner radius 16, color surfaceContainerHighest, shield_rounded 30px | **MATCH** (all fixed in Task 14) |

@@ -1,7 +1,7 @@
 # Known Issues
 
 **Phase:** Task 18 — Firebase Authentication Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
@@ -83,7 +83,7 @@ These are style suggestions only. They do not affect compilation, runtime behavi
 |---|-------|-----|------|
 | 1 | Missing `firebase_options.dart` | Created from real `google-services.json` values | `lib/firebase_options.dart` |
 | 2 | Firebase not initialized in `main.dart` | Added `Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform)` | `lib/main.dart` |
-| 3 | No auth state listening | Added `StreamBuilder` with `FirebaseAuth.instance.authStateChanges()` in `EasyCheckApp` | `lib/app/app.dart` |
+| 3 | No auth state listening | Added `StreamBuilder` with `FirebaseAuth.instance.authStateChanges()` in `ParchaCountApp` | `lib/app/app.dart` |
 | 4 | Simulated Google Sign-In (Patient) | Replaced with `FirebaseAuth.instance.signInWithProvider(GoogleAuthProvider())` | `patient_login_screen.dart` |
 | 5 | Simulated Google Sign-In (Admin) | Replaced with `FirebaseAuth.instance.signInWithProvider(GoogleAuthProvider())` | `admin_login_screen.dart` |
 | 6 | Test setUpAll Firebase initialization | Added graceful fallback when Firebase unavailable | `test/widget_test.dart` |

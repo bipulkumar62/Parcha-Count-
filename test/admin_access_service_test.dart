@@ -1,10 +1,10 @@
-import 'package:easycheck_online/features/authentication/admin_access_request_model.dart';
-import 'package:easycheck_online/features/authentication/admin_access_request_repository.dart';
-import 'package:easycheck_online/features/authentication/admin_access_service.dart';
-import 'package:easycheck_online/features/clinics/clinic_membership_model.dart';
-import 'package:easycheck_online/features/clinics/clinic_membership_repository.dart';
-import 'package:easycheck_online/features/clinics/clinic_model.dart';
-import 'package:easycheck_online/features/clinics/clinic_repository.dart';
+import 'package:parcha_count/features/authentication/admin_access_request_model.dart';
+import 'package:parcha_count/features/authentication/admin_access_request_repository.dart';
+import 'package:parcha_count/features/authentication/admin_access_service.dart';
+import 'package:parcha_count/features/clinics/clinic_membership_model.dart';
+import 'package:parcha_count/features/clinics/clinic_membership_repository.dart';
+import 'package:parcha_count/features/clinics/clinic_model.dart';
+import 'package:parcha_count/features/clinics/clinic_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class _FakeMembershipRepository extends ClinicMembershipRepository {

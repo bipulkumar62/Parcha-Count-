@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:easycheck_online/app/theme/app_colors.dart';
-import 'package:easycheck_online/app/theme/app_typography.dart';
-import 'package:easycheck_online/app/theme/app_spacing.dart';
+import 'package:parcha_count/app/theme/app_colors.dart';
+import 'package:parcha_count/app/theme/app_typography.dart';
+import 'package:parcha_count/app/theme/app_spacing.dart';
 
 import '../../core/widgets/live_dot.dart';
 

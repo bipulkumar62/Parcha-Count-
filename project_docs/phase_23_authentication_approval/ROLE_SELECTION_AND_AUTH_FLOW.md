@@ -1,6 +1,6 @@
 # Role Selection & Authentication Flow
 
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Phase:** Task 23  
 **Date:** November 5, 2026
 
@@ -16,7 +16,7 @@ Required heading, rendered exactly:
 
 Supporting copy:
 
-> Choose how you want to use EasyCheck. You can switch later by signing out.
+> Choose how you want to use Parcha Count. You can switch later by signing out.
 
 Two cards are presented:
 
@@ -25,7 +25,7 @@ Two cards are presented:
 | Continue as Patient | `role_patient_button` | `/patient/login` |
 | Continue as Doctor/Staff | `role_admin_button` | `/admin/login` |
 
-Both cards reuse the original Clinical Clarity palette, Inter typography, rounded cards, ambient accent orbs and the EasyCheck logo mark. The layout was checked at 320 px width with no overflow.
+Both cards reuse the original Clinical Clarity palette, Inter typography, rounded cards, ambient accent orbs and the Parcha Count logo mark. The layout was checked at 320 px width with no overflow.
 
 The selected role is **not** an authorization decision. It only chooses which login experience to open.
 

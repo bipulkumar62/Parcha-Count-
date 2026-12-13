@@ -1,6 +1,6 @@
 # Branding & Asset Fixes
 
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Phase:** Task 23  
 **Date:** November 5, 2026
 
@@ -8,7 +8,7 @@
 
 ## 1. Problem
 
-The in-app brand marks and launcher icons were not consistently using the EasyCheck identity. Android could show a default/placeholder launcher icon, and web/PWA icons did not match the in-app logo.
+The in-app brand marks and launcher icons were not consistently using the Parcha Count identity. Android could show a default/placeholder launcher icon, and web/PWA icons did not match the in-app logo.
 
 ---
 
@@ -16,22 +16,22 @@ The in-app brand marks and launcher icons were not consistently using the EasyCh
 
 ### 2.1 Canonical mark
 
-`assets/images/easycheck_logo_mark_square.png` is now the single canonical in-app mark:
+`assets/images/parcha_count_logo_mark.png` is now the single canonical in-app mark:
 
 | Property | Value |
 |----------|-------|
-| Size | 512 × 512 |
+| Size | 1024 × 1024 |
 | Shape | Square |
-| Background | Transparent, already padded |
-| Content | Navy “C”, teal medical cross, navy check |
+| Background | White plate, already padded |
+| Content | Navy clipboard, teal medical cross, checklist ticks and check badge |
 
-The square mark replaces the old wide wordmark in square tiles. The old 136 × 84 `easycheck_logo_mark.png`, `easycheck_logo_patient.png` and `easycheck_logo_admin.png` files remain for compatibility, but no screen uses them as the primary mark.
+The mark is cropped from the Parcha Count master lock-up so launcher icons do not include the small “LIVE” badge or the wordmark, both of which would be unreadable at launcher sizes.
 
 `AssetConstants.logoMark` points at the square mark:
 
 ```dart
 static const String logoMark =
-    'assets/images/easycheck_logo_mark_square.png';
+    'assets/images/parcha_count_logo_mark.png';
 ```
 
 ### 2.2 Shared `BrandMark` widget
@@ -69,7 +69,7 @@ All “live” indicators use these widgets instead of hand-built coloured circl
 | xxhdpi | 144 × 144 | `mipmap-xxhdpi/ic_launcher.png` |
 | xxxhdpi | 192 × 192 | `mipmap-xxxhdpi/ic_launcher.png` |
 
-Each icon is drawn on a white plate with the EasyCheck mark centered and padded so the mark is not clipped by launcher masks.
+Each icon is drawn on a white plate with the Parcha Count mark centered and padded so the mark is not clipped by launcher masks.
 
 ### 3.2 Adaptive icon (Android 8.0+)
 
@@ -106,7 +106,7 @@ The white background matches the mark’s existing white plate and avoids a colo
 | `res/drawable/launch_background.xml` | White background + centred mark |
 | `res/drawable-v21/launch_background.xml` | White background + centred mark |
 
-The launch screen shows the EasyCheck mark on white instead of the default blank Flutter splash.
+The launch screen shows the Parcha Count mark on white instead of the default blank Flutter splash.
 
 ---
 
@@ -131,7 +131,7 @@ Maskable icons use extra padding so the mark stays inside the safe zone when a p
 
 Icons were generated with `System.Drawing` from the square source mark:
 
-1. Load `easycheck_logo_mark_square.png`.
+1. Load `parcha_count_logo_mark.png`.
 2. Create a square canvas at the target size.
 3. Fill white.
 4. Use high-quality bicubic interpolation.
@@ -179,5 +179,5 @@ The feature graphic avoids unverifiable claims and does not name any internal te
 
 - Launcher icons only refresh on Android after reinstalling the app or clearing the launcher’s icon cache; this is platform behavior, not an app bug.
 - The web build must be redeployed to Firebase Hosting for the new icons to appear on the hosted site.
-- No third-party or copyrighted logo was introduced; the mark is the project’s own EasyCheck identity.
+- No third-party or copyrighted logo was introduced; the mark is the project’s own Parcha Count identity.
 - Play Store may apply its own rounded mask to the 512 × 512 icon. The mark is padded so the “C” and check remain inside the safe area.

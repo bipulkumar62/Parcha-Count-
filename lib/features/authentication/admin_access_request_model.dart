@@ -1,5 +1,5 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:easycheck_online/features/clinics/clinic_model.dart';
+import 'package:parcha_count/features/clinics/clinic_model.dart';
 
 /// Lifecycle of a clinic-admin access request.
 ///

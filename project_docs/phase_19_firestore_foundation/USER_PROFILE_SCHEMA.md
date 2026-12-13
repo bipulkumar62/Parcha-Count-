@@ -1,7 +1,7 @@
 # User Profile Schema
 
 **Phase:** Task 19 — Firestore Foundation  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Collection: users
 

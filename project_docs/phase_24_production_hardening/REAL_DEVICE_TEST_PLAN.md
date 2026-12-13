@@ -17,7 +17,7 @@ result was not observed.
 
 | # | Step | Expected result | Result |
 |---|---|---|---|
-| A1 | Uninstall any older EasyCheck build, then install the release APK | Install succeeds | |
+| A1 | Uninstall any older Parcha Count build, then install the release APK | Install succeeds | |
 | A2 | Open the app | Role selection shows “Aap kis roop mein continue karna chahte hain?” with Patient and Doctor/Staff | |
 | A3 | Rotate the phone and use 200% font size | No horizontal overflow; buttons stay tappable | |
 

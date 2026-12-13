@@ -1,7 +1,7 @@
 # Security Rules
 
 **Phase:** Task 19 — Firestore Foundation  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## File: firestore.rules
 

@@ -1,4 +1,4 @@
-# Patient Screen Map: EasyCheck Online
+# Patient Screen Map: Parcha Count
 
 **Design System:** Clinical Clarity  
 **Source Directory:** `stitch_easycheck_clinic_mobile_ui/stitch_easycheck_clinic_mobile_ui/`  
@@ -24,8 +24,8 @@
 
 2. **Top Header Area (Brand & Status):**
    - Live Sync Status Chip: Pill badge (`rounded-full bg-surface-container-lowest/90 px-3 py-1.5 shadow-sm backdrop-blur-md`). Contains a live pulsing emerald ping indicator (2x2 animated ping circle + solid emerald circle `#006d44`) and uppercase label `"LIVE CLINIC DESKS ACTIVE"` in `label-sm` (`11px`, font-weight 600, tracking 0.03em).
-   - Brand Icon Container: `w-14 h-14 rounded-2xl bg-surface-container-lowest p-2 shadow-sm` housing the EasyCheck Online logo.
-   - Brand Wordmark: Two-tone typography: `"EasyCheck"` in `headline-sm` bold (`#002553`), followed by `"Online"` in `headline-sm` semi-bold (`#006d44`).
+   - Brand Icon Container: `w-14 h-14 rounded-2xl bg-surface-container-lowest p-2 shadow-sm` housing the Parcha Count logo.
+   - Brand Wordmark: Two-tone typography: `"Parcha Count"` in `headline-sm` bold (`#002553`), followed by `"Online"` in `headline-sm` semi-bold (`#006d44`).
    - Subtitle: `"OFFICIAL PATIENT PORTAL"` in uppercase `label-sm` (`#434750` with 80% opacity).
 
 3. **Center-Bottom Card (Value Proposition - Elevation Level 1):**
@@ -74,8 +74,8 @@
 1. **Fixed Top App Bar (Header):**
    - Height 64px (`h-16`), fixed at top with safe-area padding (`pt-safe`), background `surface/80` with `backdrop-blur-xl`, subtle shadow `0 1px 8px rgba(7,59,120,0.04)`.
    - Left Cluster:
-     - EasyCheck Online Logo (height 32px / `h-8`).
-     - Text Column: Uppercase brand mark `"EasyCheck"` in `label-sm` (`#006d44`) above screen title `"Home"` in `title-md` (`16px`, font-weight 600, `#002553`).
+     - Parcha Count Logo (height 32px / `h-8`).
+     - Text Column: Uppercase brand mark `"Parcha Count"` in `label-sm` (`#006d44`) above screen title `"Home"` in `title-md` (`16px`, font-weight 600, `#002553`).
    - Right Cluster:
      - Notification Button: 44x44 circular button with `notifications` icon (22px).
      - User Avatar: 32x32 circle filled with `#002553` containing white `person` icon (18px).
@@ -175,7 +175,7 @@
    - Height 64px (`h-16`), fixed at top with safe-area padding (`pt-safe`), background `surface/80` with `backdrop-blur-xl`.
    - Left Cluster:
      - Back Button: Circular button (`w-11 h-11`) with `arrow_back` icon (24px `#002553`), invoking `history.back()`.
-     - EasyCheck Logo: 32px height.
+     - Parcha Count Logo: 32px height.
      - Title: `"Clinic Details"` in `title-md` (`16px`, font-weight 600, `#002553`).
    - Right Cluster:
      - User Avatar: 32x32 circle filled with `#002553` containing white `person` icon.

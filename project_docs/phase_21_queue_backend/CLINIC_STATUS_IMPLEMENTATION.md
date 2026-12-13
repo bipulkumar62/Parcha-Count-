@@ -1,7 +1,7 @@
 # Clinic Status Implementation
 
 **Phase:** Task 21 — Clinic Status  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Clinic Online/Offline Status
 

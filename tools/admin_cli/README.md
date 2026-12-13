@@ -1,4 +1,4 @@
-# EasyCheck Trusted Operations CLI
+# Parcha Count Trusted Operations CLI
 
 This is the trusted operator tool for actions the mobile app is not allowed to
 perform: approving access requests, provisioning clinic memberships, creating
@@ -10,26 +10,26 @@ is never bundled into the APK or AAB.
 
 ## 1. One-time setup
 
-1. Open the Firebase Console for the EasyCheck project.
+1. Open the Firebase Console for the Parcha Count project.
 2. Go to **Project settings → Service accounts**.
 3. Click **Generate new private key** and download the JSON file.
 4. Keep that file outside source control. Recommended location:
 
    ```text
-   C:\Users\<you>\secrets\easycheck-service-account.json
+   C:\Users\<you>\secrets\parcha-count-service-account.json
    ```
 
 5. Install the CLI dependencies:
 
    ```powershell
-   cd "D:\Easycheck ONLINE\tools\admin_cli"
+   cd "D:\Parcha Count\tools\admin_cli"
    npm install
    ```
 
 6. Set the environment variable for the current PowerShell session:
 
    ```powershell
-   $env:GOOGLE_APPLICATION_CREDENTIALS = "C:\Users\<you>\secrets\easycheck-service-account.json"
+   $env:GOOGLE_APPLICATION_CREDENTIALS = "C:\Users\<you>\secrets\parcha-count-service-account.json"
    ```
 
 Never commit the service account JSON. The repository ignores

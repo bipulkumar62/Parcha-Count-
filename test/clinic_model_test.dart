@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:easycheck_online/features/clinics/clinic_model.dart';
-import 'package:easycheck_online/shared/models/clinic_model.dart' as display;
+import 'package:parcha_count/features/clinics/clinic_model.dart';
+import 'package:parcha_count/shared/models/clinic_model.dart' as display;
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

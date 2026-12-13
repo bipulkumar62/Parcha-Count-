@@ -1,14 +1,14 @@
 # Role Access Handling
 
 **Phase:** Task 18 — Firebase Authentication Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
 
 ## 1. Role-Based Access Control Architecture
 
-EasyCheck Online uses **Firebase Authentication** for identity verification and **Firestore Security Rules** (deferred to Task 19) for authorization. Authentication alone does **not** grant administrative privileges.
+Parcha Count uses **Firebase Authentication** for identity verification and **Firestore Security Rules** (deferred to Task 19) for authorization. Authentication alone does **not** grant administrative privileges.
 
 ### Role Hierarchy
 

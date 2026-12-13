@@ -1,7 +1,7 @@
 # Realtime Sync Report
 
 **Phase:** Task 22 — Realtime Sync  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Stream Listeners
 

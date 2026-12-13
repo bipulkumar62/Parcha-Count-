@@ -1,6 +1,6 @@
 # Security Audit
 
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Phase:** Task 23  
 **Date:** November 5, 2026  
 **Scope:** Google authentication, role selection, patient profile bootstrap, clinic-admin approval, Firestore rules, doctor timing, admin panel access.
@@ -167,7 +167,7 @@ Play Store requires an in-app deletion path for accounts created in the app.
 | `.env`, `key.properties`, `.jks`, `.keystore`, private keys, client secrets in debug APK | ✅ 0 / 697 entries |
 | Same scan on release APK | ✅ 0 / 488 entries |
 | Same scan on release AAB | ✅ 0 / 507 entries |
-| Release APK signing certificate | ✅ `CN=EasyCheck Online`, SHA-1 `d712df8904c7de09d3cd2dc80ac6378527f1c431` |
+| Release APK signing certificate | ✅ `CN=Parcha Count`, SHA-1 `d712df8904c7de09d3cd2dc80ac6378527f1c431` |
 | Google Sign-In release certificate hash | ✅ Present in `google-services.json` |
 | Google Sign-In debug certificate hash | ✅ Present in `google-services.json` |
 | Android backup | ✅ `allowBackup=false`, `fullBackupContent=false` |

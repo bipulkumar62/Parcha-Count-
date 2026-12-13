@@ -1,7 +1,7 @@
 # Authorization Validation
 
 **Phase:** Task 22 — Full Integration  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** November 1, 2026
 
 ## Access Control Test Results

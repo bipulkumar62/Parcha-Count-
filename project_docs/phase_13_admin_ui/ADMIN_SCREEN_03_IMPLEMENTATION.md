@@ -2,7 +2,7 @@
 
 **Screen Name:** Reset Confirmation & Account State Studio  
 **Phase:** Phase 13 — Admin UI Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Design System:** Clinical Precision  
 **Stitch Source:** `stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/reset_confirmation_account_state/`  
 **HTML/CSS Source:** `reset_confirmation_account_state/code.html`  
@@ -19,8 +19,8 @@
 - Height 64px, fixed at top with safe-area padding
 - Background `surface/90` with subtle shadow
 - Left Cluster:
-  - EasyCheck Admin Logo (32px height)
-  - Subtitle Row: `"CLINIC ADMIN"` + dot separator + `"EASYCHECK ADMIN"`
+  - Parcha Count Admin Logo (32px height)
+  - Subtitle Row: `"CLINIC ADMIN"` + dot separator + `"PARCHA COUNT ADMIN"`
   - Clinic Title: `"Apex Care Polyclinic"` in `headline-sm` (Plus Jakarta Sans)
 - Right Cluster:
   - Profile Avatar Button: 32x32 rounded-full staff avatar photo (`Reception Apex`)

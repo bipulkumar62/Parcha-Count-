@@ -1,6 +1,6 @@
 # MULTI-TAB-CONFLICT.md — Multi-Tab & Concurrent Session Audit
 
-> **Target Application:** EasyCheck Online (`easycheck-online`)  
+> **Target Application:** Parcha Count (`easycheck-online`)  
 > **Auditor Role:** Senior Software Engineer — Browser Concurrency, State Management & Production Reliability  
 > **Audit Status:** Complete — Read-Only Forensic Assessment  
 > **Document Version:** 1.0.0  
@@ -11,7 +11,7 @@
 
 ## 1. Executive Summary & Audit Scope
 
-This document provides a comprehensive forensic audit of **multi-tab concurrency**, **browser state synchronization**, **shared web storage interactions**, and **race conditions** across **EasyCheck Online**.
+This document provides a comprehensive forensic audit of **multi-tab concurrency**, **browser state synchronization**, **shared web storage interactions**, and **race conditions** across **Parcha Count**.
 
 When web applications run in a browser environment (Chrome, Edge, Safari, Firefox), users frequently open multiple tabs or windows (e.g., viewing patient queue metrics in Tab A while managing clinic settings or viewing the patient discovery experience in Tab B). Because browser tabs share origin-level resources—including **HTML5 `localStorage`**, **`IndexedDB`**, **Firebase Auth instances**, and **Service Workers**—uncoordinated state mutations in one tab can silently corrupt, desynchronize, or clobber operations in another tab.
 
@@ -106,7 +106,7 @@ This section analyzes the 12 specific concurrency vectors mandated by the audit 
   5. Inspect Tab B.
 - **Current Behavior:** Tab B remains on `AdminDashboardScreen`. The UI continues displaying the clinic's internal queue tally, doctor controls, and staff lists. No redirect or banner appears. When the user in Tab B clicks "Next Ticket", Firestore rejects the request with a raw permission error.
 - **Expected Behavior:** Logging out in Tab A should trigger an immediate logout event in Tab B, clearing sensitive in-memory state and navigating Tab B to the Role Selection screen.
-- **Root Cause & Evidence:** No component in EasyCheck Online subscribes to `FirebaseAuth.instance.authStateChanges()`. Each screen fetches `FirebaseAuth.instance.currentUser` once during `initState()` and holds it in a local `_user` instance variable.
+- **Root Cause & Evidence:** No component in Parcha Count subscribes to `FirebaseAuth.instance.authStateChanges()`. Each screen fetches `FirebaseAuth.instance.currentUser` once during `initState()` and holds it in a local `_user` instance variable.
 - **Impact:** Security risk on shared clinic workstations. A staff member who logs out in one tab leaves another open tab vulnerable to unauthorized access or orphaned state.
 
 ---
@@ -275,7 +275,7 @@ This section analyzes the 12 specific concurrency vectors mandated by the audit 
   - `lib/features/clinics/queue_repository.dart:163-206` (`resetParcha()`)
 - **Status:** **CONFIRMED SECURE & RESILIENT**
 - **Audit Findings:**
-  EasyCheck Online exhibits excellent concurrency design for queue tally operations:
+  Parcha Count exhibits excellent concurrency design for queue tally operations:
   1. **Atomic Transactions:** `incrementParcha`, `decrementParcha`, and `resetParcha` all wrap their operations in `fs.runTransaction<int>()`.
   2. **Optimistic Concurrency Control (OCC):** If Tab A and Tab B click "Increment" at the exact same millisecond, Firestore detects the version conflict on `queue_sessions/{clinicId}_{date}`, automatically retries the second transaction, and commits both (e.g., advancing the counter cleanly from 14 -> 15 -> 16).
   3. **Real-Time Push Synchronization:** Both tabs listen to `sessionStream`, which fires on snapshot updates, ensuring that both Tab A and Tab B immediately display the updated counter without manual page refresh.
@@ -291,7 +291,7 @@ All proposed solutions adhere strictly to the **non-breaking, minimal-footprint*
 ### Solution 1: Global Authentication State Listener (Fixes Vectors 1 & 3)
 
 #### Architecture-Compatible Fix
-Subscribe to `FirebaseAuth.instance.authStateChanges()` in the root application widget (`EasyCheckApp` or `AuthGateScreen`) and individual stateful dashboards.
+Subscribe to `FirebaseAuth.instance.authStateChanges()` in the root application widget (`ParchaCountApp` or `AuthGateScreen`) and individual stateful dashboards.
 
 ```dart
 // Suggested pattern for lib/features/admin/admin_dashboard_screen.dart
@@ -412,7 +412,7 @@ $$\text{Final Reliability Score} = 100 - (3 \times 10) - (2 \times 5) - (2 \time
 
 ### Overall Multi-Tab Reliability Rating: **60 / 100 (MODERATE)**
 
-> **Summary Verdict:** EasyCheck Online possesses strong transaction isolation for its core real-time tally counters, but lacks browser-level session coordination (`authStateChanges()`, tab-isolated role storage, and field-level delta updating). Implementing the 4 safe proposals will elevate the multi-tab reliability score to **96 / 100**.
+> **Summary Verdict:** Parcha Count possesses strong transaction isolation for its core real-time tally counters, but lacks browser-level session coordination (`authStateChanges()`, tab-isolated role storage, and field-level delta updating). Implementing the 4 safe proposals will elevate the multi-tab reliability score to **96 / 100**.
 
 ---
 

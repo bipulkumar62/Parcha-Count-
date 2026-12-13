@@ -1,7 +1,7 @@
 # Auth Test Report
 
 **Phase:** Task 18 — Firebase Authentication Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
@@ -20,7 +20,7 @@
 
 | # | Test Name | Scenario | Result |
 |---|-----------|----------|--------|
-| 1 | EasyCheckApp bootstraps and renders patient login | App initializes, renders patient login screen with Google button | PASS |
+| 1 | ParchaCountApp bootstraps and renders patient login | App initializes, renders patient login screen with Google button | PASS |
 | 2 | PatientHomeScreen renders discovery header and registered clinics | Patient home renders clinic list | PASS |
 | 3 | ClinicDetailsScreen renders Today Parchi Count card | Clinic details renders parchi counter | PASS |
 | 4 | AdminLoginScreen renders clinic admin title and Google button | Admin login renders with Google button | PASS |
@@ -42,7 +42,7 @@
 | Network failure | Requires network simulation | `FirebaseAuthException` caught and logged |
 | Logout | No logout button in Stitch UI | Will be added when required |
 | Session restoration after restart | Requires app restart | `authStateChanges()` handles automatically |
-| Unauthenticated route protection | Requires Firebase Auth state | `StreamBuilder` handles in `EasyCheckApp` |
+| Unauthenticated route protection | Requires Firebase Auth state | `StreamBuilder` handles in `ParchaCountApp` |
 | Unauthorized admin access | Requires Firestore membership check | UI denied state shown; backend deferred to Task 19 |
 
 ### Code-Level Coverage
@@ -50,7 +50,7 @@
 | Code Path | Test Coverage |
 |-----------|---------------|
 | `FirebaseAuth.instance.signInWithProvider(GoogleAuthProvider())` | Not directly tested (requires Firebase) |
-| `FirebaseAuth.instance.authStateChanges()` | Tested via `EasyCheckApp` widget test |
+| `FirebaseAuth.instance.authStateChanges()` | Tested via `ParchaCountApp` widget test |
 | `_isSigningIn` state management | Not directly tested (UI state) |
 | `Navigator.pushReplacementNamed('/patient/home')` | Not directly tested (navigation) |
 | Error catch blocks | Not directly tested (exception paths) |

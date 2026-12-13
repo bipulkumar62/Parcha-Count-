@@ -1,7 +1,7 @@
 # Known Issues
 
 **Phase:** Task 21 — Queue Backend  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Issues
 

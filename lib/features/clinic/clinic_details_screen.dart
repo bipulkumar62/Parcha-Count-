@@ -213,7 +213,7 @@ class _ClinicDetailsScreenState extends State<ClinicDetailsScreen> {
 
                 const SizedBox(width: 4.0),
 
-                // EasyCheck Online logo mark
+                // Parcha Count logo mark
                 const BrandMark(size: 34, padding: 4, radius: 10),
 
                 const SizedBox(width: 8.0),

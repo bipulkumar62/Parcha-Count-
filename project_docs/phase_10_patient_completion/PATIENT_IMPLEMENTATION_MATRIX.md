@@ -1,7 +1,7 @@
-# Patient Screen Implementation Matrix: EasyCheck Online
+# Patient Screen Implementation Matrix: Parcha Count
 
 **Phase:** Phase 10 — Patient UI Completion & Verification  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Audit Date:** October 31, 2026
 
 ---

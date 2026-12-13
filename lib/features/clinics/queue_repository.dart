@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:easycheck_online/features/clinics/queue_session_model.dart';
-import 'package:easycheck_online/core/errors/app_failure.dart';
+import 'package:parcha_count/features/clinics/queue_session_model.dart';
+import 'package:parcha_count/core/errors/app_failure.dart';
 
 class QueueRepository {
   FirebaseFirestore? _firestore;

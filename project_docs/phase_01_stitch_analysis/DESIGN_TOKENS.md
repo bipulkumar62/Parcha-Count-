@@ -1,8 +1,8 @@
-# Design Tokens: EasyCheck Online
+# Design Tokens: Parcha Count
 
 **Document Version:** 1.0.0  
 **Phase:** Phase 01 — Stitch Design Analysis  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 
 This document codifies the design tokens extracted from both Stitch design systems: **Clinical Clarity** (Patient Mobile UI) and **Clinical Precision** (Clinic Admin Mobile UI).
 

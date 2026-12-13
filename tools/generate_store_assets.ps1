@@ -1,7 +1,7 @@
 Add-Type -AssemblyName System.Drawing
 
 $root = Split-Path -Parent $PSScriptRoot
-$markPath = Join-Path $root 'assets\images\easycheck_logo_mark_square.png'
+$markPath = Join-Path $root 'assets\images\parcha_count_logo_mark.png'
 $outDir = Join-Path $root 'store_assets'
 New-Item -ItemType Directory -Force -Path $outDir | Out-Null
 
@@ -86,7 +86,7 @@ $fontEyebrow.Dispose()
 # Title
 $white = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::White)
 $fontTitle = New-Object System.Drawing.Font('Segoe UI', 46, [System.Drawing.FontStyle]::Bold)
-$g.DrawString('EasyCheck Online', $fontTitle, $white, 68, 122)
+$g.DrawString('Parcha Count', $fontTitle, $white, 68, 122)
 $fontTitle.Dispose()
 
 # Subtitle
@@ -136,7 +136,7 @@ $fg.Save((Join-Path $outDir 'feature_graphic_1024x500.png'), [System.Drawing.Ima
 $fg.Dispose()
 
 # Report
-Get-ChildItem $outDir -File | ForEach-Object {
+Get-ChildItem $outDir -File -Filter *.png | ForEach-Object {
     $i = [System.Drawing.Image]::FromFile($_.FullName)
     "$($_.Name)  $($i.Width)x$($i.Height)  $([math]::Round($_.Length/1KB,1))KB"
     $i.Dispose()

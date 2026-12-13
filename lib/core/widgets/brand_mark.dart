@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../constants/asset_constants.dart';
 
-/// Canonical EasyCheck logo mark.
+/// Canonical Parcha Count logo mark.
 ///
 /// The source asset is a square, pre-padded, transparent PNG. Wrapping it in a
 /// consistent tile prevents the old wide-wordmark-in-a-square distortion and

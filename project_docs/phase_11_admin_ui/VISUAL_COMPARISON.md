@@ -15,7 +15,7 @@
 | **Ambient Radial Orbs** | `primary-container/10` and `secondary/10` | Two `AmbientOrb` instances with 10% opacity | **MATCH** |
 | **Brand Logo Box** | 64x64 px rounded-xl white container with shadow | 64x64 px container with `AssetConstants.logoAdmin` | **MATCH** |
 | **Verified Badge Pip** | Emerald circle with verified icon on bottom-right | 22x22 px circle with `Icons.verified_rounded` | **MATCH** |
-| **Wordmark Tracking** | `EASYCHECK ONLINE` uppercase tracking-widest | `letterSpacing: 2.5`, `color: AdminColors.secondary` | **MATCH** |
+| **Wordmark Tracking** | `PARCHA COUNT ONLINE` uppercase tracking-widest | `letterSpacing: 2.5`, `color: AdminColors.secondary` | **MATCH** |
 | **H1 Headline** | `Clinic Admin` in Plus Jakarta Sans 28px bold | `AdminTypography.headlineXlMobile` | **MATCH** |
 | **Subtitle Copy** | `Sign in to manage your clinic.` | Exact copy in `AdminTypography.bodyMd` | **MATCH** |
 | **Auth Card Width** | Max-width 384px, rounded-2xl white card | `BoxConstraints(maxWidth: 384.0)`, `rounded2xl` | **MATCH** |

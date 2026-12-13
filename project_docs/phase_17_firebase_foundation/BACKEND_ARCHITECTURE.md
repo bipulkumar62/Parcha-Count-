@@ -1,14 +1,14 @@
 # Backend Architecture
 
 **Phase:** Task 17 — Firebase Project Setup & Backend Architecture  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
 
 ## 1. Architecture Overview
 
-EasyCheck Online uses a **serverless, client-centric architecture** with Firebase as the backend platform. No custom backend server (Node.js, Render, etc.) is required — all data operations go through Firestore with Security Rules providing authorization.
+Parcha Count uses a **serverless, client-centric architecture** with Firebase as the backend platform. No custom backend server (Node.js, Render, etc.) is required — all data operations go through Firestore with Security Rules providing authorization.
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐

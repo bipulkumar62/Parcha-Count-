@@ -1,8 +1,8 @@
-# COLD-PATHS.md — EasyCheck Online Cold Path Analysis
+# COLD-PATHS.md — Parcha Count Cold Path Analysis
 
 ## 1. Purpose
 
-This document provides a comprehensive, repository-wide inventory and architectural analysis of **cold execution paths** across the **EasyCheck Online** codebase (Flutter + Cloud Firestore + Firebase Authentication).
+This document provides a comprehensive, repository-wide inventory and architectural analysis of **cold execution paths** across the **Parcha Count** codebase (Flutter + Cloud Firestore + Firebase Authentication).
 
 ### Why Cold Paths Matter
 Cold paths represent source code, routes, branches, exception handlers, and fallback mechanisms that execute rarely, conditionally, or under anomalous circumstances rather than during typical user happy-path journeys. Because these paths are seldom traversed during routine development, they are disproportionately prone to:
@@ -15,7 +15,7 @@ Cold paths represent source code, routes, branches, exception handlers, and fall
 
 ## 2. Repository Context
 
-- **Application:** EasyCheck Online (`easycheck_online`)
+- **Application:** Parcha Count (`parcha_count`)
 - **Technology Stack:** Flutter (SDK `^3.13.0`), Dart (SDK `^3.5.0`), Cloud Firestore (`^7.1.0`), Firebase Auth (`^7.0.1`), Google Sign-In (`^7.2.0`), `flutter_dotenv` (`^6.0.1`).
 - **Target Platforms:** Android (primary production target via Gradle), Web (configured via Firebase Hosting).
 - **Core Architecture:**

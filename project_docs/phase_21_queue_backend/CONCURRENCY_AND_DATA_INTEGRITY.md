@@ -1,7 +1,7 @@
 # Concurrency & Data Integrity
 
 **Phase:** Task 21 — Concurrency  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Concurrency Control
 

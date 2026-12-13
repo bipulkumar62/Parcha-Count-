@@ -1,6 +1,6 @@
-# SYSTEM-DESIGN.md — EasyCheck Online System Design Specification
+# SYSTEM-DESIGN.md — Parcha Count System Design Specification
 
-> **Application:** EasyCheck Online (`easycheck-online`)  
+> **Application:** Parcha Count (`easycheck-online`)  
 > **Audience:** Senior Software Engineers, Cloud Architects, and Security Auditors  
 > **Document Version:** 1.0.0  
 > **Last Updated:** 2026-11-12  

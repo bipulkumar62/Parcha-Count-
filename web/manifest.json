@@ -1,6 +1,6 @@
 {
-  "name": "EasyCheck Online",
-  "short_name": "EasyCheck",
+  "name": "Parcha Count",
+  "short_name": "Parcha Count",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

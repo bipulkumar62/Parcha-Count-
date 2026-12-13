@@ -1,14 +1,14 @@
 # Session Management
 
 **Phase:** Task 18 — Firebase Authentication Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
 
 ## 1. Authentication State Listening
 
-The app listens to Firebase Auth state changes via a single `StreamBuilder` in `EasyCheckApp`:
+The app listens to Firebase Auth state changes via a single `StreamBuilder` in `ParchaCountApp`:
 
 ```dart
 StreamBuilder<User?>(
@@ -24,7 +24,7 @@ StreamBuilder<User?>(
 
 **Key design decisions:**
 - Single listener — no duplicate auth state subscriptions
-- Stream is closed automatically when the `EasyCheckApp` widget is disposed
+- Stream is closed automatically when the `ParchaCountApp` widget is disposed
 - If Firebase is not initialized (tests, offline), an empty stream is used
 
 ---
@@ -51,7 +51,7 @@ App cold start
 Firebase.initializeApp()
     │
     ▼
-EasyCheckApp builds
+ParchaCountApp builds
     │
     ▼
 StreamBuilder listens to authStateChanges()
@@ -106,7 +106,7 @@ No custom handling is required in the Flutter code.
 
 ## 7. Avoiding Duplicate Listeners
 
-Only one `StreamBuilder` listens to `authStateChanges()` — in `EasyCheckApp`. Individual screens do not create their own auth state subscriptions. This prevents:
+Only one `StreamBuilder` listens to `authStateChanges()` — in `ParchaCountApp`. Individual screens do not create their own auth state subscriptions. This prevents:
 - Multiple simultaneous listeners
 - Memory leaks from unsubscribed streams
 - Inconsistent auth state across the app

@@ -1,14 +1,14 @@
 # Authentication Architecture
 
 **Phase:** Task 17 — Firebase Project Setup & Backend Architecture  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
 
 ## 1. Authentication Strategy
 
-EasyCheck Online uses **Firebase Authentication** with **Google Sign-In (OAuth 2.0)** as the primary authentication method, with **Anonymous Authentication** as a fallback for patients who do not wish to sign in.
+Parcha Count uses **Firebase Authentication** with **Google Sign-In (OAuth 2.0)** as the primary authentication method, with **Anonymous Authentication** as a fallback for patients who do not wish to sign in.
 
 | Aspect | Decision | Rationale |
 |--------|----------|-----------|

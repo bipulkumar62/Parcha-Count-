@@ -34,11 +34,11 @@ class LegalScreen extends StatelessWidget {
       _isPrivacy ? 'YOUR INFORMATION, EXPLAINED' : 'THE RULES OF THE SERVICE';
 
   String get _summary => _isPrivacy
-      ? 'This policy explains what information EasyCheck Online collects, why '
+      ? 'This policy explains what information Parcha Count collects, why '
             'we need it, who can see it, and the choices you have. We keep the '
             'language plain so you can make an informed decision about using the '
             'service.'
-      : 'These terms explain the agreement between you and EasyCheck Online. '
+      : 'These terms explain the agreement between you and Parcha Count. '
             'They cover acceptable use, clinic-staff access, the limits of the '
             'service, and how disputes are handled. By using the service, you '
             'agree to these terms.';
@@ -90,7 +90,7 @@ class LegalScreen extends StatelessWidget {
                             _buildContactCard(),
                             const SizedBox(height: 24),
                             Text(
-                              'EasyCheck Online · ${_isPrivacy ? 'Privacy Policy' : 'Terms of Use'} · '
+                              'Parcha Count · ${_isPrivacy ? 'Privacy Policy' : 'Terms of Use'} · '
                               'Last updated 12 November 2026',
                               textAlign: TextAlign.center,
                               style: const TextStyle(
@@ -421,7 +421,7 @@ class LegalScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 4),
                 Text(
-                  'Contact the EasyCheck support channel shown on the app '
+                  'Contact the Parcha Count support channel shown on the app '
                   'listing, or speak to your clinic administrator. Include the '
                   'email address linked to your account so we can locate your '
                   'record. We aim to respond within 30 days.',
@@ -446,18 +446,18 @@ const List<LegalSection> _privacySections = [
     title: 'Who this policy applies to',
     paragraphs: [
       'This policy applies to patients, clinic staff and administrators who '
-          'use EasyCheck Online. It covers the patient portal, the clinic '
+          'use Parcha Count. It covers the patient portal, the clinic '
           'console, and the access-request process.',
       'A clinic may also have its own privacy notice. If a clinic notice and '
           'this policy differ, the clinic notice applies to the clinic\'s own '
-          'records and this policy continues to apply to the EasyCheck service.',
+          'records and this policy continues to apply to the Parcha Count service.',
     ],
   ),
   LegalSection(
     title: 'Information we collect',
     paragraphs: [
       'We collect only the information needed to run the service. The exact '
-          'information depends on how you use EasyCheck.',
+          'information depends on how you use Parcha Count.',
     ],
     bullets: [
       'Account details from your sign-in provider, such as your name, email '
@@ -487,7 +487,7 @@ const List<LegalSection> _privacySections = [
     title: 'Why we are allowed to use it',
     paragraphs: [
       'We rely on the information you provide when you choose to use the '
-          'service, the agreement between you and EasyCheck, our legitimate '
+          'service, the agreement between you and Parcha Count, our legitimate '
           'interest in operating a safe service, and legal obligations where '
           'they apply. Where consent is required, you can withdraw it at any '
           'time without affecting earlier lawful use.',
@@ -547,7 +547,7 @@ const List<LegalSection> _privacySections = [
   LegalSection(
     title: 'Children and young patients',
     paragraphs: [
-      'EasyCheck is intended for adults and for young patients using the '
+      'Parcha Count is intended for adults and for young patients using the '
           'service with a parent or guardian. We do not knowingly collect '
           'personal information from a child without appropriate involvement '
           'of a parent, guardian or clinic. If you believe a child has provided '
@@ -574,7 +574,7 @@ const List<LegalSection> _privacySections = [
   LegalSection(
     title: 'Contact',
     paragraphs: [
-      'For privacy questions or requests, contact the EasyCheck support '
+      'For privacy questions or requests, contact the Parcha Count support '
           'channel shown on the app listing or speak to your clinic '
           'administrator. Please include the email address linked to your '
           'account. We aim to respond within 30 days.',
@@ -586,17 +586,17 @@ const List<LegalSection> _termsSections = [
   LegalSection(
     title: 'Acceptance of these terms',
     paragraphs: [
-      'These Terms of Use govern your access to and use of EasyCheck Online. '
+      'These Terms of Use govern your access to and use of Parcha Count. '
           'By creating an account, signing in or using the service, you agree '
           'to these terms. If you do not agree, do not use the service.',
     ],
   ),
   LegalSection(
-    title: 'What EasyCheck does',
+    title: 'What Parcha Count does',
     paragraphs: [
-      'EasyCheck helps patients see clinic availability, live parchi counts and '
+      'Parcha Count helps patients see clinic availability, live parchi counts and '
           'doctor timing, and helps authorised clinic staff manage a queue. '
-          'EasyCheck is an operational information tool. It is not a hospital, '
+          'Parcha Count is an operational information tool. It is not a hospital, '
           'a medical practice, an emergency service or a substitute for '
           'professional medical advice, diagnosis or treatment.',
     ],
@@ -668,7 +668,7 @@ const List<LegalSection> _termsSections = [
   LegalSection(
     title: 'Intellectual property',
     paragraphs: [
-      'The EasyCheck name, logo, interface and content are protected by '
+      'The Parcha Count name, logo, interface and content are protected by '
           'intellectual-property laws. We grant you a limited, non-exclusive, '
           'non-transferable right to use the service for its intended purpose. '
           'You may not copy, modify, distribute or create derivative works from '
@@ -697,7 +697,7 @@ const List<LegalSection> _termsSections = [
   LegalSection(
     title: 'Limitation of liability',
     paragraphs: [
-      'To the maximum extent permitted by law, EasyCheck is not liable for '
+      'To the maximum extent permitted by law, Parcha Count is not liable for '
           'indirect, incidental, special or consequential loss, or for loss of '
           'data, profits or goodwill arising from your use of the service. Our '
           'total liability for a claim relating to the service will not exceed '
@@ -741,7 +741,7 @@ const List<LegalSection> _termsSections = [
   LegalSection(
     title: 'Contact',
     paragraphs: [
-      'For questions about these terms, contact the EasyCheck support channel '
+      'For questions about these terms, contact the Parcha Count support channel '
           'shown on the app listing or speak to your clinic administrator.',
     ],
   ),

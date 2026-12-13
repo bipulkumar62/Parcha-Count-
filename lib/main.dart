@@ -75,7 +75,7 @@ void main() async {
 
   runZonedGuarded<Future<void>>(
     () async {
-      runApp(const EasyCheckApp());
+      runApp(const ParchaCountApp());
     },
     (Object error, StackTrace stackTrace) {
       if (firebaseReady) {

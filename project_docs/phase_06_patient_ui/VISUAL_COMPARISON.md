@@ -13,7 +13,7 @@
 | **Shell Type** | `mobile_stack` (Fixed top bar with back navigation, no bottom nav) | `Scaffold` with fixed `BackdropFilter` app bar + `CustomScrollView` | **Exact Match** |
 | **Top App Bar** | 64px height (`h-16`), `surface/80` with `backdrop-blur-xl`, subtle shadow | 64px height + safe area, `BackdropFilter(sigma: 12)`, matching shadow | **Exact Match** |
 | **Back Button** | 44x44 circular button, `arrow_back` icon (24px `#002553`), `history.back()` | 44x44 `IconButton` with `Icons.arrow_back_rounded` calling `Navigator.pop()` | **Exact Match** |
-| **Header Logo & Title** | EasyCheck logo (32px) + `"Clinic Details"` in `title-md` bold | `AssetConstants.logoPatient` (32px) + `PatientTypography.titleMd` | **Exact Match** |
+| **Header Logo & Title** | Parcha Count logo (32px) + `"Clinic Details"` in `title-md` bold | `AssetConstants.logoPatient` (32px) + `PatientTypography.titleMd` | **Exact Match** |
 | **User Avatar** | 32x32 circular avatar filled `#002553` with white person icon | 32x32 Container, shape circle, white `Icons.person_rounded` (18px) | **Exact Match** |
 | **Doctor Card Container**| `surface-container-lowest`, `rounded-xl`, shadow-md, overflow-hidden | Container with `PatientColors.surfaceContainerLowest`, 12px radius, shadow | **Exact Match** |
 | **Ambient Accent** | Background decorative circle `w-40 h-40` at `-right-10 -bottom-10` | Positioned 160x160 circular container in `surfaceContainerLow` (60% opacity) | **Exact Match** |

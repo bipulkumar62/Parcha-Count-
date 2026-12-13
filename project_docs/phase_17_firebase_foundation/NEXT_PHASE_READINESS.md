@@ -1,7 +1,7 @@
 # Next Phase Readiness
 
 **Phase:** Task 17 — Firebase Project Setup & Backend Architecture  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31,2026
 
 ---
@@ -36,7 +36,7 @@ The Firebase foundation documentation is complete. The project is ready to proce
 | Project ID | `easycheck-online` |
 | Project Number | `1085858861836` |
 | Location | `asia-south1` |
-| Android Package | `com.easycheck.online.easycheck_online` |
+| Android Package | `com.parchacount.online` |
 | Auth Providers | Anonymous, Google Sign-In |
 | Firestore Database | `(default)` |
 

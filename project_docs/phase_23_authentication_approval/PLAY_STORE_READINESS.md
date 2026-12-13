@@ -1,6 +1,6 @@
 # Play Store Readiness
 
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Phase:** Task 23  
 **Date:** November 12, 2026  
 **Status:** Android release artifacts, store graphics, legal pages and security hardening are ready. The app was rejected on **11 November 2026** under **Play Console Requirements** because the new personal developer account has not completed the mandatory closed test. See `project_docs/phase_25_play_closed_testing/CLOSED_TESTING_PLAYBOOK.md`.
@@ -11,8 +11,8 @@
 
 | Field | Value |
 |-------|-------|
-| App name | EasyCheck Online |
-| Package name | `com.easycheck.online.easycheck_online` |
+| App name | Parcha Count |
+| Package name | `com.parchacount.online` |
 | Version name | `1.0.1` |
 | Version code | `2` |
 | Minimum Android | API 24 (Android 7.0) |
@@ -33,10 +33,10 @@
 | Direct-install release APK | `build/app/outputs/flutter-apk/app-release.apk` | 60,608,718 bytes (57.8 MB) |
 | Debug APK | `build/app/outputs/flutter-apk/app-debug.apk` | — |
 
-The release APK/AAB are signed with the EasyCheck upload key:
+The release APK/AAB are signed with the Parcha Count upload key:
 
 ```text
-CN=EasyCheck Online, OU=Mobile, O=EasyCheck Online, L=Lahore, ST=Punjab, C=PK
+CN=Parcha Count, OU=Mobile, O=Parcha Count, L=Lahore, ST=Punjab, C=PK
 SHA-1: d712df8904c7de09d3cd2dc80ac6378527f1c431
 ```
 
@@ -109,7 +109,7 @@ Live parchi tracking and doctor timing for clinics and patients.
 ### Full description
 
 ```text
-EasyCheck Online helps patients see what is happening at their clinic before they travel, and helps authorised clinic teams keep the queue clear and current.
+Parcha Count helps patients see what is happening at their clinic before they travel, and helps authorised clinic teams keep the queue clear and current.
 
 FOR PATIENTS
 • See live parchi counts for participating clinics.
@@ -125,7 +125,7 @@ FOR CLINIC STAFF
 • Keep the front desk and patients on the same page.
 
 IMPORTANT
-EasyCheck is an operational clinic-information tool. It is not a hospital, medical practice or emergency service, and it does not provide medical advice, diagnosis or treatment. Always confirm important details with the clinic and contact local emergency services when urgent help is needed.
+Parcha Count is an operational clinic-information tool. It is not a hospital, medical practice or emergency service, and it does not provide medical advice, diagnosis or treatment. Always confirm important details with the clinic and contact local emergency services when urgent help is needed.
 
 Account deletion is available inside the app under Settings, and instructions are published at the account-deletion link on this listing.
 ```

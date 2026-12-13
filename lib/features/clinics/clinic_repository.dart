@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:easycheck_online/features/clinics/clinic_model.dart';
-import 'package:easycheck_online/core/errors/app_failure.dart';
+import 'package:parcha_count/features/clinics/clinic_model.dart';
+import 'package:parcha_count/core/errors/app_failure.dart';
 
 /// Repository for clinic operations in Firestore.
 class ClinicRepository {

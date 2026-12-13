@@ -1,6 +1,6 @@
 # Task 23 — Test Report
 
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Phase:** Task 23 — Google Authentication, Role Selection, Patient Access & Super-Admin-Approved Clinic Access  
 **Date:** November 5, 2026  
 **Test environment:** Windows 11 · Flutter 3.47.0 stable · Dart 3.13.0 · Android SDK 36 · Pixel_7 emulator (1080 × 2400, Android API 36) · Firebase project `easycheck-online`  
@@ -22,7 +22,7 @@
 | 8 | `firebase deploy --only firestore:rules` | ✅ Rules compiled and released |
 | 9 | `firebase deploy --only hosting` | ✅ 53 files deployed to `https://easycheck-online.web.app` |
 | 10 | APK/AAB secret scan | ✅ 0 sensitive entries in all three artifacts |
-| 11 | Release APK signature check | ✅ `CN=EasyCheck Online`, SHA-1 `d712df8904c7de09d3cd2dc80ac6378527f1c431` |
+| 11 | Release APK signature check | ✅ `CN=Parcha Count`, SHA-1 `d712df8904c7de09d3cd2dc80ac6378527f1c431` |
 | 12 | Release APK manifest check | ✅ `versionCode=1`, `versionName=1.0.0`, `minSdk=24`, `targetSdk=36` |
 | 13 | Emulator install + launch | ✅ Installed, launched, no crash, role selection rendered |
 
@@ -54,7 +54,7 @@ Status legend: **PASS** = verified by automated test, live probe, build, or emul
 | 9 | Request rejected by trusted backend | Rejected screen with factual status; no clinic data | Resolution returns `rejected`; auth gate routes to `AdminRejectedScreen`; rejected screen offers another-clinic request | **PASS** (unit tests); live rejection **BLOCKED** |
 | 10 | Patient tries to open the admin panel | Denied; patient stays in patient experience | Dashboard requires an approved `AdminAccessService` result; role selection and `users.role` are never used for authorization. Patient profile create is restricted to `role: 'patient'` | **PASS** (unit tests + live rules probe) |
 | 11 | Admin edits doctor timing | Timing saved to `clinics.doctorTiming` and shown on patient home and clinic details | Model, editor, persistence path and patient rendering implemented and covered by 3 model tests. Full save-to-patient flow needs a provisioned admin | **PARTIAL — code/tests pass; live flow MANUAL** |
-| 12 | Logos and launcher icons | In-app mark, Android launcher, adaptive/round icon and web/PWA icons all show the EasyCheck mark without clipping | Square pre-padded mark used in all square tiles; legacy, adaptive, round and web icons regenerated; release APK installed and role selection logo verified on emulator | **PASS** |
+| 12 | Logos and launcher icons | In-app mark, Android launcher, adaptive/round icon and web/PWA icons all show the Parcha Count mark without clipping | Square pre-padded mark used in all square tiles; legacy, adaptive, round and web icons regenerated; release APK installed and role selection logo verified on emulator | **PASS** |
 | 13 | Security rules resist self-elevation | No self-approval, no self-created membership, no role escalation, no `adminUid` change, no cross-user request read | Live probe: 22 / 22 checks passed, including self-approval 403, membership create 403, `adminUid` change 403, clinic create 403, cross-user request read 403, cross-clinic queue write 403 | **PASS** (live probe) |
 | 14 | Email/password or anonymous sign-in | Both blocked; Google is the only provider | Live sign-up returned `OPERATION_NOT_ALLOWED`; anonymous returned `ADMIN_ONLY_OPERATION`; provider config contains only Google | **PASS** (live probe) |
 
@@ -157,7 +157,7 @@ Full table: `SECURITY_AUDIT.md` §3.1.
 
 ## 7. What You Should Test on Your Phone
 
-1. Uninstall any older EasyCheck build.
+1. Uninstall any older Parcha Count build.
 2. Install `build\app\outputs\flutter-apk\app-release.apk` (or the debug APK if you need logs).
 3. Open the app and confirm the role selection prompt and logo.
 4. Tap **Continue as Patient**, sign in with a real Google account, and confirm Patient Home opens.

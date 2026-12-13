@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
-/// User profile model for EasyCheck Online.
+/// User profile model for Parcha Count.
 /// Document ID in Firestore is the Firebase Auth UID.
 class UserProfile {
   final String uid;

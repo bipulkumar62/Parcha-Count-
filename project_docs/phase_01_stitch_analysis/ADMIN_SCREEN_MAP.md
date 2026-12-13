@@ -1,4 +1,4 @@
-# Admin Screen Map: EasyCheck Online
+# Admin Screen Map: Parcha Count
 
 **Design System:** Clinical Precision  
 **Source Directory:** `stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/`  
@@ -23,9 +23,9 @@
 
 2. **Centered Brand Identity:**
    - Logo Container: `w-16 h-16 rounded-xl bg-surface-container-lowest p-2 shadow-md flex items-center justify-center relative`.
-     - EasyCheck Admin square logo mark (48x48 / `w-12 h-12`).
+     - Parcha Count Admin square logo mark (48x48 / `w-12 h-12`).
      - Verified badge pip: Bottom-right corner green circle (`bg-primary text-on-primary rounded-full p-0.5 shadow-sm`) with `verified` icon (14px).
-   - Brand Wordmark: Upper title `"EASYCHECK ONLINE"` in uppercase `label-sm` bold (`#375e9d`, tracking-widest).
+   - Brand Wordmark: Upper title `"PARCHA COUNT ONLINE"` in uppercase `label-sm` bold (`#375e9d`, tracking-widest).
    - Headline (H1): `"Clinic Admin"` in `headline-xl-mobile` (`28px`, font-weight 700, Plus Jakarta Sans, `#0d1c2e`).
    - Subtitle: `"Sign in to manage your clinic."` in `body-md` (`14px`, `#3d4a41`).
 
@@ -75,8 +75,8 @@
 1. **Fixed Top App Bar (Header):**
    - Height 64px (`h-16`), fixed at top with safe-area padding (`pt-safe`), background `surface/90` with `backdrop-blur-xl`, shadow `0 1px 8px rgba(7,59,120,0.04)`.
    - Left Cluster:
-     - EasyCheck Admin Logo (height 32px / `h-8`).
-     - Subtitle Row: `"CLINIC ADMIN"` in `label-sm` (`#006a42`) + dot separator + `"EASYCHECK ADMIN"` in `label-sm` (`#375e9d`).
+     - Parcha Count Admin Logo (height 32px / `h-8`).
+     - Subtitle Row: `"CLINIC ADMIN"` in `label-sm` (`#006a42`) + dot separator + `"PARCHA COUNT ADMIN"` in `label-sm` (`#375e9d`).
      - Clinic Title: `"Apex Care Polyclinic"` in `headline-sm` (`16px`, Plus Jakarta Sans, `#0d1c2e`).
    - Right Cluster:
      - Profile Avatar Button: 32x32 rounded-full staff avatar photo (`Reception Apex`) with shadow `0 1px 4px rgba(7,59,120,0.12)`.
@@ -140,7 +140,7 @@
 
 ### 3. Asset & Resource References
 
-- **Logo Image:** EasyCheck Admin logo (same as Screen 1).
+- **Logo Image:** Parcha Count Admin logo (same as Screen 1).
 - **Staff Photo:** `https://lh3.googleusercontent.com/aida-public/AB6AXuA7WvlN35T1eSzt05t8hl1O6gx25tL5OSNzibqwt3j_FE70apiBkx6z-m-YweSaq9O7fR6_bbBbuyB-YByT7HE676ZsTFFbDiF5cejmFvCcAXaufIEg9ycz2ssMcrPqmxJeHRam6-8Qj4E2ym1p58I6pCikazzpGWT_W5mFq4Fgh3tvd4NDAZeFyoYkE6UAjQ-2-1SwG3G3bprjDTAvPrnUrjFIeOIvZpmGplEoLsCn`
 - **Icons:** `stethoscope`, `check_circle`, `schedule`, `block`, `remove`, `add`, `restart_alt`, `logout`, `warning`, `format_list_bulleted`, `how_to_reg`, `medical_services`, `manage_accounts`, `sync`, `verified`.
 
@@ -219,14 +219,14 @@
    - Height 64px (`h-16`), fixed at top with safe-area padding (`pt-safe`), background `surface/90` with `backdrop-blur-xl`.
    - Left Cluster:
      - Back Button: Circular button with `arrow_back` icon (24px `#0d1c2e`), invoking `history.back()`.
-     - EasyCheck Admin Logo (28px height).
+     - Parcha Count Admin Logo (28px height).
      - Title: `"Patient Triage Detail"` in `headline-sm` (`16px`, Plus Jakarta Sans, `#0d1c2e`). *(Note: Prototype title anomaly; represents triage security context).*
    - Right Cluster:
      - Profile Avatar Button: 32x32 rounded-full avatar (`Reception Apex`).
 
 2. **Top Portal Badge Strip:**
    - Left: Portal pill with red pulsing dot (`bg-error animate-pulse`) + `"CLINIC ADMIN PORTAL"` in `label-sm` uppercase.
-   - Right: EasyCheck logo + `"EasyCheck"` brand title in `headline-sm` bold (`#375e9d`).
+   - Right: Parcha Count logo + `"Parcha Count"` brand title in `headline-sm` bold (`#375e9d`).
 
 3. **Access Denied Security Card:**
    - Card Container: `bg-surface-container-lowest rounded-2xl p-6 shadow-md relative overflow-hidden text-center`.
@@ -259,6 +259,6 @@
 
 ### 3. Asset & Resource References
 
-- **Logo Image:** EasyCheck Admin logo mark.
+- **Logo Image:** Parcha Count Admin logo mark.
 - **Staff Avatar:** Reception Apex avatar photo.
 - **Icons:** `arrow_back`, `shield_lock`, `lock`, `switch_account`, `contact_support`, `sync`.

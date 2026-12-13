@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:easycheck_online/core/errors/app_failure.dart';
-import 'package:easycheck_online/features/authentication/admin_access_request_model.dart';
+import 'package:parcha_count/core/errors/app_failure.dart';
+import 'package:parcha_count/features/authentication/admin_access_request_model.dart';
 
 /// Reads and creates clinic-admin access requests.
 ///

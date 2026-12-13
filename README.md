@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="assets/images/easycheck_logo_mark_square.png" alt="EasyCheck Online logo" width="112" />
+<img src="assets/images/parcha_count_logo_mark.png" alt="Parcha Count logo" width="112" />
 
-# EasyCheck ONLINE
+# Parcha Count
 
 ### Real-time Clinic Availability & Live Parcha Tracking
 
@@ -43,7 +43,7 @@
 
 ## 🩺 Overview
 
-EasyCheck ONLINE is designed to help patients check clinic information, doctor availability and the current daily parcha/queue count before visiting a clinic.
+Parcha Count is designed to help patients check clinic information, doctor availability and the current daily parcha/queue count before visiting a clinic.
 
 Clinic staff can manage the clinic's operational status and update the queue. The patient-facing app receives updates from Cloud Firestore in real time.
 
@@ -60,7 +60,7 @@ Traditional clinic visits can involve uncertainty:
 - Clinic staff need a simple way to update queue progress.
 - Patients need timely queue information without repeatedly calling the clinic.
 
-EasyCheck ONLINE aims to make this information visible before the patient travels.
+Parcha Count aims to make this information visible before the patient travels.
 
 ## ✨ Features
 
@@ -145,7 +145,7 @@ Screenshots below are the Stitch design references included in this repository. 
 
 | Patient Brand | Admin Brand | App Icon |
 |---|---|---|
-| ![Patient brand](assets/images/easycheck_logo_patient.png) | ![Admin brand](assets/images/easycheck_logo_admin.png) | ![App icon](store_assets/app_icon_512.png) |
+| ![Patient brand](assets/images/parcha_count_logo_patient.png) | ![Admin brand](assets/images/parcha_count_logo_admin.png) | ![App icon](store_assets/app_icon_512.png) |
 
 ## 🧰 Technology Stack
 
@@ -244,7 +244,7 @@ flowchart TB
 
 ```mermaid
 flowchart TD
-    Start["Open EasyCheck ONLINE"] --> Role{"Choose Role"}
+    Start["Open Parcha Count"] --> Role{"Choose Role"}
     Role -->|"Patient"| PLogin["Google Sign-In"]
     PLogin --> PHome["Patient Clinic Discovery"]
     Role -->|"Doctor / Staff"| SLogin["Google Sign-In"]
@@ -719,7 +719,7 @@ No license file was present in the supplied repository snapshot. Unless a licens
 
 <div align="center">
 
-**EasyCheck ONLINE**
+**Parcha Count**
 
 *Less uncertainty before the clinic visit.*
 

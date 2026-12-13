@@ -1,7 +1,7 @@
 # Next Phase Readiness
 
 **Phase:** Task 18 — Firebase Authentication Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
@@ -23,7 +23,7 @@ Task 18 is complete. Firebase Authentication is implemented, tested, and verifie
 | `firebase_options.dart` | ✅ Created | `lib/firebase_options.dart` |
 | Firebase initialized in `main.dart` | ✅ | `Firebase.initializeApp()` with options |
 | Firebase Auth integrated | ✅ | Google Sign-In via `signInWithProvider()` |
-| Auth state listener | ✅ | `StreamBuilder` in `EasyCheckApp` |
+| Auth state listener | ✅ | `StreamBuilder` in `ParchaCountApp` |
 | Patient login connected | ✅ | `/patient/login` → Google Sign-In → `/patient/home` |
 | Admin login connected | ✅ | `/admin/login` → Google Sign-In → denied state (no Firestore yet) |
 | Firebase dependencies | ✅ | `cloud_firestore`, `firebase_auth`, `firebase_core`, `google_sign_in` |

@@ -1,7 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:easycheck_online/shared/models/clinic_model.dart' as display;
+import 'package:parcha_count/shared/models/clinic_model.dart' as display;
 
-/// Clinic model for EasyCheck Online.
+/// Clinic model for Parcha Count.
 /// Document ID in Firestore is the unique clinic ID (e.g., CLN-84920).
 class ClinicModel {
   final String clinicId;

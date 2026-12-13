@@ -1,14 +1,14 @@
 # Firestore Implementation
 
 **Phase:** Task 19 — Firestore Foundation & User Profiles  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** November 1, 2026
 
 ---
 
 ## 1. Overview
 
-Firestore is now connected as the backend database for EasyCheck Online. User profiles are stored in the `users` collection with Firebase Auth UID as the document ID.
+Firestore is now connected as the backend database for Parcha Count. User profiles are stored in the `users` collection with Firebase Auth UID as the document ID.
 
 ## 2. Collections
 

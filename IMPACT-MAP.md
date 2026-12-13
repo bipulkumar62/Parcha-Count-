@@ -1,8 +1,8 @@
-# IMPACT-MAP.md — EasyCheck Online
+# IMPACT-MAP.md — Parcha Count
 
 ## 1. Purpose
 
-This document provides a verified architectural and operational impact map for **EasyCheck Online** (Flutter + Firebase / Cloud Firestore outpatient and parchi queue tracking platform).
+This document provides a verified architectural and operational impact map for **Parcha Count** (Flutter + Firebase / Cloud Firestore outpatient and parchi queue tracking platform).
 
 ### What This Map Protects Against
 1. **Cascading Startup & Runtime Breakage:** Altering bootstrap dependencies (e.g., `EnvConfig`, `Firebase.initializeApp`, `AppTheme`, `AppRoutes`) without tracing their downstream consumers can cause black screens, uncaught platform exceptions, or broken navigation stacks.
@@ -22,7 +22,7 @@ This document provides a verified architectural and operational impact map for *
 #### Component: `lib/main.dart` → `main()`
 - **Role:** Application entrypoint; initializes Flutter bindings, loads environment variables via `EnvConfig.initialize()`, initializes Firebase with fallback error-handling, and runs the root widget inside a guarded zone (`runZonedGuarded`).
 - **Directly affected:**
-  - `lib/app/app.dart` (`EasyCheckApp`)
+  - `lib/app/app.dart` (`ParchaCountApp`)
   - `lib/core/config/env_config.dart` (`EnvConfig.initialize()`)
   - `lib/firebase_options.dart` (`DefaultFirebaseOptions.currentPlatform`)
 - **Potentially affected:**
@@ -32,18 +32,18 @@ This document provides a verified architectural and operational impact map for *
 - **Data impact:** Determines whether Cloud Firestore and Firebase Auth can establish remote connections or fallback to offline/UI-only mode.
 - **Security impact:** Controls startup authentication listener availability.
 - **Runtime impact:** Failure inside `main()` halts app boot immediately; uncaught asynchronous errors are caught by `runZonedGuarded` and logged via `debugPrint`.
-- **Frontend impact:** Controls whether the app successfully renders `EasyCheckApp` or crashes on launch.
-- **Tests to review:** `test/widget_test.dart` (Test: `EasyCheckApp bootstraps and renders patient login`).
+- **Frontend impact:** Controls whether the app successfully renders `ParchaCountApp` or crashes on launch.
+- **Tests to review:** `test/widget_test.dart` (Test: `ParchaCountApp bootstraps and renders patient login`).
 - **Infrastructure impact:** Requires `assets/.env` asset bundling in `pubspec.yaml` and platform channel availability for Firebase native plugins.
 - **Confidence:** Verified
 - **Evidence:** `lib/main.dart:9-27`, `lib/app/app.dart:22-66`.
 
 ---
 
-#### Component: `lib/app/app.dart` → `EasyCheckApp` & `_AdminThemed`
+#### Component: `lib/app/app.dart` → `ParchaCountApp` & `_AdminThemed`
 - **Role:** Root `StatelessWidget` configuring `MaterialApp`, multi-locale localization (`AppLocalizations`), routing table (`AppRoutes`), dual-theme injection (`AppTheme.patientTheme` and `_AdminThemed`), and dynamic `initialRoute` based on `FirebaseAuth.instance.authStateChanges()`. Also houses custom route parameter adapter for `AppRoutes.patientClinicDetails`.
 - **Directly affected:**
-  - `lib/main.dart` (calls `runApp(const EasyCheckApp())`)
+  - `lib/main.dart` (calls `runApp(const ParchaCountApp())`)
   - `lib/app/routes/app_routes.dart` (maps all string routes)
   - `lib/app/theme/app_theme.dart` (consumes `patientTheme` and `adminTheme`)
   - `lib/app/localization/app_localizations.dart` (configures locale delegates)
@@ -64,7 +64,7 @@ This document provides a verified architectural and operational impact map for *
 - **Security impact:** High. Determines whether an authenticated user bypasses login directly to `AppRoutes.patientHome`. Admin routes are registered publicly but expected to be role-guarded by admin screens.
 - **Runtime impact:** Real-time stream rebuild when auth state transitions between logged-in and logged-out.
 - **Frontend impact:** Controls root navigator, theme changes, and locale resolution for the entire application.
-- **Tests to review:** `test/widget_test.dart` (All tests instantiate widgets wrapped in `MaterialApp` or run `EasyCheckApp`).
+- **Tests to review:** `test/widget_test.dart` (All tests instantiate widgets wrapped in `MaterialApp` or run `ParchaCountApp`).
 - **Infrastructure impact:** None.
 - **Confidence:** Verified
 - **Evidence:** `lib/app/app.dart:1-92`, `lib/app/routes/app_routes.dart:1-17`.
@@ -439,7 +439,7 @@ This document provides a verified architectural and operational impact map for *
 - **Security impact:** High. Entry gate for patients. Allows authenticated patients into `AppRoutes.patientHome`.
 - **Runtime impact:** Launches external browser or Google Play Services account picker.
 - **Frontend impact:** Splash/login screen rendering, ambient background, brand logos, and legal bottom sheet modal.
-- **Tests to review:** `test/widget_test.dart` (Test: `EasyCheckApp bootstraps and renders patient login`).
+- **Tests to review:** `test/widget_test.dart` (Test: `ParchaCountApp bootstraps and renders patient login`).
 - **Infrastructure impact:** Requires Google Sign-In configuration in Firebase console and matching SHA-1 debug keystore fingerprints.
 - **Confidence:** Verified
 - **Evidence:** `lib/features/authentication/patient_login_screen.dart:1-739`, `lib/app/app.dart:53-54`.
@@ -726,7 +726,7 @@ This document provides a verified architectural and operational impact map for *
 ### Test Infrastructure & Native Build
 
 #### Component: `test/widget_test.dart` → Test Suite
-- **Role:** Comprehensive UI regression test suite verifying widget bootstrapping and initial rendering for all 7 application screens (`EasyCheckApp`, `PatientHomeScreen`, `ClinicDetailsScreen`, `AdminLoginScreen`, `AdminDashboardScreen`, `AdminResetStudioScreen`, `AdminUnauthorizedScreen`).
+- **Role:** Comprehensive UI regression test suite verifying widget bootstrapping and initial rendering for all 7 application screens (`ParchaCountApp`, `PatientHomeScreen`, `ClinicDetailsScreen`, `AdminLoginScreen`, `AdminDashboardScreen`, `AdminResetStudioScreen`, `AdminUnauthorizedScreen`).
 - **Directly affected:**
   - All 7 screens
   - `lib/app/app.dart`
@@ -748,7 +748,7 @@ This document provides a verified architectural and operational impact map for *
 ---
 
 #### Component: `android/app/build.gradle.kts` & `android/app/src/main/AndroidManifest.xml`
-- **Role:** Native Android build configuration, package namespace (`com.easycheck.online.easycheck_online`), launch activity configuration, orientation settings, and plugin registrant metadata.
+- **Role:** Native Android build configuration, package namespace (`com.parchacount.online`), launch activity configuration, orientation settings, and plugin registrant metadata.
 - **Directly affected:**
   - Android APK/Bundle builds (`flutter build apk`)
   - Native plugin registrations (`firebase_core`, `firebase_auth`, `cloud_firestore`, `google_sign_in`)
@@ -777,7 +777,7 @@ High-risk shared components where a minor modification can ripple across multipl
    - **Risk:** **CRITICAL**. Modifying the route map or removing the `arguments is firestore_clinic.ClinicModel` block causes navigation from `PatientHomeScreen` to crash or silently redirect back to home.
 
 2. **`lib/features/clinics/clinic_model.dart` (`toDisplayModel()` Adapter)**
-   - **Affected areas:** `PatientHomeScreen`, `ClinicDetailsScreen`, `EasyCheckApp`, and `ClinicRepository`.
+   - **Affected areas:** `PatientHomeScreen`, `ClinicDetailsScreen`, `ParchaCountApp`, and `ClinicRepository`.
    - **Reason:** Bridges the backend Firestore model to the UI presentation model used by `ClinicDetailsScreen`.
    - **Risk:** **HIGH**. Renaming or modifying properties in `ClinicModel` without updating `toDisplayModel()` breaks the transformation between the backend and patient details screen.
 
@@ -792,7 +792,7 @@ High-risk shared components where a minor modification can ripple across multipl
    - **Risk:** **CRITICAL**. Calling `resetParcha()` or using `ClinicMembershipRepository` in production against current `firestore.rules` triggers `PERMISSION_DENIED` errors.
 
 5. **`lib/app/theme/app_theme.dart` & Design Tokens**
-   - **Affected areas:** `EasyCheckApp`, `_AdminThemed`, `StatusPill`, `LiveStatusPill`, all 7 screens, and `test/widget_test.dart`.
+   - **Affected areas:** `ParchaCountApp`, `_AdminThemed`, `StatusPill`, `LiveStatusPill`, all 7 screens, and `test/widget_test.dart`.
    - **Reason:** Both themes (`patientTheme` and `adminTheme`) define color schemes, text themes, and component styling.
    - **Risk:** **HIGH**. Renaming theme getters or breaking typography constants prevents compilation across screens and causes `flutter analyze` and `flutter test` failures.
 

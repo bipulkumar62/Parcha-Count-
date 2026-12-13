@@ -16,7 +16,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.easycheck.online.easycheck_online"
+    namespace = "com.parchacount.online"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -26,8 +26,8 @@ android {
     }
 
     defaultConfig {
-        // Application ID for EasyCheck Online matching Firebase configuration
-        applicationId = "com.easycheck.online.easycheck_online"
+        // Application ID for Parcha Count matching Firebase configuration
+        applicationId = "com.parchacount.online"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

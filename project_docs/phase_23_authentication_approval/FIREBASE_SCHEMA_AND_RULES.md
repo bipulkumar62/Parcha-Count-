@@ -1,6 +1,6 @@
 # Firebase Schema & Security Rules
 
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Phase:** Task 23  
 **Date:** November 5, 2026  
 **Firebase project:** `easycheck-online` (`1085858861836`)  
@@ -206,7 +206,7 @@ Seed changes:
   "auth": {
     "providers": {
       "googleSignIn": {
-        "oAuthBrandDisplayName": "EasyCheck Online",
+        "oAuthBrandDisplayName": "Parcha Count",
         "supportEmail": "bipulkumarsiwan6262@gmail.com"
       }
     }

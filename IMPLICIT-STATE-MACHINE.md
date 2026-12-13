@@ -1,6 +1,6 @@
 # IMPLICIT STATE MACHINE — Production Audit Report
 
-> **Project:** EasyCheck Online — Real-time Outpatient Clinic Queue Tracking  
+> **Project:** Parcha Count — Real-time Outpatient Clinic Queue Tracking  
 > **Stack:** Flutter 3.x · Firebase Auth · Cloud Firestore · Supabase Edge Functions  
 > **Audit Date:** 2026-11-13  
 > **Auditor Role:** Senior Software Architect & State Management Engineer  
@@ -34,7 +34,7 @@
 
 ## 1. Executive Summary
 
-This audit identifies **11 implicit state machines** embedded across the EasyCheck Online codebase. Of these, only **1** uses an explicit enum (`AdminAccessState`). The remaining **10** are implemented as loose boolean flags, string comparisons, or multi-variable combinations that form hidden state spaces.
+This audit identifies **11 implicit state machines** embedded across the Parcha Count codebase. Of these, only **1** uses an explicit enum (`AdminAccessState`). The remaining **10** are implemented as loose boolean flags, string comparisons, or multi-variable combinations that form hidden state spaces.
 
 The audit uncovered **14 findings**: **4 CRITICAL**, **5 HIGH**, **3 MEDIUM**, and **2 LOW**. The most dangerous patterns are:
 

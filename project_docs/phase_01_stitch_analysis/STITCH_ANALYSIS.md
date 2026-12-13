@@ -1,8 +1,8 @@
-# Stitch Design Analysis: EasyCheck Online
+# Stitch Design Analysis: Parcha Count
 
 **Document Version:** 1.0.0  
 **Phase:** Phase 01 — Stitch Design Analysis  
-**Project:** EasyCheck Online (Mobile Clinical Ecosystem)  
+**Project:** Parcha Count (Mobile Clinical Ecosystem)  
 **Analyzed Folders:**  
 - Patient Mobile UI: `stitch_easycheck_clinic_mobile_ui/stitch_easycheck_clinic_mobile_ui/`  
 - Admin Mobile UI: `stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/`  
@@ -11,7 +11,7 @@
 
 ## 1. Executive Summary
 
-A comprehensive, forensic analysis was conducted on the original Stitch prototypes for the **EasyCheck Online** ecosystem. EasyCheck Online is a dual-interface mobile application designed for outpatient clinics in Pakistan/South Asia (specifically Lahore/Punjab context) to digitize real-time clinic availability and token ("Parchi") queue tracking.
+A comprehensive, forensic analysis was conducted on the original Stitch prototypes for the **Parcha Count** ecosystem. Parcha Count is a dual-interface mobile application designed for outpatient clinics in Pakistan/South Asia (specifically Lahore/Punjab context) to digitize real-time clinic availability and token ("Parchi") queue tracking.
 
 The ecosystem comprises two distinct user experiences:
 1. **Patient Mobile Application ("Clinical Clarity"):** A reassuring, high-clarity interface designed for patients and caregivers to discover clinics, view live doctor availability, and monitor live OPD parchi/token progress without physiological stress or cognitive friction.
@@ -43,7 +43,7 @@ Both applications share a common medical heritage but implement deliberate inver
 1. **Google Login Screen (`google_login_easycheck_online/`)**
    - **Shell Type:** `mobile_blank`
    - **Purpose:** Secure patient authentication entrypoint.
-   - **Key Visual Elements:** Full-bleed ambient clinic photograph background, soft glass gradient overlay, live sync desk active pill, official EasyCheck Online logo mark, value proposition card ("Your doctor, closer than ever"), social proof badges ("Trusted by 140+ clinics"), Google sign-in button, HIPAA/encryption notice, legal links.
+   - **Key Visual Elements:** Full-bleed ambient clinic photograph background, soft glass gradient overlay, live sync desk active pill, official Parcha Count logo mark, value proposition card ("Your doctor, closer than ever"), social proof badges ("Trusted by 140+ clinics"), Google sign-in button, HIPAA/encryption notice, legal links.
 2. **Home / Discovery Screen (`home_easycheck_online/`)**
    - **Shell Type:** `mobile_tab`
    - **Purpose:** Primary discovery feed of registered clinics with live availability and parchi count.
@@ -57,7 +57,7 @@ Both applications share a common medical heritage but implement deliberate inver
 1. **Google Authentication Screen (`google_authentication/`)**
    - **Shell Type:** `mobile_blank`
    - **Purpose:** Restricted staff sign-in for clinic administrators.
-   - **Key Visual Elements:** Subtle ambient radial glow orbs, verified EasyCheck admin logo, "Clinic Admin" title, single Google OAuth sign-in button with simulated loader, access restriction disclaimer, dynamic feedback state container (identity verified vs access restricted), access provisioning support modal.
+   - **Key Visual Elements:** Subtle ambient radial glow orbs, verified Parcha Count admin logo, "Clinic Admin" title, single Google OAuth sign-in button with simulated loader, access restriction disclaimer, dynamic feedback state container (identity verified vs access restricted), access provisioning support modal.
 2. **Clinic Admin Dashboard (`clinic_admin_dashboard/`)**
    - **Shell Type:** `mobile_tab`
    - **Purpose:** Primary desk operational console for live parchi issuance and doctor availability control.

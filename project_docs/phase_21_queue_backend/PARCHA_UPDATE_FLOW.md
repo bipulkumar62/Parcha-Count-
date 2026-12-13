@@ -1,7 +1,7 @@
 # Parcha Update Flow
 
 **Phase:** Task 21 — Parcha Update  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Flow
 

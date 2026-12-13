@@ -1,6 +1,6 @@
 # Task 23 — Implementation Summary
 
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Phase:** Task 23 — Google Authentication, Role Selection, Patient Access & Super-Admin-Approved Clinic Access  
 **Date:** November 5, 2026  
 **Status:** Implemented, tested, deployed to Firebase (rules + Google auth + hosting), and built as signed Android release APK/AAB. Super Admin approval UI remains future work.
@@ -179,7 +179,7 @@ The frontend-selected role, the user’s email, and any client-written `users.ro
 | Play Store icon | `store_assets/app_icon_512.png` | 89.5 KB | ✅ 512 × 512 |
 | Feature graphic | `store_assets/feature_graphic_1024x500.png` | 105.8 KB | ✅ 1024 × 500 |
 
-Release signing certificate: `CN=EasyCheck Online`, SHA-1 `d712df8904c7de09d3cd2dc80ac6378527f1c431`. Both release and debug certificate hashes are present in `google-services.json`.
+Release signing certificate: `CN=Parcha Count`, SHA-1 `d712df8904c7de09d3cd2dc80ac6378527f1c431`. Both release and debug certificate hashes are present in `google-services.json`.
 
 ---
 

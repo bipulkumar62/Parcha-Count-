@@ -16,7 +16,7 @@
 | **Ambient Orbs** | Emerald top-right (`secondary-container/20`), soft navy bottom-left (`surface-container-highest/40`) | BackdropFilter blurred circular containers with matching tokens | **Exact Match** |
 | **Live Sync Chip** | Pill badge with pulsing emerald dot and `"LIVE CLINIC DESKS ACTIVE"` | `LivePulseDot` with animated ping + core dot, `labelSm` typography | **Exact Match** |
 | **Brand Logo** | 56x56 px container, `rounded-2xl`, 8px padding, elevation level 1 | 56x56 px container, `rounded-2xl`, 8px padding, `logoPatient` asset | **Exact Match** |
-| **Brand Wordmark** | `"EasyCheck"` (bold `#002553`) + `"Online"` (semibold `#006d44`) | Text widgets with exact color and font weight tokens | **Exact Match** |
+| **Brand Wordmark** | `"Parcha Count"` (bold `#002553`) + `"Online"` (semibold `#006d44`) | Text widgets with exact color and font weight tokens | **Exact Match** |
 | **Subtitle** | `"OFFICIAL PATIENT PORTAL"` in uppercase `labelSm` (80% opacity) | Styled Text widget with uppercase, letter-spacing 0.8 | **Exact Match** |
 | **Value Prop Card** | `bg-surface-container-lowest/80` with backdrop blur, rounded-2xl | `BackdropFilter` (sigma 8) + container with 82% opacity white | **Exact Match** |
 | **Feature Tag** | `verified` emerald icon (18px) + `"Real-time OPD & Parchi Tracker"` | `Icons.verified_rounded` + `PatientTypography.labelMd` | **Exact Match** |

@@ -46,7 +46,7 @@ Verification that Admin Screen 03 (`AdminResetStudioScreen`) operates without re
 ### Widget Tests (test/widget_test.dart)
 All 7 widget tests pass:
 
-1. `EasyCheckApp bootstraps and renders patient login` — PASS
+1. `ParchaCountApp bootstraps and renders patient login` — PASS
 2. `PatientHomeScreen renders discovery header and registered clinics` — PASS
 3. `ClinicDetailsScreen renders Today Parchi Count card` — PASS
 4. `AdminLoginScreen renders clinic admin title and Google button` — PASS

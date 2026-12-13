@@ -43,8 +43,8 @@ function New-CanvasScreenshot {
     $bmp.Dispose()
 }
 
-New-CanvasScreenshot -Source "$env:TEMP\easycheck-role-android.png" -Destination (Join-Path $outDir 'phone_01_role_selection.png')
-New-CanvasScreenshot -Source "$env:TEMP\easycheck-patient3-android.png" -Destination (Join-Path $outDir 'phone_02_patient_login.png')
+New-CanvasScreenshot -Source "$env:TEMP\parcha-role-android.png" -Destination (Join-Path $outDir 'phone_01_role_selection.png')
+New-CanvasScreenshot -Source "$env:TEMP\parcha-patient3-android.png" -Destination (Join-Path $outDir 'phone_02_patient_login.png')
 
 Get-ChildItem $outDir -File | ForEach-Object {
     $i = [System.Drawing.Image]::FromFile($_.FullName)

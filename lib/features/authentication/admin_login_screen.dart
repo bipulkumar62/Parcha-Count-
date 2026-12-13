@@ -284,7 +284,7 @@ class _AdminLoginScreenState extends State<AdminLoginScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const Text(
-                'EasyCheck',
+                'Parcha Count',
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(

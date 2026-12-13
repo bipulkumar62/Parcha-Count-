@@ -63,7 +63,7 @@ class _AdminResetStudioScreenState extends State<AdminResetStudioScreen> {
     });
     _triggerFeedbackToast(
       title: 'Parchi tally reset to 0',
-      subtitle: 'Audit logged: reception.apex@easycheck.med',
+      subtitle: 'Audit logged: reception.apex@parchacount.med',
     );
   }
 
@@ -213,7 +213,7 @@ class _AdminResetStudioScreenState extends State<AdminResetStudioScreen> {
                     ),
                     const SizedBox(width: 6.0),
                     Text(
-                      'EASYCHECK ADMIN',
+                      'PARCHA COUNT ADMIN',
                       style: AdminTypography.labelSm.copyWith(
                         color: AdminColors.secondary,
                         letterSpacing: 0.4,
@@ -1062,7 +1062,7 @@ class _AdminResetStudioScreenState extends State<AdminResetStudioScreen> {
                                   ],
                                 ),
                                 Text(
-                                  'reception.apex@easycheck.med',
+                                  'reception.apex@parchacount.med',
                                   style: AdminTypography.bodySm.copyWith(
                                     color: AdminColors.secondary,
                                     fontFamily: 'monospace',

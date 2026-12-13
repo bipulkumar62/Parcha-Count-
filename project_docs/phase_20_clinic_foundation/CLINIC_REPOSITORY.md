@@ -1,7 +1,7 @@
 # Clinic Repository
 
 **Phase:** Task 20 — Clinic Repository  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Class: ClinicRepository
 

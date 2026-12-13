@@ -25,7 +25,7 @@
 ## 2. Assets Integrated
 
 - **Doctor Portrait (Dr. Rajesh Kumar):** `assets/images/dr_rajesh_kumar.jpg` (96x96 px rounded-2xl with 14px verified badge).
-- **Brand Logo:** `assets/images/easycheck_logo_patient.png` (32px height in fixed app bar).
+- **Brand Logo:** `assets/images/parcha_count_logo_patient.png` (32px height in fixed app bar).
 - **Icons:** Material Icons matching Stitch reference:
   - `Icons.arrow_back_rounded` (24px `#002553` back button)
   - `Icons.person_rounded` (18px white in 32x32 navy circular avatar)
@@ -46,7 +46,7 @@
 1. **Fixed Top App Bar:**
    - 64px height (`h-16`) with safe-area padding.
    - Background: `surface/80` with `BackdropFilter` (blur 12px) and subtle shadow (`0 1px 8px rgba(7, 59, 120, 0.04)`).
-   - Left: Circular back button (`Icons.arrow_back_rounded`), EasyCheck Online logo (32px), title `"Clinic Details"` (`title-md` `#002553`).
+   - Left: Circular back button (`Icons.arrow_back_rounded`), Parcha Count logo (32px), title `"Clinic Details"` (`title-md` `#002553`).
    - Right: Circular user avatar (32x32 `#002553` with white person icon).
 
 2. **Doctor & Clinic Header Card:**

@@ -29,7 +29,7 @@ class AppLocalizations {
   static final Map<String, Map<String, String>> _localizedValues = {
     'hi': {
       // Common & Brand
-      'appName': 'EasyCheck Online',
+      'appName': 'Parcha Count',
       'brandTagline': 'आधिकारिक मरीज़ पोर्टल',
       'liveDesksActive': 'लाइव क्लिनिक डेस्क सक्रिय',
       'instantAccess': 'तत्काल पहुंच',
@@ -73,7 +73,7 @@ class AppLocalizations {
 
       // Role selection
       'roleHeading': 'आप किस रूप में आगे बढ़ना चाहते हैं?',
-      'roleSubtitle': 'EasyCheck का उपयोग करने का तरीका चुनें। साइन आउट करके बाद में बदल सकते हैं।',
+      'roleSubtitle': 'Parcha Count का उपयोग करने का तरीका चुनें। साइन आउट करके बाद में बदल सकते हैं।',
       'patientRole': 'मरीज़',
       'patientRoleDescription':
           'क्लिनिक की उपलब्धता, लाइव पर्ची अपडेट और डॉक्टर की कतार देखें।',
@@ -135,12 +135,12 @@ class AppLocalizations {
       'browseClinics': 'क्लिनिक देखें',
       'patientAccount': 'मरीज़ खाता',
       'notSignedIn': 'साइन इन नहीं है',
-      'aboutEasyCheck': 'EasyCheck के बारे में',
-      'aboutEasyCheckSubtitle': 'विशेषताएं, सुरक्षा और संस्करण',
+      'aboutParchaCount': 'Parcha Count के बारे में',
+      'aboutParchaCountSubtitle': 'विशेषताएं, सुरक्षा और संस्करण',
       'deleteAccountSubtitle': 'अपनी मरीज़ प्रोफ़ाइल हमेशा के लिए हटाएं',
       'deletingAccount': 'खाता हटाया जा रहा है…',
       'deleteAccountQuestion': 'अपना खाता हटाएं?',
-      'deleteAccountBody': 'इससे आपकी EasyCheck मरीज़ प्रोफ़ाइल और इस ऐप के लिए Google साइन-इन लिंक हमेशा के लिए हट जाएगा। कानून या क्लिनिक सुरक्षा के लिए आवश्यक लाइव कतार और ऑडिट रिकॉर्ड सुरक्षित रह सकते हैं। यह क्रिया वापस नहीं की जा सकती।',
+      'deleteAccountBody': 'इससे आपकी Parcha Count मरीज़ प्रोफ़ाइल और इस ऐप के लिए Google साइन-इन लिंक हमेशा के लिए हट जाएगा। कानून या क्लिनिक सुरक्षा के लिए आवश्यक लाइव कतार और ऑडिट रिकॉर्ड सुरक्षित रह सकते हैं। यह क्रिया वापस नहीं की जा सकती।',
       'deleteAccountConfirm': 'खाता हटाएं',
       'languageSection': 'ऐप की भाषा',
       'languageDescription': 'हिंदी और English के बीच एक टैप में बदलें।',
@@ -152,7 +152,7 @@ class AppLocalizations {
       'yesterdayLabel': 'कल',
       'daysAgo': '{count} दिन पहले',
       'newClinicAvailable': 'नया क्लिनिक उपलब्ध',
-      'newClinicMessage': '{clinic} अब EasyCheck पर उपलब्ध है।',
+      'newClinicMessage': '{clinic} अब Parcha Count पर उपलब्ध है।',
       'clinicAvailableAgain': 'क्लिनिक फिर उपलब्ध',
       'clinicAvailableAgainMessage': '{clinic} फिर मरीज़ों को देख रहा है।',
       'clinicTemporarilyUnavailable': 'क्लिनिक अस्थायी रूप से उपलब्ध नहीं',
@@ -211,7 +211,7 @@ class AppLocalizations {
       'adminSecurityBadge': 'सुरक्षित साइन-इन • केवल अधिकृत स्टाफ',
 
       // Admin dashboard
-      'easycheckAdmin': 'EASYCHECK एडमिन',
+      'parchaCountAdmin': 'PARCHA COUNT एडमिन',
       'liveQueueTab': 'लाइव कतार',
       'intakeTab': 'इनटेक',
       'staffTab': 'स्टाफ',
@@ -289,7 +289,7 @@ class AppLocalizations {
       'emailLabel': 'ईमेल',
       'yourRoleLabel': 'आपकी भूमिका',
       'signedInAccountLabel': 'साइन इन किया हुआ खाता',
-      'versionLabel': 'EasyCheck Online · संस्करण 1.0.0 (1)',
+      'versionLabel': 'Parcha Count · संस्करण 1.0.0 (1)',
       'unassignedTitle': 'कोई क्लिनिक असाइन नहीं है',
       'unassignedBody': 'आपका Google खाता साइन इन है, लेकिन कोई सक्रिय क्लिनिक सदस्यता उपलब्ध नहीं है। क्लिनिक पहुंच अनुरोध भेजें या अपने क्लिनिक एडमिन से सदस्यता सक्रिय करने को कहें।',
       'patientVisibilityNote': 'ये जानकारी मरीज़ के होम कार्ड और क्लिनिक पेज पर दिखती है और तुरंत अपडेट होती है।',
@@ -361,7 +361,7 @@ class AppLocalizations {
       'clinicMembershipChecked':
           'साइन-इन के बाद क्लिनिक सदस्यता जांची जाती है।',
       'neverStoresPassword':
-          'EasyCheck आपका Google पासवर्ड कभी संग्रहीत नहीं करता।',
+          'Parcha Count आपका Google पासवर्ड कभी संग्रहीत नहीं करता।',
       'newStaffRequestAccess':
           'नए स्टाफ अगली स्क्रीन से पहुंच का अनुरोध कर सकते हैं।',
       'authorizedStaffOnly': 'केवल अधिकृत क्लिनिक स्टाफ',
@@ -369,7 +369,7 @@ class AppLocalizations {
     },
     'en': {
       // Common & Brand
-      'appName': 'EasyCheck Online',
+      'appName': 'Parcha Count',
       'brandTagline': 'Official Patient Portal',
       'liveDesksActive': 'Live Clinic Desks Active',
       'instantAccess': 'Instant Access',
@@ -413,7 +413,7 @@ class AppLocalizations {
 
       // Role selection
       'roleHeading': 'How would you like to continue?',
-      'roleSubtitle': 'Choose how you want to use EasyCheck. You can switch later by signing out.',
+      'roleSubtitle': 'Choose how you want to use Parcha Count. You can switch later by signing out.',
       'patientRole': 'Patient',
       'patientRoleDescription': 'Check clinic availability, live parchi updates and your doctor’s queue.',
       'patientRoleButton': 'Continue as Patient',
@@ -473,12 +473,12 @@ class AppLocalizations {
       'browseClinics': 'Browse clinics',
       'patientAccount': 'Patient account',
       'notSignedIn': 'Not signed in',
-      'aboutEasyCheck': 'About EasyCheck',
-      'aboutEasyCheckSubtitle': 'Features, safety and version',
+      'aboutParchaCount': 'About Parcha Count',
+      'aboutParchaCountSubtitle': 'Features, safety and version',
       'deleteAccountSubtitle': 'Permanently remove your patient profile',
       'deletingAccount': 'Deleting account…',
       'deleteAccountQuestion': 'Delete your account?',
-      'deleteAccountBody': 'This permanently deletes your EasyCheck patient profile and the Google sign-in link for this app. Live queue and clinic audit records may be retained where the law or clinic safety requires it. This action cannot be undone.',
+      'deleteAccountBody': 'This permanently deletes your Parcha Count patient profile and the Google sign-in link for this app. Live queue and clinic audit records may be retained where the law or clinic safety requires it. This action cannot be undone.',
       'deleteAccountConfirm': 'Delete account',
       'languageSection': 'App language',
       'languageDescription': 'Switch between Hindi and English in one tap.',
@@ -490,7 +490,7 @@ class AppLocalizations {
       'yesterdayLabel': 'Yesterday',
       'daysAgo': '{count}d ago',
       'newClinicAvailable': 'New clinic available',
-      'newClinicMessage': '{clinic} is now listed on EasyCheck.',
+      'newClinicMessage': '{clinic} is now listed on Parcha Count.',
       'clinicAvailableAgain': 'Clinic available again',
       'clinicAvailableAgainMessage': '{clinic} is accepting patients again.',
       'clinicTemporarilyUnavailable': 'Clinic temporarily unavailable',
@@ -548,7 +548,7 @@ class AppLocalizations {
       'adminSecurityBadge': 'Secure sign-in • Authorized staff only',
 
       // Admin dashboard
-      'easycheckAdmin': 'EASYCHECK ADMIN',
+      'parchaCountAdmin': 'PARCHA COUNT ADMIN',
       'liveQueueTab': 'Live Queue',
       'intakeTab': 'Intake',
       'staffTab': 'Staff',
@@ -625,7 +625,7 @@ class AppLocalizations {
       'emailLabel': 'Email',
       'yourRoleLabel': 'Your role',
       'signedInAccountLabel': 'Signed-in account',
-      'versionLabel': 'EasyCheck Online · Version 1.0.0 (1)',
+      'versionLabel': 'Parcha Count · Version 1.0.0 (1)',
       'unassignedTitle': 'No clinic assigned',
       'unassignedBody': 'Your Google account is signed in, but no active clinic membership is available. Submit a clinic access request or ask your clinic administrator to activate your membership.',
       'patientVisibilityNote': 'These details appear on the patient home card and clinic page, and update live.',
@@ -696,7 +696,7 @@ class AppLocalizations {
       'verifiedClinicStaffSignIn': 'Verified clinic staff sign-in',
       'verifiedAccess': 'VERIFIED ACCESS',
       'clinicMembershipChecked': 'Clinic membership is checked after sign-in.',
-      'neverStoresPassword': 'EasyCheck never stores your Google password.',
+      'neverStoresPassword': 'Parcha Count never stores your Google password.',
       'newStaffRequestAccess':
           'New staff can request access from the next screen.',
       'authorizedStaffOnly': 'Authorized clinic staff only',

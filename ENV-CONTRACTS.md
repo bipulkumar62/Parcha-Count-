@@ -1,12 +1,12 @@
-# ENV-CONTRACTS.md — EasyCheck Online Environment & Secrets Contract
+# ENV-CONTRACTS.md — Parcha Count Environment & Secrets Contract
 
 ## 1. Project Overview
 
-- **Application Name:** EasyCheck Online (`easycheck_online`)
+- **Application Name:** Parcha Count (`parcha_count`)
 - **System Purpose:** Real-time outpatient & clinic parchi queue tracking mobile application.
 - **Framework & Language:** Flutter (SDK `^3.13.0`) / Dart (SDK `^3.5.0` or higher).
 - **Backend Architecture:** Serverless BaaS via Google Firebase (Cloud Firestore, Firebase Authentication with Google Sign-In, Firebase Hosting).
-- **Primary Deployment Target:** Android APK / App Bundle (`com.easycheck.online.easycheck_online`), with Firebase Web Hosting configuration for SPA deployment.
+- **Primary Deployment Target:** Android APK / App Bundle (`com.parchacount.online`), with Firebase Web Hosting configuration for SPA deployment.
 - **Configuration Pattern:** Hybrid configuration utilizing `flutter_dotenv` runtime asset loading (`.env`), Dart compile-time flags (`--dart-define`), native Android Gradle configurations (`google-services.json`, `key.properties`, `local.properties`), and Firebase CLI specifications (`firebase.json`, `.firebaserc`).
 
 ---
@@ -54,8 +54,8 @@ The configuration pipeline is structured across four distinct layers:
 | Variable Name | Purpose | Req / Opt | Target Environment | Data Type | Code Default | Consumed In | Failure Impact | Sensitive | Validation |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `ENVIRONMENT` | Defines execution tier (`development`, `staging`, `production`, `testing`) | Optional | All | String | `'development'` | [`lib/core/config/env_config.dart#L18-L20`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L18-L20) | Falls back to `'development'`; no active branching currently queries this getter | No | None |
-| `APP_NAME` | User-facing display title for application | Optional | All | String | `'EasyCheck Online'` | [`lib/core/config/env_config.dart#L22-L24`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L22-L24) | Falls back to code default; [`app.dart#L36`](file:///d:/Easycheck%20ONLINE/lib/app/app.dart#L36) hardcodes title independently | No | None |
-| `APP_PACKAGE_NAME` | Android package name & application ID | Optional | All | String | `'com.easycheck.online.easycheck_online'` | [`lib/core/config/env_config.dart#L26-L31`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L26-L31) | Falls back to default; native Gradle uses [`build.gradle.kts#L29`](file:///d:/Easycheck%20ONLINE/android/app/build.gradle.kts#L29) | No | None |
+| `APP_NAME` | User-facing display title for application | Optional | All | String | `'Parcha Count'` | [`lib/core/config/env_config.dart#L22-L24`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L22-L24) | Falls back to code default; [`app.dart#L36`](file:///d:/Easycheck%20ONLINE/lib/app/app.dart#L36) hardcodes title independently | No | None |
+| `APP_PACKAGE_NAME` | Android package name & application ID | Optional | All | String | `'com.parchacount.online'` | [`lib/core/config/env_config.dart#L26-L31`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L26-L31) | Falls back to default; native Gradle uses [`build.gradle.kts#L29`](file:///d:/Easycheck%20ONLINE/android/app/build.gradle.kts#L29) | No | None |
 | `FIREBASE_PROJECT_ID` | GCP / Firebase project identifier | Optional (Fallback) | All | String | `'easycheck-online'` | [`lib/core/config/env_config.dart#L34-L39`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L34-L39) | If wired and invalid, Firebase API endpoints return project not found | Public ID | None |
 | `FIREBASE_PROJECT_NUMBER` | Google Cloud project number / FCM sender ID | Optional (Fallback) | All | String | `'1085858861836'` | [`lib/core/config/env_config.dart#L41-L46`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L41-L46) | FCM message routing fails if mismatched | Public ID | None |
 | `FIREBASE_STORAGE_BUCKET` | Google Cloud Storage bucket domain | Optional (Fallback) | All | String | `'easycheck-online.firebasestorage.app'` | [`lib/core/config/env_config.dart#L48-L53`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L48-L53) | Cloud Storage uploads/downloads fail if mismatched | Public ID | None |
@@ -103,7 +103,7 @@ Generated automatically by Flutter tooling on local machines:
 
 For a fully operational production deployment connecting to live Firebase infrastructure:
 
-1. **`FIREBASE_API_KEY`:** Must be set to a valid Google Cloud API key authorized for the `easycheck-online` project with Android package `com.easycheck.online.easycheck_online` restrictions.
+1. **`FIREBASE_API_KEY`:** Must be set to a valid Google Cloud API key authorized for the `easycheck-online` project with Android package `com.parchacount.online` restrictions.
 2. **`FIREBASE_PROJECT_ID`:** Must match the target Firebase project identifier (`easycheck-online`).
 3. **`FIREBASE_PROJECT_NUMBER`:** Must match the numeric project ID (`1085858861836`).
 4. **`FIREBASE_STORAGE_BUCKET`:** Must point to the provisioned Cloud Storage bucket (`easycheck-online.firebasestorage.app`).
@@ -118,8 +118,8 @@ For a fully operational production deployment connecting to live Firebase infras
 The following variables provide default fallbacks in code and can be omitted without crashing the app:
 
 1. **`ENVIRONMENT`:** Defaults to `'development'`.
-2. **`APP_NAME`:** Defaults to `'EasyCheck Online'`.
-3. **`APP_PACKAGE_NAME`:** Defaults to `'com.easycheck.online.easycheck_online'`.
+2. **`APP_NAME`:** Defaults to `'Parcha Count'`.
+3. **`APP_PACKAGE_NAME`:** Defaults to `'com.parchacount.online'`.
 4. **`GOOGLE_ANDROID_CLIENT_ID`:** Handled by `google-services.json` on Android.
 5. **`ANDROID_DEBUG_SHA1` & `ANDROID_DEBUG_SHA256`:** External reference fingerprints for Firebase Console setup; not consumed by the runtime engine.
 6. **`SUPPORT_EMAIL`:** Defaults to `'bipulkumarsiwan6262@gmail.com'`.
@@ -273,7 +273,7 @@ Variable Lookup Order:
 - **Severity:** Low / Privacy
 - **Evidence:** [`lib/core/config/env_config.dart:80`](file:///d:/Easycheck%20ONLINE/lib/core/config/env_config.dart#L80) and [`firebase.json:13`](file:///d:/Easycheck%20ONLINE/firebase.json#L13).
 - **Finding:** A personal Gmail address is hardcoded as the default `SUPPORT_EMAIL` and OAuth brand support email.
-- **Mitigation:** Replace with an organizational support address (e.g., `support@easycheck.online`).
+- **Mitigation:** Replace with an organizational support address (e.g., `support@parchacount.online`).
 
 ### 3. Duplicated Google Services Configuration
 - **Severity:** Low / Hygiene
@@ -337,8 +337,8 @@ void validateEnvironment() {
 2. Populate `.env` with project parameters (Safe Template):
    ```ini
    ENVIRONMENT=development
-   APP_NAME="EasyCheck Online"
-   APP_PACKAGE_NAME=com.easycheck.online.easycheck_online
+   APP_NAME="Parcha Count"
+   APP_PACKAGE_NAME=com.parchacount.online
 
    # Firebase Configuration
    FIREBASE_PROJECT_ID=<your-firebase-project-id>
@@ -356,7 +356,7 @@ void validateEnvironment() {
    ANDROID_DEBUG_SHA256=00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00
 
    # Support Contacts
-   SUPPORT_EMAIL=support@easycheck.online
+   SUPPORT_EMAIL=support@parchacount.online
    SUPPORT_PHONE=+910000000000
    ```
 3. Ensure [`android/app/google-services.json`](file:///d:/Easycheck%20ONLINE/android/app/google-services.json) matches the target Firebase project.

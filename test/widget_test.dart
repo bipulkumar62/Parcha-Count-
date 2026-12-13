@@ -1,24 +1,24 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:easycheck_online/app/app.dart';
-import 'package:easycheck_online/app/localization/locale_controller.dart';
-import 'package:easycheck_online/app/routes/app_routes.dart';
-import 'package:easycheck_online/app/theme/app_theme.dart';
-import 'package:easycheck_online/features/admin/admin_dashboard_screen.dart';
-import 'package:easycheck_online/features/admin/admin_reset_studio_screen.dart';
-import 'package:easycheck_online/features/admin/admin_unauthorized_screen.dart';
-import 'package:easycheck_online/features/authentication/admin_access_request_model.dart';
-import 'package:easycheck_online/features/authentication/admin_access_request_repository.dart';
-import 'package:easycheck_online/features/authentication/admin_access_request_screen.dart';
-import 'package:easycheck_online/features/authentication/admin_login_screen.dart';
-import 'package:easycheck_online/features/authentication/admin_pending_approval_screen.dart';
-import 'package:easycheck_online/features/authentication/admin_rejected_screen.dart';
-import 'package:easycheck_online/features/authentication/admin_request_submitted_screen.dart';
-import 'package:easycheck_online/features/authentication/auth_error_mapper.dart';
-import 'package:easycheck_online/features/authentication/role_selection_screen.dart';
-import 'package:easycheck_online/features/clinic/clinic_details_screen.dart';
-import 'package:easycheck_online/features/patient/patient_home_screen.dart';
-import 'package:easycheck_online/firebase_options.dart';
-import 'package:easycheck_online/shared/models/clinic_model.dart';
+import 'package:parcha_count/app/app.dart';
+import 'package:parcha_count/app/localization/locale_controller.dart';
+import 'package:parcha_count/app/routes/app_routes.dart';
+import 'package:parcha_count/app/theme/app_theme.dart';
+import 'package:parcha_count/features/admin/admin_dashboard_screen.dart';
+import 'package:parcha_count/features/admin/admin_reset_studio_screen.dart';
+import 'package:parcha_count/features/admin/admin_unauthorized_screen.dart';
+import 'package:parcha_count/features/authentication/admin_access_request_model.dart';
+import 'package:parcha_count/features/authentication/admin_access_request_repository.dart';
+import 'package:parcha_count/features/authentication/admin_access_request_screen.dart';
+import 'package:parcha_count/features/authentication/admin_login_screen.dart';
+import 'package:parcha_count/features/authentication/admin_pending_approval_screen.dart';
+import 'package:parcha_count/features/authentication/admin_rejected_screen.dart';
+import 'package:parcha_count/features/authentication/admin_request_submitted_screen.dart';
+import 'package:parcha_count/features/authentication/auth_error_mapper.dart';
+import 'package:parcha_count/features/authentication/role_selection_screen.dart';
+import 'package:parcha_count/features/clinic/clinic_details_screen.dart';
+import 'package:parcha_count/features/patient/patient_home_screen.dart';
+import 'package:parcha_count/firebase_options.dart';
+import 'package:parcha_count/shared/models/clinic_model.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
@@ -39,7 +39,7 @@ void main() {
 
   group('Application entry', () {
     testWidgets('boots into role selection', (WidgetTester tester) async {
-      await tester.pumpWidget(const EasyCheckApp());
+      await tester.pumpWidget(const ParchaCountApp());
       await tester.pump(const Duration(milliseconds: 500));
 
       expect(
@@ -57,7 +57,7 @@ void main() {
         await LocaleController.instance.setLocale(const Locale('en'));
       });
 
-      await tester.pumpWidget(const EasyCheckApp());
+      await tester.pumpWidget(const ParchaCountApp());
       await tester.pump(const Duration(milliseconds: 500));
 
       await tester.tap(find.text('हिं'));
@@ -79,7 +79,7 @@ void main() {
     testWidgets('patient role opens the patient Google login', (
       WidgetTester tester,
     ) async {
-      await tester.pumpWidget(const EasyCheckApp());
+      await tester.pumpWidget(const ParchaCountApp());
       await tester.pump(const Duration(milliseconds: 500));
 
       await tester.ensureVisible(find.byKey(const Key('role_patient_button')));
@@ -95,7 +95,7 @@ void main() {
     testWidgets('doctor/staff role opens the clinic admin Google login', (
       WidgetTester tester,
     ) async {
-      await tester.pumpWidget(const EasyCheckApp());
+      await tester.pumpWidget(const ParchaCountApp());
       await tester.pump(const Duration(milliseconds: 500));
 
       await tester.ensureVisible(find.byKey(const Key('role_admin_button')));

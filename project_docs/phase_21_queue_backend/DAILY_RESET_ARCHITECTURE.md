@@ -1,7 +1,7 @@
 # Daily Reset Architecture
 
 **Phase:** Task 21 — Daily Reset  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Flow
 

@@ -1,7 +1,7 @@
 # Login Flow
 
 **Phase:** Task 18 — Firebase Authentication Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Date:** October 31, 2026
 
 ---
@@ -53,7 +53,7 @@ Patient opens /patient/login
 | Full-bleed clinic photo background | ✅ Unchanged |
 | Soft glass gradient overlay | ✅ Unchanged |
 | Live sync desk active pill | ✅ Unchanged |
-| EasyCheck Online wordmark | ✅ Unchanged |
+| Parcha Count wordmark | ✅ Unchanged |
 | Value proposition card | ✅ Unchanged |
 | Social proof badges | ✅ Unchanged |
 | Google Sign-In button (48px) | ✅ Connected to Firebase Auth |
@@ -122,7 +122,7 @@ Until Firestore membership is implemented:
 
 | Aspect | Implementation |
 |--------|---------------|
-| Auth state listening | `FirebaseAuth.instance.authStateChanges()` in `EasyCheckApp` StreamBuilder |
+| Auth state listening | `FirebaseAuth.instance.authStateChanges()` in `ParchaCountApp` StreamBuilder |
 | Login persistence | Firebase Auth SDK handles token storage and refresh |
 | Session restoration | On app restart, `authStateChanges()` emits current user → routes to `/patient/home` |
 | Logout | Not yet implemented (no logout button in Stitch UI) |

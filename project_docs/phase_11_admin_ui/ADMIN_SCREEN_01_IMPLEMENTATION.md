@@ -2,7 +2,7 @@
 
 **Screen Name:** Google Authentication Screen (Clinic Admin Login)  
 **Phase:** Phase 11 — Admin UI Implementation  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Design System:** Clinical Precision  
 **Stitch Source:** `stitch_easycheck_clinic_admin/stitch_easycheck_clinic_admin/google_authentication/`  
 **HTML/CSS Source:** `google_authentication/code.html`  
@@ -25,7 +25,7 @@
    - 64x64 px container in `AdminColors.surfaceContainerLowest` with soft elevation shadow.
    - Admin square logo asset (`AssetConstants.logoAdmin`).
    - Verified checkmark badge pip in `AdminColors.primary` at bottom-right corner.
-   - Brand Wordmark: `"EASYCHECK ONLINE"` in uppercase `label-sm` bold (`#375E9D`, tracking 2.5).
+   - Brand Wordmark: `"PARCHA COUNT ONLINE"` in uppercase `label-sm` bold (`#375E9D`, tracking 2.5).
    - Headline H1: `"Clinic Admin"` in 28px Plus Jakarta Sans bold (`#0D1C2E`).
    - Subtitle: `"Sign in to manage your clinic."` in `body-md` (`#3D4A41`).
 

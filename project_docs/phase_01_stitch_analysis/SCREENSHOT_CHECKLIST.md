@@ -1,7 +1,7 @@
-# Screenshot Checklist: EasyCheck Online
+# Screenshot Checklist: Parcha Count
 
 **Phase:** Phase 01 — Stitch Design Analysis  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 **Coverage:** 7 Discovered Screens (3 Patient + 4 Admin)  
 
 This checklist acts as the acceptance criteria for pixel-perfect Flutter UI implementation. Every entry corresponds to an original Stitch screen reference.
@@ -19,8 +19,8 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 - [ ] **Background:** Full-bleed medical clinic photograph with vertical gradient overlay (`surface/90` to `surface-container-low/95`) and soft 2px backdrop blur.
 - [ ] **Ambient Glows:** Soft emerald radial micro-glow top-right (`w-80 h-80 blur-3xl`) and slate/blue micro-glow bottom-left (`w-72 h-72 blur-2xl`).
 - [ ] **Live Sync Chip:** Pill badge with animated green ping dot (`animate-ping`) and uppercase text `"LIVE CLINIC DESKS ACTIVE"`.
-- [ ] **Brand Mark:** 56x56 rounded-2xl white card housing EasyCheck Online logo.
-- [ ] **Brand Wordmark:** Navy `"EasyCheck"` (`#002553`) and Emerald `"Online"` (`#006d44`) with subtitle `"OFFICIAL PATIENT PORTAL"`.
+- [ ] **Brand Mark:** 56x56 rounded-2xl white card housing Parcha Count logo.
+- [ ] **Brand Wordmark:** Navy `"Parcha Count"` (`#002553`) and Emerald `"Online"` (`#006d44`) with subtitle `"OFFICIAL PATIENT PORTAL"`.
 - [ ] **Value Card (Level 1 Elevation):** Rounded-2xl translucent white container (`bg-surface-container-lowest/80 backdrop-blur-md`) with subtle shadow.
 - [ ] **Card Copy:** Verified badge with `"Real-time OPD & Parchi Tracker"`, H1 `"Your doctor, closer than ever."`, and descriptive body copy.
 - [ ] **Social Proof Strip:** 3 overlapping colored avatar circles (`DR`, `RN`, `OP`), text `"Trusted by 140+ clinics"`, and timer badge `"Instant Access"`.
@@ -36,7 +36,7 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 - **Flutter Target:** `PatientHomeView`
 
 #### Mandatory Visual Components Checklist:
-- [ ] **Fixed Top App Bar:** 64px height with `pt-safe`, frosted blur effect (`backdrop-blur-xl`), EasyCheck logo, title column `"EasyCheck / Home"`, notification bell icon button, and generic user avatar circle (`person`).
+- [ ] **Fixed Top App Bar:** 64px height with `pt-safe`, frosted blur effect (`backdrop-blur-xl`), Parcha Count logo, title column `"Parcha Count / Home"`, notification bell icon button, and generic user avatar circle (`person`).
 - [ ] **Location Picker Chip:** Rounded-full pill with filled pin icon (`location_on`), bold text `"Lahore, Punjab"`, and dropdown arrow (`keyboard_arrow_down`).
 - [ ] **Live Status Pill:** Green pulsing dot with bold text `"Live Queue"`.
 - [ ] **Search Bar:** 48px height rounded-xl search field, search icon (`search`), placeholder `"Search hospital or doctor"`, instant client-side filtering.
@@ -68,7 +68,7 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 - **Flutter Target:** `PatientClinicDetailsView`
 
 #### Mandatory Visual Components Checklist:
-- [ ] **Fixed Top App Bar:** 64px height with back arrow (`arrow_back`), EasyCheck logo, title `"Clinic Details"`, and user avatar.
+- [ ] **Fixed Top App Bar:** 64px height with back arrow (`arrow_back`), Parcha Count logo, title `"Clinic Details"`, and user avatar.
 - [ ] **Doctor & Clinic Profile Card:**
   - [ ] 96x96 rounded-2xl photo of Dr. Rajesh Kumar with verified badge circle (`verified`).
   - [ ] Tag `"VERIFIED CLINIC PROFILE"` in emerald uppercase.
@@ -96,8 +96,8 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 #### Mandatory Visual Components Checklist:
 - [ ] **Ambient Background:** Off-white canvas with radial blurred orbs (top emerald orb, right blue orb).
 - [ ] **Brand Center Stack:**
-  - [ ] 64x64 rounded-xl white container with EasyCheck Admin square logo and green verified checkmark badge.
-  - [ ] Subtitle `"EASYCHECK ONLINE"` in uppercase navy tracking-widest.
+  - [ ] 64x64 rounded-xl white container with Parcha Count Admin square logo and green verified checkmark badge.
+  - [ ] Subtitle `"PARCHA COUNT ONLINE"` in uppercase navy tracking-widest.
   - [ ] Headline H1: `"Clinic Admin"` in 28px Plus Jakarta Sans bold.
   - [ ] Subtext: `"Sign in to manage your clinic."`
 - [ ] **Authentication Card:**
@@ -117,7 +117,7 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 - **Flutter Target:** `AdminDashboardView`
 
 #### Mandatory Visual Components Checklist:
-- [ ] **Fixed Top App Bar:** 64px height with EasyCheck Admin logo, title column `"Clinic Admin • EasyCheck Admin"` and `"Apex Care Polyclinic"`, and staff avatar circle.
+- [ ] **Fixed Top App Bar:** 64px height with Parcha Count Admin logo, title column `"Clinic Admin • Parcha Count Admin"` and `"Apex Care Polyclinic"`, and staff avatar circle.
 - [ ] **Operational Context Card:** Clinic name in Plus Jakarta Sans bold, subtitle `"Desk Registration & Doctor Status"`, and staff avatar button with green online badge.
 - [ ] **Staff Account Popover:** Floating menu with staff photo, email `reception.apex@easycheck.med`, Clinic ID `CLN-84920`, and red `"Log out session"` button.
 - [ ] **Doctor Availability Card:**
@@ -159,8 +159,8 @@ This checklist acts as the acceptance criteria for pixel-perfect Flutter UI impl
 - **Flutter Target:** `AdminUnauthorizedView`
 
 #### Mandatory Visual Components Checklist:
-- [ ] **Fixed Top App Bar:** 64px height with back arrow (`arrow_back`), EasyCheck Admin logo, title `"Patient Triage Detail"`, and staff avatar.
-- [ ] **Portal Badge Strip:** Red pulsing dot with `"CLINIC ADMIN PORTAL"` and right-aligned EasyCheck logo.
+- [ ] **Fixed Top App Bar:** 64px height with back arrow (`arrow_back`), Parcha Count Admin logo, title `"Patient Triage Detail"`, and staff avatar.
+- [ ] **Portal Badge Strip:** Red pulsing dot with `"CLINIC ADMIN PORTAL"` and right-aligned Parcha Count logo.
 - [ ] **Access Denied Card:**
   - [ ] 64x64 rounded-2xl container housing 48x48 navy lock container with filled `shield_lock` icon.
   - [ ] Red pill badge: `lock` icon + `"PERMISSIONS REQUIRED"`.

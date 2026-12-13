@@ -1,4 +1,4 @@
-// Data models for EasyCheck Online — derived from Stitch prototype data.
+// Data models for Parcha Count — derived from Stitch prototype data.
 
 enum DoctorStatus { available, delayed, offDuty }
 

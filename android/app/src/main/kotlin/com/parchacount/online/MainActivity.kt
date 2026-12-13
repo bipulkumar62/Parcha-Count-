@@ -1,4 +1,4 @@
-package com.easycheck.online.easycheck_online
+package com.parchacount.online
 
 import io.flutter.embedding.android.FlutterActivity
 

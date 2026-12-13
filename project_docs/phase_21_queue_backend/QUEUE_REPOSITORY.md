@@ -1,7 +1,7 @@
 # Queue Repository
 
 **Phase:** Task 21 — Queue Repository  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Class: QueueRepository
 

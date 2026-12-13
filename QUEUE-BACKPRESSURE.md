@@ -1,6 +1,6 @@
 # QUEUE-BACKPRESSURE.md — Queue Backpressure & Overload Protection Audit
 
-> **Project:** EasyCheck Online — Real-time Outpatient Clinic Queue Tracking  
+> **Project:** Parcha Count — Real-time Outpatient Clinic Queue Tracking  
 > **Stack:** Flutter 3.x · Cloud Firestore · Firebase Auth · Supabase Edge Functions · Node.js Admin CLI  
 > **Audit Date:** 2026-11-14  
 > **Auditor Role:** Senior Backend Engineer, Distributed Systems Architect & Production Reliability Auditor  
@@ -31,7 +31,7 @@
 
 ## 1. Executive Summary
 
-EasyCheck Online is a **client-side Flutter application** backed by **Firebase Cloud Firestore** (managed BaaS) and a single **Supabase Edge Function** for photo uploads. The project has **no dedicated message broker**, no background job queue, no worker processes, and no server-side application code beyond Firestore security rules and one Edge Function.
+Parcha Count is a **client-side Flutter application** backed by **Firebase Cloud Firestore** (managed BaaS) and a single **Supabase Edge Function** for photo uploads. The project has **no dedicated message broker**, no background job queue, no worker processes, and no server-side application code beyond Firestore security rules and one Edge Function.
 
 The system's "queue" is a **domain concept** (clinic patient parchi/token queue), not an infrastructure message queue. All work is initiated by user interaction on the Flutter client and processed via direct Firestore reads/writes or a single HTTP call to Supabase.
 

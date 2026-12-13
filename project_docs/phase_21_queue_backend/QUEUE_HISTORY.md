@@ -1,7 +1,7 @@
 # Queue History
 
 **Phase:** Task 21 — Queue History  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Collection: queue_history
 

@@ -1,7 +1,7 @@
 # Security Rules
 
 **Phase:** Task 21 — Queue Security Rules  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## queue_sessions Collection
 

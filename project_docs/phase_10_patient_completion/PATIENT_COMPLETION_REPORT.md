@@ -1,4 +1,4 @@
-# Patient Application Completion Report: EasyCheck Online
+# Patient Application Completion Report: Parcha Count
 
 **Phase:** Phase 10 — Patient UI Completion & Verification  
 **Date:** October 31, 2026  
@@ -8,7 +8,7 @@
 
 ## 1. Executive Summary
 
-A comprehensive, forensic audit of the **EasyCheck Online Patient Application** was conducted against the approved Stitch design analysis (`STITCH_ANALYSIS.md`, `PATIENT_SCREEN_MAP.md`, `DESIGN_TOKENS.md`, `ASSET_INVENTORY.md`, and `SCREENSHOT_CHECKLIST.md`).
+A comprehensive, forensic audit of the **Parcha Count Patient Application** was conducted against the approved Stitch design analysis (`STITCH_ANALYSIS.md`, `PATIENT_SCREEN_MAP.md`, `DESIGN_TOKENS.md`, `ASSET_INVENTORY.md`, and `SCREENSHOT_CHECKLIST.md`).
 
 Every discovered patient screen from the original prototypes has been built, styled with authentic Clinical Clarity design tokens, linked via centralized named routing, and validated with automated unit/widget tests and debug APK compilation.
 
@@ -18,7 +18,7 @@ Every discovered patient screen from the original prototypes has been built, sty
 
 ### 2.1 Screen P-01: Patient Google Login (`/patient/login`)
 - **Shell Type:** `mobile_blank`
-- **Key Features:** Full-bleed clinic photo background with soft glass gradient overlay, live desk active pill with emerald ping dot, brand wordmark (`EasyCheck` Navy + `Online` Emerald), value card with doctor consultation description, social proof avatar stack, 48px Google Sign-In button, HIPAA encryption disclosure, and legal dialogs.
+- **Key Features:** Full-bleed clinic photo background with soft glass gradient overlay, live desk active pill with emerald ping dot, brand wordmark (`Parcha Count` Navy + `Online` Emerald), value card with doctor consultation description, social proof avatar stack, 48px Google Sign-In button, HIPAA encryption disclosure, and legal dialogs.
 
 ### 2.2 Screen P-02: Patient Home / Clinic Discovery (`/patient/home`)
 - **Shell Type:** `mobile_tab`

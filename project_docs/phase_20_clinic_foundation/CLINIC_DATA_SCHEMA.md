@@ -1,7 +1,7 @@
 # Clinic Data Schema
 
 **Phase:** Task 20 — Clinic Data Model & Membership  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Collection: clinics
 

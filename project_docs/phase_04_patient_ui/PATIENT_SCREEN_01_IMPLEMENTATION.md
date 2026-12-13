@@ -24,7 +24,7 @@
 ## 2. Assets Used
 
 - **Background Image:** `assets/images/login_bg_consultation.jpg` (Full-bleed medical clinic consultation photo).
-- **Brand Logo:** `assets/images/easycheck_logo_patient.png` (56x56 px rounded container with 8px padding).
+- **Brand Logo:** `assets/images/parcha_count_logo_patient.png` (56x56 px rounded container with 8px padding).
 - **Google Icon:** Rendered via vector CustomPainter `_GoogleGLogo` and `_GoogleLogoPainter` in official 4 colors (`#4285F4`, `#34A853`, `#FBBC05`, `#EA4335`).
 - **Icons:** Material Icons matching Stitch:
   - `Icons.verified_rounded` (18px, emerald `#006d44`)
@@ -46,7 +46,7 @@
 2. **Top Header Area:**
    - Live Sync Status Chip: `rounded-full` pill with `LivePulseDot` and `'LIVE CLINIC DESKS ACTIVE'` in `PatientTypography.labelSm` (`#007147`).
    - Brand container: 56x56 px `rounded-2xl` with patient logo.
-   - Wordmark: `'EasyCheck'` (bold `#002553`) + `'Online'` (semi-bold `#006d44`).
+   - Wordmark: `'Parcha Count'` (bold `#002553`) + `'Online'` (semi-bold `#006d44`).
    - Subtitle: `'OFFICIAL PATIENT PORTAL'` in uppercase `labelSm` (`#434750` at 80% opacity).
 
 3. **Center Value Proposition Card:**

@@ -2,7 +2,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart'
     show TargetPlatform, defaultTargetPlatform, kIsWeb;
 
-/// Default Firebase options for EasyCheck Online.
+/// Default Firebase options for Parcha Count.
 ///
 /// These values are public Firebase project configuration values (not secrets).
 /// The correct options are selected at runtime so the same codebase builds for

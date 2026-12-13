@@ -29,8 +29,8 @@ import 'theme/app_theme.dart';
 /// The entry route is always role selection. Authentication state is handled
 /// by the login screens and the [AuthGateScreen], which verifies the Firebase
 /// UID against Firestore before opening any protected experience.
-class EasyCheckApp extends StatelessWidget {
-  const EasyCheckApp({super.key});
+class ParchaCountApp extends StatelessWidget {
+  const ParchaCountApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -38,7 +38,7 @@ class EasyCheckApp extends StatelessWidget {
       animation: LocaleController.instance,
       builder: (context, _) {
         return MaterialApp(
-          title: 'EasyCheck Online',
+          title: 'Parcha Count',
           debugShowCheckedModeBanner: false,
           theme: AppTheme.patientTheme,
           locale: LocaleController.instance.locale,

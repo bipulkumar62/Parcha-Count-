@@ -1,8 +1,8 @@
-/// Core application constants for EasyCheck Online.
+/// Core application constants for Parcha Count.
 class AppConstants {
   AppConstants._();
 
-  static const String appName = 'EasyCheck Online';
+  static const String appName = 'Parcha Count';
   static const String appVersion = '1.0.0';
   static const String defaultCity = 'India';
 

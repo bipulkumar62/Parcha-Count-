@@ -1,7 +1,7 @@
 # Clinic Membership Schema
 
 **Phase:** Task 20 — Clinic Membership  
-**Project:** EasyCheck Online
+**Project:** Parcha Count
 
 ## Collection: clinic_members
 

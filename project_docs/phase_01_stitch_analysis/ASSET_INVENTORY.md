@@ -1,8 +1,8 @@
-# Asset Inventory: EasyCheck Online
+# Asset Inventory: Parcha Count
 
 **Document Version:** 1.0.0  
 **Phase:** Phase 01 — Stitch Design Analysis  
-**Project:** EasyCheck Online  
+**Project:** Parcha Count  
 
 This document catalogs every image, font, icon, vector graphic, and visual resource discovered in both Stitch prototypes, detailing original file paths, hosting URLs, and intended screen usages.
 
@@ -28,8 +28,8 @@ This document catalogs every image, font, icon, vector graphic, and visual resou
 
 | Asset Name | Source Reference URL | Intended Screen Usage | Description |
 | :--- | :--- | :--- | :--- |
-| **EasyCheck Online Logo (Patient)** | `https://lh3.googleusercontent.com/aida/AEtjO1WVmNW9QbQpLrhtE6HOF13318Wx2ICVaLaZ0DnaqTAbSVPQ4QBmZqDMVw01L5cqMDVRU_Bdni3hOxxmEU5vP2jJUAIANswcBgrpocSbdnTB3isNerhQzWCscZyCrMjcbVthDDmrhqIj0kFhdmTu3US0U3sspFlPvWrhSw0ZeUpPy0eLAMjYpcZUP2DPFdKq-nTreKO61VzX58k_jxfYJzQWiKw-2JRknBLIWT_bZtQ` | - Patient Google Login<br>- Patient Home Header<br>- Patient Clinic Details Header | Official EasyCheck Online brand identity mark. Displays horizontal clinic emblem with cross/heart symbol. |
-| **EasyCheck Online Logo (Admin)** | `https://lh3.googleusercontent.com/aida/AEtjO1X3l5buskUI26MCSG0msv0l40HhrrsRLQ0QCA2vvolKgV21-s9B0xkw9LfXhSCj7E_Dqtxg4CI1JBqyA2cxsnaBXO4IpBx323kEUNrDyI8nIh8qhzxQc3QloQ0d7J2o1N7h79s1JFTU10rp_LrpS-sBniqLI8WYpDjsW8-WC4hHd2YxroRRHzXDX8Jgj7YXohG5YOPMGIhY4b3sw5g1t0A3P_7S9xL_hM4FaAgNqdwcTQ` | - Admin Google Auth<br>- Admin Dashboard Header<br>- Admin Reset State Header<br>- Admin Security Screen | Square brand icon badge customized for administrative terminal console. |
+| **Parcha Count Logo (Patient)** | `https://lh3.googleusercontent.com/aida/AEtjO1WVmNW9QbQpLrhtE6HOF13318Wx2ICVaLaZ0DnaqTAbSVPQ4QBmZqDMVw01L5cqMDVRU_Bdni3hOxxmEU5vP2jJUAIANswcBgrpocSbdnTB3isNerhQzWCscZyCrMjcbVthDDmrhqIj0kFhdmTu3US0U3sspFlPvWrhSw0ZeUpPy0eLAMjYpcZUP2DPFdKq-nTreKO61VzX58k_jxfYJzQWiKw-2JRknBLIWT_bZtQ` | - Patient Google Login<br>- Patient Home Header<br>- Patient Clinic Details Header | Official Parcha Count brand identity mark. Displays horizontal clinic emblem with cross/heart symbol. |
+| **Parcha Count Logo (Admin)** | `https://lh3.googleusercontent.com/aida/AEtjO1X3l5buskUI26MCSG0msv0l40HhrrsRLQ0QCA2vvolKgV21-s9B0xkw9LfXhSCj7E_Dqtxg4CI1JBqyA2cxsnaBXO4IpBx323kEUNrDyI8nIh8qhzxQc3QloQ0d7J2o1N7h79s1JFTU10rp_LrpS-sBniqLI8WYpDjsW8-WC4hHd2YxroRRHzXDX8Jgj7YXohG5YOPMGIhY4b3sw5g1t0A3P_7S9xL_hM4FaAgNqdwcTQ` | - Admin Google Auth<br>- Admin Dashboard Header<br>- Admin Reset State Header<br>- Admin Security Screen | Square brand icon badge customized for administrative terminal console. |
 | **Google Official SVG "G" Icon** | Inline SVG in HTML | - Patient Google Login<br>- Admin Google Auth | Authentic 4-color Google "G" vector (Blue `#4285F4`, Green `#34A853`, Yellow `#FBBC05`, Red `#EA4335`). |
 
 ---

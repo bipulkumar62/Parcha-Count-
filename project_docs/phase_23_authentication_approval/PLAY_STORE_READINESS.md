@@ -14,7 +14,7 @@
 | App name | Parcha Count |
 | Package name | `com.parchacount.online` |
 | Version name | `1.0.1` |
-| Version code | `2` |
+| Version code | `3` |
 | Minimum Android | API 24 (Android 7.0) |
 | Target Android | API 36 |
 | Category | Medical (confirm in Play Console) |
@@ -29,9 +29,9 @@
 
 | Artifact | Path | Size |
 |----------|------|------|
-| Play Store upload bundle | `build/app/outputs/bundle/release/app-release.aab` | 60,901,272 bytes (58.1 MB) |
-| Direct-install release APK | `build/app/outputs/flutter-apk/app-release.apk` | 60,608,718 bytes (57.8 MB) |
-| Debug APK | `build/app/outputs/flutter-apk/app-debug.apk` | — |
+| Play Store upload bundle | `build/app/outputs/bundle/release/app-release.aab` | 61,710,170 bytes (58.9 MB) |
+| Direct-install release APK | `build/app/outputs/flutter-apk/app-release.apk` | 61,379,687 bytes (58.5 MB) |
+| Debug APK | `build/app/outputs/flutter-apk/app-debug.apk` | 168,267,374 bytes (160.5 MB) |
 
 The release APK/AAB are signed with the Parcha Count upload key:
 
@@ -54,8 +54,8 @@ Current bundle fingerprints:
 
 | Artifact | SHA-256 |
 |----------|---------|
-| `app-release.aab` | `F3096FBC3A8994DD956020713F78D48359292127FBB108D58A8DC9C047B78A74` |
-| `app-release.apk` | `775F8DFC4BD5B44BCDA169869B961A542299222D2E01BED97CBD33ACC9DA4D75` |
+| `app-release.aab` | `1282531D1781C131C504D86004E03A34D20E6CF4346D5665499E1C7A027F769B` |
+| `app-release.apk` | `89050D78FAF6122A19D117FB620C9DC5D81F677AA0725D08E09AA0E817A03590` |
 
 The keystore and `key.properties` are gitignored and are **not** inside the APK/AAB.
 

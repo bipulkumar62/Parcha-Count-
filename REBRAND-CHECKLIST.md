@@ -109,8 +109,11 @@ To replace `easycheck-online.web.app` with a Parcha Count domain:
 - `flutter pub get` - passed.
 - `flutter analyze` - no issues.
 - `flutter test` - 74 tests passed.
-- `flutter build apk --debug` - built successfully.
+- `flutter build apk --debug` - built successfully with the new Firebase app ID.
+- `flutter build appbundle --release` - built successfully (58.9 MB).
 - `flutter build web --release` - built successfully.
+- Firebase Android app registration verified with seven SHA fingerprints.
+- `aapt dump badging` on the rebuilt debug APK confirms the new package, label and activity.
 - Store screenshots captured from the Flutter Web build at 1080 × 1920
   (`store_assets/screenshots/`).
 - `aapt dump badging` confirms:

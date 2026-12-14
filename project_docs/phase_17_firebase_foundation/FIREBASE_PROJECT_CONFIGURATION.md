@@ -95,7 +95,7 @@ All Firebase credentials are stored in `.env` and loaded via `EnvConfig` class:
 | `FIREBASE_PROJECT_ID` | `easycheck-online` | ✅ Set |
 | `FIREBASE_PROJECT_NUMBER` | `1085858861836` | ✅ Set |
 | `FIREBASE_STORAGE_BUCKET` | `easycheck-online.firebasestorage.app` | ✅ Set |
-| `FIREBASE_ANDROID_APP_ID` | `1:1085858861836:android:f6c366f51fe48bac61ef29` | ✅ Set |
+| `FIREBASE_ANDROID_APP_ID` | `1:1085858861836:android:88c0335e3d80242661ef29` | ✅ Set |
 | `FIREBASE_API_KEY` | `AIzaSyDdsNd9BbNjnyVS0p-m-5hMnRf0GYcqGx8` | ✅ Set |
 | `GOOGLE_WEB_CLIENT_ID` | `1085858861836-4jc9tuhipf15bv0h2cq71530qra11i5g.apps.googleusercontent.com` | ✅ Set |
 | `GOOGLE_ANDROID_CLIENT_ID` | `1085858861836-oq3b6r9jbblcecv7o269vqk5p2g1ij7e.apps.googleusercontent.com` | ✅ Set |

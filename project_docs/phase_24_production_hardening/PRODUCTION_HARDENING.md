@@ -95,8 +95,9 @@ phone, payment, or a service-account key are listed as operator steps.
 | Debug | `65:B4:62:EA:69:9E:65:F7:20:FF:75:B0:6A:E5:9B:EE:DD:D5:1A:57` | `79:93:39:19:16:EF:EE:D0:40:9F:1C:8A:D6:B6:1C:AA:54:D8:6D:90:6E:B1:C5:B9:27:69:06:D3:1C:3A:68:70` |
 | Release | `D7:12:DF:89:04:C7:DE:09:D3:CD:2D:C8:0A:C6:37:85:27:F1:C4:31` | `1B:7B:17:F6:C3:64:E3:3F:69:C9:91:23:9D:0E:FC:D5:4D:89:0F:5A:DF:5D:C6:57:CD:EA:E5:99:B0:67:14:89` |
 
-All four certificates are registered on the Firebase Android app
-`1:1085858861836:android:f6c366f51fe48bac61ef29`.
+All debug, upload and Play app-signing certificates are registered on the Firebase
+Android app `1:1085858861836:android:88c0335e3d80242661ef29`
+(`com.parchacount.online`).
 
 Signed outputs:
 

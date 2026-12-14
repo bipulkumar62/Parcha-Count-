@@ -40,7 +40,7 @@ CN=Parcha Count, OU=Mobile, O=Parcha Count, L=Lahore, ST=Punjab, C=PK
 SHA-1: d712df8904c7de09d3cd2dc80ac6378527f1c431
 ```
 
-New apps use **Play App Signing**, so Play-installed builds are signed by Google's app-signing keys, not the upload key. The app uses **quantum-ready hybrid signing**, which publishes three app signing keys. All three SHA-1 fingerprints were registered in Firebase on 12 November 2026:
+New apps use **Play App Signing**, so Play-installed builds are signed by Google's app-signing keys, not the upload key. The app uses **quantum-ready hybrid signing**, which publishes three app signing keys. All three SHA-1 fingerprints plus the debug and upload SHA-1/SHA-256 pairs are registered on the new Firebase Android app `1:1085858861836:android:88c0335e3d80242661ef29` (`com.parchacount.online`):
 
 | Key | SHA-1 |
 |-----|-------|
@@ -72,10 +72,10 @@ flutter build apk --release
 All three Play app-signing SHA-1s are already registered. If the signing keys rotate, repeat:
 
 ```powershell
-firebase apps:android:sha:create 1:1085858861836:android:f6c366f51fe48bac61ef29 <PLAY_SHA1_KEY_1> --project easycheck-online
-firebase apps:android:sha:create 1:1085858861836:android:f6c366f51fe48bac61ef29 <PLAY_SHA1_KEY_2> --project easycheck-online
-firebase apps:android:sha:create 1:1085858861836:android:f6c366f51fe48bac61ef29 <PLAY_SHA1_KEY_3> --project easycheck-online
-firebase apps:sdkconfig android 1:1085858861836:android:f6c366f51fe48bac61ef29 --project easycheck-online > android/app/google-services.json
+firebase apps:android:sha:create 1:1085858861836:android:88c0335e3d80242661ef29 <PLAY_SHA1_KEY_1> --project easycheck-online
+firebase apps:android:sha:create 1:1085858861836:android:88c0335e3d80242661ef29 <PLAY_SHA1_KEY_2> --project easycheck-online
+firebase apps:android:sha:create 1:1085858861836:android:88c0335e3d80242661ef29 <PLAY_SHA1_KEY_3> --project easycheck-online
+firebase apps:sdkconfig android 1:1085858861836:android:88c0335e3d80242661ef29 --project easycheck-online > android/app/google-services.json
 flutter build appbundle --release
 ```
 

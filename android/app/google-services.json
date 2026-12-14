@@ -10,7 +10,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:1085858861836:android:f6c366f51fe48bac61ef29",
         "android_client_info": {
-          "package_name": "com.parchacount.online"
+          "package_name": "com.easycheck.online.easycheck_online"
         }
       },
       "oauth_client": [
@@ -18,7 +18,7 @@
           "client_id": "1085858861836-4jord0g6pjacigjc7inrkvpfn9l7qv6p.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.parchacount.online",
+            "package_name": "com.easycheck.online.easycheck_online",
             "certificate_hash": "356787043d3e50faca2a5d3fcf3042048ac7a0f7"
           }
         },
@@ -26,7 +26,7 @@
           "client_id": "1085858861836-ennalcces4h77v9g2f2i23f8ve9eh5hm.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.parchacount.online",
+            "package_name": "com.easycheck.online.easycheck_online",
             "certificate_hash": "d712df8904c7de09d3cd2dc80ac6378527f1c431"
           }
         },
@@ -34,7 +34,7 @@
           "client_id": "1085858861836-oq3b6r9jbblcecv7o269vqk5p2g1ij7e.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.parchacount.online",
+            "package_name": "com.easycheck.online.easycheck_online",
             "certificate_hash": "65b462ea699e65f720ff75b06ae59beeddd51a57"
           }
         },
@@ -42,7 +42,7 @@
           "client_id": "1085858861836-pd9jrdmbpvtbnn7pts5c7q49973emn48.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.parchacount.online",
+            "package_name": "com.easycheck.online.easycheck_online",
             "certificate_hash": "03f87f8e50cc69df1cc1808fc9079339a0a062e2"
           }
         },
@@ -50,8 +50,77 @@
           "client_id": "1085858861836-pic54103b3ve9hhe068jkebsfs6srjvi.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
+            "package_name": "com.easycheck.online.easycheck_online",
+            "certificate_hash": "32d3d25b6a9e64e57ff199536f79e6c663414f83"
+          }
+        },
+        {
+          "client_id": "1085858861836-4jc9tuhipf15bv0h2cq71530qra11i5g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdsNd9BbNjnyVS0p-m-5hMnRf0GYcqGx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1085858861836-4jc9tuhipf15bv0h2cq71530qra11i5g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085858861836:android:88c0335e3d80242661ef29",
+        "android_client_info": {
+          "package_name": "com.parchacount.online"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1085858861836-53t6etloe3hr9flmrv1rvs8fa6td059j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.parchacount.online",
+            "certificate_hash": "356787043d3e50faca2a5d3fcf3042048ac7a0f7"
+          }
+        },
+        {
+          "client_id": "1085858861836-69mkpbvlnktpj5tc2n6octki7brv2gg4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
             "package_name": "com.parchacount.online",
             "certificate_hash": "32d3d25b6a9e64e57ff199536f79e6c663414f83"
+          }
+        },
+        {
+          "client_id": "1085858861836-8otoh0252ok6mh6ped0qj95kllcknt27.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.parchacount.online",
+            "certificate_hash": "d712df8904c7de09d3cd2dc80ac6378527f1c431"
+          }
+        },
+        {
+          "client_id": "1085858861836-i51274kmk9jv2g26qnlqp0ng0d5hiban.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.parchacount.online",
+            "certificate_hash": "65b462ea699e65f720ff75b06ae59beeddd51a57"
+          }
+        },
+        {
+          "client_id": "1085858861836-p5q8b4gelkpgctsmuu3a6c79c72l5kg4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.parchacount.online",
+            "certificate_hash": "03f87f8e50cc69df1cc1808fc9079339a0a062e2"
           }
         },
         {

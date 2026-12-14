@@ -40,7 +40,7 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyDdsNd9BbNjnyVS0p-m-5hMnRf0GYcqGx8',
-    appId: '1:1085858861836:android:f6c366f51fe48bac61ef29',
+    appId: '1:1085858861836:android:88c0335e3d80242661ef29',
     messagingSenderId: '1085858861836',
     projectId: 'easycheck-online',
     storageBucket: 'easycheck-online.firebasestorage.app',

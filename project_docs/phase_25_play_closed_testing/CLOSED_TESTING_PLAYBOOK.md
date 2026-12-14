@@ -56,8 +56,8 @@ Steps to verify or repeat:
 1. Play Console → **Protected with Play → Play Store protection → Manage Play app signing**
    (older consoles: **Test and release → Setup → App integrity → App signing**).
 2. Scroll to **App signing key** and copy the **SHA-1** for each of the three keys.
-3. Add each SHA-1 in Firebase Console → **Project settings → Your apps → Easycheck
-   ONLINE (Android)** → **Add fingerprint** → **Save**.
+3. Add each SHA-1 in Firebase Console → **Project settings → Your apps → Parcha
+   Count (Android)** → **Add fingerprint** → **Save**.
 4. Download the updated `google-services.json` and replace
    `android/app/google-services.json` in this repository.
 5. Rebuild: `flutter build appbundle --release`.
@@ -67,10 +67,10 @@ Steps to verify or repeat:
 > CLI equivalent:
 >
 > ```powershell
-> firebase apps:android:sha:create 1:1085858861836:android:f6c366f51fe48bac61ef29 35:67:87:04:3D:3E:50:FA:CA:2A:5D:3F:CF:30:42:04:8A:C7:A0:F7 --project easycheck-online
-> firebase apps:android:sha:create 1:1085858861836:android:f6c366f51fe48bac61ef29 03:F8:7F:8E:50:CC:69:DF:1C:C1:80:8F:C9:07:93:39:A0:A0:62:E2 --project easycheck-online
-> firebase apps:android:sha:create 1:1085858861836:android:f6c366f51fe48bac61ef29 32:D3:D2:5B:6A:9E:64:E5:7F:F1:99:53:6F:79:E6:C6:63:41:4F:83 --project easycheck-online
-> firebase apps:sdkconfig android 1:1085858861836:android:f6c366f51fe48bac61ef29 --project easycheck-online > android/app/google-services.json
+> firebase apps:android:sha:create 1:1085858861836:android:88c0335e3d80242661ef29 35:67:87:04:3D:3E:50:FA:CA:2A:5D:3F:CF:30:42:04:8A:C7:A0:F7 --project easycheck-online
+> firebase apps:android:sha:create 1:1085858861836:android:88c0335e3d80242661ef29 03:F8:7F:8E:50:CC:69:DF:1C:C1:80:8F:C9:07:93:39:A0:A0:62:E2 --project easycheck-online
+> firebase apps:android:sha:create 1:1085858861836:android:88c0335e3d80242661ef29 32:D3:D2:5B:6A:9E:64:E5:7F:F1:99:53:6F:79:E6:C6:63:41:4F:83 --project easycheck-online
+> firebase apps:sdkconfig android 1:1085858861836:android:88c0335e3d80242661ef29 --project easycheck-online > android/app/google-services.json
 > ```
 >
 > Run these one at a time; parallel Firebase CLI calls can crash on Windows.

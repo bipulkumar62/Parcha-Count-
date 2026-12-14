@@ -1,7 +1,7 @@
 # Parcha Count Rebrand Checklist
 
-The in-repo rebrand is complete. This file records what changed and the
-external console steps that still need account access.
+The in-repo rebrand and the Firebase Android registration are complete. This file
+records what changed and the external console steps that still need account access.
 
 ## What changed in the repository
 
@@ -10,6 +10,7 @@ external console steps that still need account access.
 | App display name | EasyCheck Online | Parcha Count |
 | Android application ID | `com.easycheck.online.easycheck_online` | `com.parchacount.online` |
 | Android namespace / MainActivity | `com.easycheck.online.easycheck_online` | `com.parchacount.online` |
+| Firebase Android app | `1:1085858861836:android:f6c366f51fe48bac61ef29` | `1:1085858861836:android:88c0335e3d80242661ef29` |
 | Dart package (pubspec) | `easycheck_online` | `parcha_count` |
 | Android launcher + splash icon | old C mark | new clipboard mark |
 | Web / PWA icons + favicon | old C mark | new clipboard mark |
@@ -45,24 +46,25 @@ powershell -ExecutionPolicy Bypass -File tools\generate_store_assets.ps1
 - **Stitch prototype folders:** `stitch_easycheck_*`. They are historical design
   references and are excluded from analysis.
 
-## Required external steps
+## External console steps
 
-### 1. Register the new Android app in Firebase
+### 1. Register the new Android app in Firebase - complete
 
-The build compiles with the edited `google-services.json`, but Firebase will not
-trust the new package until it is registered.
+`com.parchacount.online` is registered as the Firebase Android app
+`1:1085858861836:android:88c0335e3d80242661ef29` with the display name
+`Parcha Count`. The debug and upload SHA-1/SHA-256 pairs and the three Play
+app-signing SHA-1s are attached to the new app, and
+`android/app/google-services.json` was regenerated from Firebase on
+14 December 2026. `lib/firebase_options.dart` now uses the new Android app ID.
 
-1. Open the Firebase console for project **easycheck-online**.
-2. Project settings -> Your apps -> **Add app** -> Android.
-3. Package name: `com.parchacount.online`
-4. App nickname: `Parcha Count`.
-5. Add the debug and release **SHA-1** and **SHA-256** fingerprints.
-6. Download the new config and replace
-   `android/app/google-services.json`.
-7. Rebuild the app.
+Verify on another machine with:
 
-Without this step, Google Sign-In fails on Android (often `ApiException: 10`),
-and App Check / Firebase requests can be rejected.
+```powershell
+firebase apps:android:sha:list 1:1085858861836:android:88c0335e3d80242661ef29 --project easycheck-online
+```
+
+Without this registration, Google Sign-In fails on Android (often
+`ApiException: 10`), and App Check / Firebase requests can be rejected.
 
 While in the console, also update user-facing external names:
 
